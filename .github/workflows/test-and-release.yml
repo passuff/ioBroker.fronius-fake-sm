@@ -57,6 +57,5 @@ jobs:
         with:
           node-version: '24.x'
           build: false
+          # OIDC Trusted Publishing (configure on npmjs.com). Do not set npm-token here.
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          # Prefer Trusted Publishing (OIDC). Fallback classic token if set:
-          npm-token: ${{ secrets.NPM_TOKEN }}
