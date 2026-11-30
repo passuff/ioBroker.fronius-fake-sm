@@ -3,8 +3,12 @@
 ## Automated
 
 - [x] `npm run test:ci` (unit + package)
-- [ ] GitHub Actions green on `main` after push
-- [ ] Local / online https://adapter-check.iobroker.in/ against `https://github.com/passuff/ioBroker.fronius-fake-sm` (Errors = 0)
+- [x] GitHub Actions green on `main` (Test and Release success after checker/CI matrix update)
+- [ ] Online https://adapter-check.iobroker.in/ after npm publish (local Errors left: E2000 npm missing until Trusted Publishing)
+- [x] Tag `v0.5.55` on current `main`
+- [ ] npm Trusted Publishing configured → deploy publishes (tracked: issue #2)
+- [x] Latest draft PR: https://github.com/ioBroker/ioBroker.repositories/pull/7337
+- [x] Tester mirror: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1 + `docs/FORUM_TESTER_POST.de.md`
 
 ## Compact mode
 
