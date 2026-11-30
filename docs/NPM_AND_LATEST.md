@@ -2,12 +2,14 @@
 
 ## Trusted Publishing (preferred)
 
+Tracked in https://github.com/passuff/ioBroker.fronius-fake-sm/issues/2
+
 1. Create the empty package once on https://www.npmjs.com (name `iobroker.fronius-fake-sm`) **or** publish the first version with a one-time token.
 2. On the package → **Settings → Trusted Publisher** → GitHub Actions:
    - Organization/user: `passuff`
    - Repository: `ioBroker.fronius-fake-sm`
    - Workflow: `test-and-release.yml`
-3. Tag a release (`npm run release patch` or push `vX.Y.Z`). Deploy job uses OIDC (`id-token: write`).
+3. Tag already exists: `v0.5.55`. After Trusted Publishing is active, re-run the failed **deploy** job on that tag (or re-push the tag). Deploy uses OIDC (`id-token: write`).
 
 ## After first npm publish
 
@@ -28,7 +30,7 @@ Attach an object dump of a running instance (`fronius-fake-sm.0`) per
 https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md  
 (see `docs/OBJECT_DUMP.md` in this repo).
 
-Open PR against `ioBroker/ioBroker.repositories` (sources-dist.json).
+Draft PR: https://github.com/ioBroker/ioBroker.repositories/pull/7337 — mark ready after npm publish + `npm owner add bluefox`.
 
 ## Forum
 
