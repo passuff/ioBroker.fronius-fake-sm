@@ -58,3 +58,5 @@ jobs:
           node-version: '24.x'
           build: false
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          # Prefer Trusted Publishing (OIDC). Fallback classic token if set:
+          npm-token: ${{ secrets.NPM_TOKEN }}
