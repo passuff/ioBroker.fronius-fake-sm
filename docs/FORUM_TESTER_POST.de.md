@@ -11,19 +11,18 @@ ich suche Tester für einen neuen Adapter:
 
 **ioBroker.fronius-fake-sm** — leichter Fake Fronius Smart Meter (Modbus TCP) für Gen24 als Erzeugerzähler / Sekundärzähler. Datenquelle v1: **Growatt OpenAPI (Cloud)** oder optional **lokaler ShineWiFi-X-Proxy** (`:5279`).
 
-## Repo / Install (noch nicht auf npm / Latest)
+## Repo / Install (noch nicht auf npm / Latest — oder frisch veröffentlicht)
 
 - GitHub: https://github.com/passuff/ioBroker.fronius-fake-sm
-- Install:
+- Install über Admin → Adapter → **von GitHub** (URL):
 
-```bash
-cd /opt/iobroker
-npm i passuff/ioBroker.fronius-fake-sm --production --prefix .
-iobroker upload fronius-fake-sm
-iobroker add fronius-fake-sm
+```
+https://github.com/passuff/ioBroker.fronius-fake-sm/tarball/main
 ```
 
-Hardware-Matrix und Limits: README → **Supported hardware / Unterstützte Hardware**.
+Alternativ, sobald auf npm: Adapter-Suche nach `fronius-fake-sm` (Latest).
+
+Hardware-Matrix und Limits: README → **Supported hardware**.
 
 ## Was bitte testen?
 
@@ -31,21 +30,25 @@ Hardware-Matrix und Limits: README → **Supported hardware / Unterstützte Hard
 2. Gen24: Sekundärzähler Loc/Unit **3**, Port **502**, Technician-Login nötig
 3. Adapter-/ioBroker-Restart: Energie-Kontinuität (kein Sprung auf 0, kein Restart-Loop)
 4. Optional: lokaler Stick-Pfad (Shine-Login → Online → Stick einrichten) — ideal **ShineWiFi-X**
+5. Compact-Mode: Start/Stop/Unload, Ports 502 und 5279 wieder frei
 
 ## Hardware (kurz)
 
 - **Cloud:** Stick-Modell egal, solange Shine/OpenAPI Daten liefert
-- **Lokal:** **ShineWiFi-X** unterstützt (getestet); **ShineLAN-X** erwartet (gleiches `:5279`-Redirect, SoftAP kann abweichen); **nicht:** ShineWiLan-X2 / Wifi-X2 / Wifi-S
+- **Lokal:** **ShineWiFi-X** unterstützt (getestet); **ShineLAN-X** erwartet (gleiches `:5279`-Redirect); **nicht:** ShineWiLan-X2 / Wifi-X2 / Wifi-S
 - **Fronius:** nur **Gen24** (Primo/Symo) als Sekundärzähler TCP / Erzeugerzähler — kein Datamanager-2.0-Ziel, kein Primärzähler (Adresse 1)
 - Physischer Fronius-SM wird **nicht** benötigt
 
 ## Bekannte Limits
 
-- Noch **nicht** auf npm / nicht in Latest — nur GitHub-Install
+- Gen24-UI / Solar API langsamer als 1 s Modbus (1 s Fake-SM ≠ 1 Hz in der Fronius-UI)
+- Stick verlässt abends oft den lokalen Proxy; nur Gap-Warnung — **kein** Auto-Re-Redirect (Shine-Lockout)
+- Nach kaltem Adapter-Restart: AES Seed-Recover typisch &lt;1–2 s
 - Linux Port 502 oft `setcap` / Privilegien nötig
-- Gen24 Sekundärzähler nur als **Technician** anlegbar
 - Registermap angelehnt an pelle8 Fake-SM (**kein Fork**)
 
-Feedback gerne hier oder als GitHub Issue. Danke!
+Feedback gerne hier oder als GitHub Issue: https://github.com/passuff/ioBroker.fronius-fake-sm/issues  
+
+Danke!
 
 *(Optional / freiwillig: Wer den Adapter hilfreich findet und etwas zurückgeben möchte — [PayPal](https://paypal.me/MichaelHeckler). Der Adapter bleibt kostenlos.)*

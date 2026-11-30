@@ -10,7 +10,7 @@ const outCustom = join(root, 'admin', 'custom');
 function run(cmd, args, cwd) {
     const r = spawnSync(cmd, args, { cwd, stdio: 'inherit', shell: true });
     if (r.status !== 0) {
-        process.exit(r.status || 1);
+        throw new Error(`${cmd} ${args.join(' ')} failed with status ${r.status || 1}`);
     }
 }
 

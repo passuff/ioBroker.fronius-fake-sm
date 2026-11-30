@@ -6,18 +6,48 @@
       "type": "panel",
       "label": {
         "en": "External inverter",
-        "de": "Fremd-WR"
+        "de": "Fremd-WR",
+        "ru": "External inverter",
+        "pt": "External inverter",
+        "nl": "External inverter",
+        "fr": "External inverter",
+        "it": "External inverter",
+        "es": "External inverter",
+        "pl": "External inverter",
+        "uk": "External inverter",
+        "zh-cn": "External inverter"
       },
       "items": {
         "manufacturer": {
           "type": "select",
           "label": {
             "en": "Inverter manufacturer",
-            "de": "Wechselrichter-Hersteller"
+            "de": "Wechselrichter-Hersteller",
+            "ru": "Inverter manufacturer",
+            "pt": "Inverter manufacturer",
+            "nl": "Inverter manufacturer",
+            "fr": "Inverter manufacturer",
+            "it": "Inverter manufacturer",
+            "es": "Inverter manufacturer",
+            "pl": "Inverter manufacturer",
+            "uk": "Inverter manufacturer",
+            "zh-cn": "Inverter manufacturer"
           },
           "options": [
             {
-              "label": "Growatt (OpenAPI)",
+              "label": {
+                "en": "Growatt (OpenAPI)",
+                "de": "Growatt (OpenAPI)",
+                "ru": "Growatt (OpenAPI)",
+                "pt": "Growatt (OpenAPI)",
+                "nl": "Growatt (OpenAPI)",
+                "fr": "Growatt (OpenAPI)",
+                "it": "Growatt (OpenAPI)",
+                "es": "Growatt (OpenAPI)",
+                "pl": "Growatt (OpenAPI)",
+                "uk": "Growatt (OpenAPI)",
+                "zh-cn": "Growatt (OpenAPI)"
+              },
               "value": "growatt",
               "icon": "data:image/png;base64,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"
             }
@@ -25,37 +55,77 @@
           "default": "growatt",
           "xs": 12,
           "sm": 6,
-          "md": 4
+          "md": 4,
+          "lg": 4,
+          "xl": 4
         },
         "_hintSoon": {
           "type": "staticText",
           "format": "html",
           "text": {
             "en": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
-            "de": "v1: nur Growatt. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Unterstützte Hardware</a>."
+            "de": "v1: nur Growatt. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Unterstützte Hardware</a>.",
+            "ru": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "pt": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "nl": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "fr": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "it": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "es": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "pl": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "uk": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>.",
+            "zh-cn": "v1: Growatt only. Hardware: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#supported-hardware--unterstützte-hardware\" target=\"_blank\" rel=\"noopener noreferrer\">README → Supported hardware</a>."
           },
           "xs": 12,
           "sm": 12,
-          "md": 8
+          "md": 8,
+          "lg": 8,
+          "xl": 8
         },
         "growattFeedMode": {
           "type": "select",
           "label": {
             "en": "Data path",
-            "de": "Datenweg"
+            "de": "Datenweg",
+            "ru": "Data path",
+            "pt": "Data path",
+            "nl": "Data path",
+            "fr": "Data path",
+            "it": "Data path",
+            "es": "Data path",
+            "pl": "Data path",
+            "uk": "Data path",
+            "zh-cn": "Data path"
           },
           "options": [
             {
               "label": {
                 "en": "Cloud (OpenAPI)",
-                "de": "Cloud (OpenAPI)"
+                "de": "Cloud (OpenAPI)",
+                "ru": "Cloud (OpenAPI)",
+                "pt": "Cloud (OpenAPI)",
+                "nl": "Cloud (OpenAPI)",
+                "fr": "Cloud (OpenAPI)",
+                "it": "Cloud (OpenAPI)",
+                "es": "Cloud (OpenAPI)",
+                "pl": "Cloud (OpenAPI)",
+                "uk": "Cloud (OpenAPI)",
+                "zh-cn": "Cloud (OpenAPI)"
               },
               "value": "cloud"
             },
             {
               "label": {
                 "en": "Local (Stick realtime)",
-                "de": "Lokal (Stick Echtzeit)"
+                "de": "Lokal (Stick Echtzeit)",
+                "ru": "Local (Stick realtime)",
+                "pt": "Local (Stick realtime)",
+                "nl": "Local (Stick realtime)",
+                "fr": "Local (Stick realtime)",
+                "it": "Local (Stick realtime)",
+                "es": "Local (Stick realtime)",
+                "pl": "Local (Stick realtime)",
+                "uk": "Local (Stick realtime)",
+                "zh-cn": "Local (Stick realtime)"
               },
               "value": "local"
             }
@@ -65,24 +135,46 @@
           "sm": 6,
           "md": 4,
           "hidden": "data.manufacturer !== 'growatt'",
-          "newLine": true
+          "newLine": true,
+          "lg": 4,
+          "xl": 4
         },
         "_modeHint": {
           "type": "staticText",
           "text": {
             "en": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
-            "de": "Cloud: OpenAPI-Token (oder Shine-Login). Lokal: Shine-Web-Login; Geräte-Suche nutzt den Token, falls gesetzt."
+            "de": "Cloud: OpenAPI-Token (oder Shine-Login). Lokal: Shine-Web-Login; Geräte-Suche nutzt den Token, falls gesetzt.",
+            "ru": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "pt": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "nl": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "fr": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "it": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "es": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "pl": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "uk": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set.",
+            "zh-cn": "Cloud uses OpenAPI token (or Shine login). Local needs Shine web login; device search still uses the token when set."
           },
           "xs": 12,
           "sm": 12,
           "md": 8,
-          "hidden": "data.manufacturer !== 'growatt'"
+          "hidden": "data.manufacturer !== 'growatt'",
+          "lg": 8,
+          "xl": 8
         },
         "pollingPresetPanel": {
           "type": "panel",
           "label": {
             "en": "Polling preset",
-            "de": "Polling-Vorlage"
+            "de": "Polling-Vorlage",
+            "ru": "Polling preset",
+            "pt": "Polling preset",
+            "nl": "Polling preset",
+            "fr": "Polling preset",
+            "it": "Polling preset",
+            "es": "Polling preset",
+            "pl": "Polling preset",
+            "uk": "Polling preset",
+            "zh-cn": "Polling preset"
           },
           "collapsable": true,
           "xs": 12,
@@ -92,46 +184,113 @@
               "type": "staticText",
               "text": {
                 "en": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
-                "de": "Vorlage wählen, dann Anwenden. Setzt Fake-SM-Intervalle unten und WR-Variablen-Raten. Instanz muss laufen; Speichern erfolgt automatisch."
+                "de": "Vorlage wählen, dann Anwenden. Setzt Fake-SM-Intervalle unten und WR-Variablen-Raten. Instanz muss laufen; Speichern erfolgt automatisch.",
+                "ru": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "pt": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "nl": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "fr": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "it": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "es": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "pl": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "uk": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic.",
+                "zh-cn": "Pick a preset, then Apply. Sets Fake-SM intervals below and WR-variable sample rates. Instance must be running; save is automatic."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "pollingTemplate": {
               "type": "select",
               "label": {
                 "en": "Polling preset",
-                "de": "Polling-Vorlage"
+                "de": "Polling-Vorlage",
+                "ru": "Polling preset",
+                "pt": "Polling preset",
+                "nl": "Polling preset",
+                "fr": "Polling preset",
+                "it": "Polling preset",
+                "es": "Polling preset",
+                "pl": "Polling preset",
+                "uk": "Polling preset",
+                "zh-cn": "Polling preset"
               },
               "help": {
                 "en": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
-                "de": "OpenAPI am langsamsten; Shine mittel; Lokal Fake-SM 1s + schnellere WR-Vars. Anwenden aktualisiert auch die WR-Variablen-Tabelle."
+                "de": "OpenAPI am langsamsten; Shine mittel; Lokal Fake-SM 1s + schnellere WR-Vars. Anwenden aktualisiert auch die WR-Variablen-Tabelle.",
+                "ru": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "pt": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "nl": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "fr": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "it": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "es": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "pl": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "uk": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table.",
+                "zh-cn": "OpenAPI slowest; Shine medium; Local Fake-SM 1s + faster WR vars. Apply also updates the WR-Variablen table."
               },
               "options": [
                 {
                   "label": {
                     "en": "OpenAPI (cloud token)",
-                    "de": "OpenAPI (Cloud-Token)"
+                    "de": "OpenAPI (Cloud-Token)",
+                    "ru": "OpenAPI (cloud token)",
+                    "pt": "OpenAPI (cloud token)",
+                    "nl": "OpenAPI (cloud token)",
+                    "fr": "OpenAPI (cloud token)",
+                    "it": "OpenAPI (cloud token)",
+                    "es": "OpenAPI (cloud token)",
+                    "pl": "OpenAPI (cloud token)",
+                    "uk": "OpenAPI (cloud token)",
+                    "zh-cn": "OpenAPI (cloud token)"
                   },
                   "value": "openapi"
                 },
                 {
                   "label": {
                     "en": "Shine login (credentials)",
-                    "de": "Shine-Login (Anmeldedaten)"
+                    "de": "Shine-Login (Anmeldedaten)",
+                    "ru": "Shine login (credentials)",
+                    "pt": "Shine login (credentials)",
+                    "nl": "Shine login (credentials)",
+                    "fr": "Shine login (credentials)",
+                    "it": "Shine login (credentials)",
+                    "es": "Shine login (credentials)",
+                    "pl": "Shine login (credentials)",
+                    "uk": "Shine login (credentials)",
+                    "zh-cn": "Shine login (credentials)"
                   },
                   "value": "shine"
                 },
                 {
                   "label": {
                     "en": "Local (stick realtime)",
-                    "de": "Lokal (Stick Echtzeit)"
+                    "de": "Lokal (Stick Echtzeit)",
+                    "ru": "Local (stick realtime)",
+                    "pt": "Local (stick realtime)",
+                    "nl": "Local (stick realtime)",
+                    "fr": "Local (stick realtime)",
+                    "it": "Local (stick realtime)",
+                    "es": "Local (stick realtime)",
+                    "pl": "Local (stick realtime)",
+                    "uk": "Local (stick realtime)",
+                    "zh-cn": "Local (stick realtime)"
                   },
                   "value": "local"
                 },
                 {
                   "label": {
                     "en": "Custom",
-                    "de": "Benutzerdefiniert"
+                    "de": "Benutzerdefiniert",
+                    "ru": "Custom",
+                    "pt": "Custom",
+                    "nl": "Custom",
+                    "fr": "Custom",
+                    "it": "Custom",
+                    "es": "Custom",
+                    "pl": "Custom",
+                    "uk": "Custom",
+                    "zh-cn": "Custom"
                   },
                   "value": "custom"
                 }
@@ -140,13 +299,24 @@
               "xs": 12,
               "sm": 6,
               "md": 4,
-              "newLine": true
+              "newLine": true,
+              "lg": 4,
+              "xl": 4
             },
             "applyPollingTemplateBtn": {
               "type": "sendTo",
               "label": {
                 "en": "Apply polling preset",
-                "de": "Polling-Vorlage anwenden"
+                "de": "Polling-Vorlage anwenden",
+                "ru": "Apply polling preset",
+                "pt": "Apply polling preset",
+                "nl": "Apply polling preset",
+                "fr": "Apply polling preset",
+                "it": "Apply polling preset",
+                "es": "Apply polling preset",
+                "pl": "Apply polling preset",
+                "uk": "Apply polling preset",
+                "zh-cn": "Apply polling preset"
               },
               "command": "applyPollingTemplate",
               "jsonData": "{\"pollingTemplate\":\"${data.pollingTemplate}\",\"growattFeedMode\":\"${data.growattFeedMode}\",\"growattCloudAuth\":\"${data.growattCloudAuth}\"}",
@@ -157,58 +327,120 @@
               "xs": 12,
               "sm": 6,
               "md": 4,
-              "hidden": "data.pollingTemplate === 'custom'"
+              "hidden": "data.pollingTemplate === 'custom'",
+              "lg": 4,
+              "xl": 4
             },
             "pollIntervalS": {
               "type": "number",
               "label": {
                 "en": "Cloud poll interval (s)",
-                "de": "Cloud-Poll-Intervall (s)"
+                "de": "Cloud-Poll-Intervall (s)",
+                "ru": "Cloud poll interval (s)",
+                "pt": "Cloud poll interval (s)",
+                "nl": "Cloud poll interval (s)",
+                "fr": "Cloud poll interval (s)",
+                "it": "Cloud poll interval (s)",
+                "es": "Cloud poll interval (s)",
+                "pl": "Cloud poll interval (s)",
+                "uk": "Cloud poll interval (s)",
+                "zh-cn": "Cloud poll interval (s)"
               },
               "help": {
                 "en": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
-                "de": "OpenAPI ≥120s; Shine ≥30s. Lokal: nur Fallback ohne Stick-Feed."
+                "de": "OpenAPI ≥120s; Shine ≥30s. Lokal: nur Fallback ohne Stick-Feed.",
+                "ru": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "pt": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "nl": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "fr": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "it": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "es": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "pl": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "uk": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive.",
+                "zh-cn": "OpenAPI ≥120s; Shine ≥30s. Local: fallback only while stick feed inactive."
               },
               "min": 30,
               "max": 600,
               "default": 120,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "nightPollIntervalS": {
               "type": "number",
               "label": {
                 "en": "Night / zero-power poll (s)",
-                "de": "Nacht / Nullleistung Poll (s)"
+                "de": "Nacht / Nullleistung Poll (s)",
+                "ru": "Night / zero-power poll (s)",
+                "pt": "Night / zero-power poll (s)",
+                "nl": "Night / zero-power poll (s)",
+                "fr": "Night / zero-power poll (s)",
+                "it": "Night / zero-power poll (s)",
+                "es": "Night / zero-power poll (s)",
+                "pl": "Night / zero-power poll (s)",
+                "uk": "Night / zero-power poll (s)",
+                "zh-cn": "Night / zero-power poll (s)"
               },
               "help": {
                 "en": "Slower poll near zero power; not below the day interval.",
-                "de": "Langsamerer Poll bei Nullleistung; nicht unter dem Day-Intervall."
+                "de": "Langsamerer Poll bei Nullleistung; nicht unter dem Day-Intervall.",
+                "ru": "Slower poll near zero power; not below the day interval.",
+                "pt": "Slower poll near zero power; not below the day interval.",
+                "nl": "Slower poll near zero power; not below the day interval.",
+                "fr": "Slower poll near zero power; not below the day interval.",
+                "it": "Slower poll near zero power; not below the day interval.",
+                "es": "Slower poll near zero power; not below the day interval.",
+                "pl": "Slower poll near zero power; not below the day interval.",
+                "uk": "Slower poll near zero power; not below the day interval.",
+                "zh-cn": "Slower poll near zero power; not below the day interval."
               },
               "min": 30,
               "max": 3600,
               "default": 300,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "smoothIntervalS": {
               "type": "number",
               "label": {
                 "en": "Smooth / register tick (s)",
-                "de": "Glättungs-/Register-Takt (s)"
+                "de": "Glättungs-/Register-Takt (s)",
+                "ru": "Smooth / register tick (s)",
+                "pt": "Smooth / register tick (s)",
+                "nl": "Smooth / register tick (s)",
+                "fr": "Smooth / register tick (s)",
+                "it": "Smooth / register tick (s)",
+                "es": "Smooth / register tick (s)",
+                "pl": "Smooth / register tick (s)",
+                "uk": "Smooth / register tick (s)",
+                "zh-cn": "Smooth / register tick (s)"
               },
               "help": {
                 "en": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
-                "de": "Fake-SM Modbus-Holding-Takt. Lokal-Vorlage: 1s (sinnvolles Maximum am Modbus). Gen24-UI/Solar-API oft langsamer als 1 Hz."
+                "de": "Fake-SM Modbus-Holding-Takt. Lokal-Vorlage: 1s (sinnvolles Maximum am Modbus). Gen24-UI/Solar-API oft langsamer als 1 Hz.",
+                "ru": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "pt": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "nl": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "fr": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "it": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "es": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "pl": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "uk": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz.",
+                "zh-cn": "Fake-SM Modbus holding update. Local preset: 1s (max useful on Modbus). Gen24 UI/Solar API is often slower than 1 Hz."
               },
               "min": 1,
               "max": 30,
               "default": 5,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             }
           }
         },
@@ -218,26 +450,57 @@
           "text": "<div style=\"display:flex;align-items:center;gap:10px;background:#2196f3;color:#fff;padding:10px 14px;border-radius:4px;font-size:1.15rem;font-weight:600;line-height:1.2\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEkAAABJCAYAAABxcwvcAAAQAElEQVR4AdxbCUBVVRo+59z73mNHCBWVShE3XFDJMrVxaWy1xdTUdKoZxa10UFNLMxuzcSYltSx1xiVb1LRwslwaK9PKNTdAEBIRBYtcQOCxvHfvPfP9FygyhcviZFz+/51zz/nPf/7/O/9Z7n08wa7dxaFaBSvgX1IkszVq5nFz1/sa3tZnSEj/XoMaj+g9JGRCzyFNJhL3GtxkdK8hjQf3HNjojpA2fi0aNmTev1Rg3pHtpJ9Ss+BafVyLDkgnASNhtAbWQ0MD/Ls/GNz7sedaPD9lRceNL794W/zk5Z3jHpvRYu8j0c1iB05uvnxAdLNFg6JDXyUeODF06cDo5usGTQ7bFb243dHJ79weN211p8+i/t56Xp9hIf3DOgSGQK8BJv2UUn/EKKp9IodqSyvpIkPJaL1VK+Z79xM3D5j0745rnl4ZfnzYzJZf9Ojf6KUbW/s87OmjtkKnfsUFBnPmarIgTzPAejk2nHkozycMmKei8tDGzb3vjOhT/5mB0aGxE5a2Pf782sgdAyY1nxAeGXATdOmlTNFLNuC29ogcq6m2MsNMcNp09GsxNqbtP8avuD3+waeaftA03Geoocvg/Gy3kZ/j1ooLDN3QpYEwkxy9KwrnQoAEV8TPLBRhljOSk5IZriKDQNSgRy92at5BTTx79RnSZNGY19snPPdW5Jqu/YJ7wRGIMwIMmhkximpONVVEo2Ya1vpW35aj57ddNmZxh8Ph3QKnFRTxm505Lr24QNchIIXCBVjlgimMMwFkQazSC0IgyHOmCMFV6FBwJ90uQ3fmuPUip9s3OMxz6LAZLXe8HNvps/sfb/BHxhgNGDGtWbitGYlqNifDFbTVA8OY35h5beaMe7XjofbdA0e5Cg3vwnxN45wRMApHdEAYBOlaIijjnAM0hSvQL9EnoswtvYK877x3XOvt09+JjI3oHdyWMUbzFeKsun5CBatW47IO9d6P3Xj3c8u67W1/R9CM4kLduwDgQKOkEeeMgdg1v9AJ54IpisK5hugqyHUbDZt59o+a22Lf8Jktp5caQFGllOarnJQ5bLUhdUQdimnLwucOmthsG0a0jTNX0/7f4FzJYNiiCMSWq1BHZGnet/cLfnn2xq7bwyL9m0NeB1dr+lUFJAJIb9rFO/jFDbd8GtIh6Nm8i24Ds9+AYSqNKIy4LogLDqi4dF5ya76Byp0TXu+w587hIffAOJp+5Aey1skqSDQCeruuPm2emhuxK7Cxx52FeW4NW7NgHDHErr+LBo0GT3NJzVWg139kfLMtY/7RYjQspYgSSC2TFWFCXntkWGiXpxdF7MAotSgq0DUywHIvv6EgF4wGGMcPTXa8q8nSYc+GjmMlu58V3yHKKo0CAki/4+6gzvdE37gtN1c2xAlHF4JTx6aC38UHN/3UsFaxlh19O7OSi5cklX9WhCbV6XQ4fGhqq825ea5AzqVOi2PlaiuXoLMTHRIJdBwutcsZ5RrqzTNW5doqliDdXr6K/Vxm0Wez5h0dC2nyjTYgZCsnEr6SFJXLm9r7B0QtaPeRUFgw4AFAnCLrSvKWykqBoRM3ztyMY9sWDi9F8fJTVZ8A20/sXc+molxV7ULBcHM4aRiGpEXXsmNlBlE7m4ei/phRtGfJuAOPsIPMjTqYQod55CqkkkoCoyT38yfsYsTyiekt31Zsoo3mMjTM7WoDBIskjNVhFrd7CMWnnk3x8RHFRU494fTx/PX7tv74ypZ/p0/duvzMhC3L0yfvfD9zTnpi3qrsTOduwHTe298mPL1VmuICgOmIMEtgSQArVEW1yeJDqyal9Dt/nuXBTfIZJiFnkajB5aJUpv/5pdbPBYd59ityVn+RhiWyBBzJPX1Vxe4QBRkn8jduW3X6yZXPx4dP77e3/fwRRwa/87fkaZ/8K33ex8vSXv9kWfqr62NSZ8ZEHf3L7KGHu88fFddm/fwTd313MGcBkzIVEQevOYFlAPSrgiVNgLiqKixx6dT0+zIyci/CURroq7ZB/RWJAClfQUr0HvcHRXZ7oMHsvAtuXajVm2I02lIHOD6q4uFhy0rcdXH24onx7ec9eeSRTUtOrf7280snSzumPilKLmcq52dT8s7v3HB2+2vj4yfNG7YnYvPStKHZWa7diEbBBRPmIJQqKktKABKIIZG08oXEuxP2/ZiFOgVM2z+SqtHlIGHwmdp3ZOjSvGxdVXFExLwDVU0pTQmhMOHjb3cn7cmOeXXM8YglU4/N+u5bExgBbWQwpaSbDKf15nKmcrKHZEhezcpizs0rzqyb/eiB7p+uOjkMA3ES01DRNcDCEFdQDNBwfhN4EJbHVk1N6hv35cUMFFN70ods1YkMLWtFioxRL4VG1W/icYvmNnSsTFRWVm8pBUCaJ6IH61jc+/NP9HxzUsIzaQnmSFKkUH8U7jqUUUogIFshkQzJE4hlgPGPlmSsWTwiMfJk3KWl/kF2QVELsFw2u6JyVcT9a0ZK36N7LmRCM/lA7ZGtHpHR1JI6N2g3a92z0Qv5eBEmFE5lVGeZ8VJEo50qPTF33bwJJ3rs3JC5B40JHNJFThIwKKo2lQFGqXrqVE7OgjFxY7evzngS/eZigbcXO137Vk1L6Zv01fnv0UuNAYIO85BVlsrejzYeh8U1mBmSkC8DkOorZYogX2zjCd9ceG3+yKNDzyefp52EjCRwyKlKdVRRgPQS+MqHr6WuXjU9qffxAznz5z++v2/c7qwfoYv6Jj+QrRkRENSRHhbG/CJ7BT5VkIfVVqnaYk0Aefmqatyu80uWTk78K0wiA0l3rRgJfVcjAp/6UA5+cf7Q4vFxU0q3edOnqzWqajk5Qg6xjv2aPap6iEaIIgM9gKypkgbT7TisXTxbvAUA0XMR6aNpRWxNSc2lCKgyX8h2Aq/mWks1kGJyhrfv1WBEodOQXFAfpbWVJRIvSgQTmmacWTYj6XGIU2MykBi3/1ciPwisWu/bBKlDt4C2QcGOW7GjMSzXilXXsN0yX3+Vb1lxenTm8bwLaGfqQ1qniJxi7XrWf5ALJrhkNBKWHKRp5vBSRVr8pdgv3svYikYK2HJ7yP5uyASp7a0+dxUVGgyvQGi6VGq8xMHNkHiVrUjXxyvPzEQDS+0g97skEXG7ZxPfGzw66ngTKzkzQWOVXDjf6p5eCj+T6NyU+NXFRIhTuzoVRfDpJxINmwd0UeyKPyIDGDFrESGZUOyCHfw0axk0WWsDwd8riZDwerfhpEwhZFh0wlBUIfIvulM/X392F9pg9mGXQ6aukgisb++ARZj8sxQRhsEMh6dgpxIubUcjF5geOwgoZOsmiUahXje6XQbjVs9HUnKucJZyOO/LugnJr70SCIFAKkZaaSRBBsQUjmjKSi2Io3ZgA1yniXYlX6seSkAk8I4J39heyslw04ssaopSSmqFaaDIpuuFyR5ar5kHuYc7EOWuzhDA4Yiz4mItF69DC68uWe0aApwi83phsscEiRZe616hmcI5Ldj0qsJ6OwuSAQHMPzDQM+R6YRbI/MhsWpMQIJS1zsCJ2hBbb1SxpDlQQ2a1f25mbGTqlPcikqet6Zj6W/GUdyOSZ31yS2q/wc0mkNm0p1U5InAMcKCx6RjSWiPVxlWbB7cj9VDtSH8rtnEPuwP9K5KeR5lAVBSTl0hBlKuAOeM6Hj58/ZhveLifRwWS1aqCARLvRCXObToGQv5WTP2THYbk8JYxwSTPr4pHZLnNy+FjC7QHlbbjpWntJJyZfxyfvxWXWIDPUo+EospshiEsva8w4cxsaGCEVZtD0H+9MlwoxmcdJAySiYz4Pq3we8x/vPyQZoEFXw2BU0yLLv6dIEsAESNbV6icH7IkfERxrus4vj4CSCUF5USumMXjC3cVGax5hN89ECBg6UyDbN0jyfAaEm6JC+m5B+E4IWQtIjgTrmJDNrzZq1uLW/xDGcHLsLYhU9cIEEnySRzam78fXwm5Mf8wiaioYuaM1iWpY8p5dH+o8ZOsLoPEsPrCQZG0Ozs594IrRVWBkWSWpg4iT3Hm67LzH+qNat/DPwB6aKsEfsjVITI4Ygn+ABnm/j7NuVN1CInLGkgM0WRIQ3HYGvYZ2CialUSTefBCvs4QZlfJdCOPEvZkf6Ta8GWJtL624J2ScOa5jdBb6k9u182/OfTQyZ1AR7Z6ZBjcwB5L/6RVbUbPBrhWCK+EfgKJn/zm7Fd52a7TeA1CJ3BLnWBucc6ZxOHSe0B0i6WlVtUIJJudedkdQsEZzAGmtEps9xAKdmockEutqWFSfropGRmsMHlfzjpPb4VJHYdyi8o55wqOA3qDm73+OHxGS/qJAkWTzWLz8mLmiGVnFR3+4VThlh/TCz46l17wSRnjfjPy2yrkjMLtmSnOTfk57j0YbIwebdjlu6h6HiuSaReNvBk5uz/OXK65ZTHjTEENiFm6zGl3ya13e7jRy0MmhvRHI/rHzaoCRQs/e/uF5JUvDtx//z8eP/zwy8MPPVDGfx9+qB/y91bIQw/etfKfZ4ZLQ7phPKgWQMLshz/mGkQgKUn7cr/LSCr80OGpcOxxptEkUBmb007hIj/bbfQa2nRNz/4N+qINAUVvCVCNO+tE8jRwVWF6I8G63lOv6TMLQ/f613f8wXDj0ZSbvrGaXAYvAZqMKdPDD2zJmOvpyd2GIWltotEoq6swhWdcKIxdyjE8HpveatOwZ5sPRgOaekgYaiixxNQnDZoVJoVkf3GX++p3HD6r/RcOL1u4q0jXcUShcqqvEZefbqSIIkd8uTErIf6b7NUePqpA2FIZ1VlloSjMuJSte3R9uMm6p+a3fwkNyVjSQ0BRHkU1JowJoyglILWHn242fPj0VjuLCvVmmsvAIZdTXzXuhBRgzaVBY+UNpwL+2eqTLzjsxkUmOdWRISRvlQVMlIW5biP8joDn/xZ761e9H2ncHY0JKNJFOskJchTFlonkqR0x2amFRgbc9OzqiLfveuLGd7B5+GG7MbhA75ZVVi5oGIz6+gVIphNJBwu+37n+7DTvemrJ/0pXrusXEvCGC6xRTizmfjfYbh84Neyr6CUd3mrbo0EEBKkPAow6J8AoIojJebovz1RWVkfy1E5vGu4d/OTf2swc/2r4oUZhfn/Kw1qIzUZyzqgtq8l1eVvopH5/pZgMUdbOS1t+7rTzE5w71GpMO7MvAKVgtzScuW7ePML/iTGvtDrw7MpOH90/pumQZu28G0KIAKN1i5j6pfvyTGVmXUgI8+w9KKTn+IXt3hy/OCK+yz31Z0P3Da4CTVcwIDQw0Ff7JLEqQeuV0Cf0+OoXj4+UkmcyZoYwGc+qenHO6MfJrNCp6UVOzdaopfeD94+4ae1f3+yUOOO9jv8d8VKrOX2HNh56W7/GPW67NzC8fogjrHWPoJbdHgjucusDDR4eMqX5My+822HdhLe6JQyaEvply1sDxkrJgihKzeip5enFLrtgP2Hxq0giMQJEpCU4szYv7tn+8AAABWFJREFUTh4S0EDVNE3CNmY2IIGqsiBn8NRDPyjGUUHH1+qB9W/y6dv5roYz+k8MW/PErLCvHn+x3bGpb0WmjHulTfKfZrXc/+TM1hvvGNhkXuDN/oOFYKF5OW4JsDUYISlKr1n0lHNOSqxKuL9SJKHY/I839bMN577esS5zpP8NdsXQpE4GUmV1mJziginkIEWBu9jQEREaTsg61hWJPMPI8WKnxnIvuiWVo0xzF2sahsfAtOJCcJX0VKf/mrS5Gkikk9YD9b25qat3bsiY4neDXZU1BIqUEpOjAEQBYCpYMQFQzJMb9lTOSu/Nes45Ld4V2cmuwQUTGeOmSYxV1rkJ1Lp/ps7ftT5zul+QXUVEIaBwJme1f3HGQOy6uXBuJ18rBYkMNoFa+8qJuTvezxjvF+QQ5olcmlOS6q9rhpcSCyqts1W2U4iSYKgsksoUm0C9/0rq4t1rTg/w8VVyFZUreO1L5WUy111qHjAZ46oNqyGr+lWVSCrTToCo78ScjF3x/Hc9cEY5RD+VMHc+i699yxRd65SihwYQ5zwhOM/NzirezrC7UnlV+ra6Jl2uk4BSDn6WFb941L4eJ45kL/IPtHEstAJG0eGvWmF9eSfVvScQsBTQbsh96tnU3Iuu3SunH+/6xdozr3n7Khz7c7XsszrdyttNYAh6UbdwbEL0B/NS+hQX6Ae8/GwKhH4TsAgcaWDvxfzw9FZVm0258PWms5NmPrS/Z8LeC0l2hxqAYwTMqxpJWfE5qTJtNCK0Eymfr/9hx3P37+22a0PGWNXGT3gSWJwTWIY0MHYlXxJUpq/K9SYw2DwQwRoeHrjDS1W9fNSi1Pi8Ja8/c6zTmjknFpQqxWsfSQNbems94RU8lljVAjvNHY4iSFsfc3LpnKjkzoc2nxmvSHeCt79dOLwwERnjcESnaUC7DBqBWJUvNJKIBhN40scQNTa7UGhaKTZ+4WR87hsrph6LXDj6yLjUAxfPMMbILo6UBhRJ1am6a9KVeqJRImOU88nn81a9lLZ44p37O8W+kfZAenzees75RTiiePqoqqJil4Fz5CRYKwVOwy6k/8yYNpJpZr0uy1LU40FfMBN40oc3qMXnMgq/3LE2c3xM1KGIhWOOPn245NcJCowke8guYMsYJo1ETBvogxi62GV8pXupk6nQxaqzJlG7y5mMIaPIODoha5+/ffqTmDFHB78SdbTNpjdPPXp8b/byglx3gsNbdZGTvoF2lXZHh4dQHV5C+ZlV1eEpVG9/m+obSGxXSd7b12ZgJ01PP5b/wedrM8a+Oeloh5cfO9h7w4LUxRkphXgQNyOH/CE7yJ6fbLTZuc3howJgYfu5n/J9/ipvh52K4mB2UkJKKa0tJuNoBySwaESVrNT8H7e9dXrDGxMTop5/cH/EG2PiWq+Z+9292989M/Hb7ecXnUlxvp2WmP9BelL+f9KTnLHpx3LXZaY4V+75OGvRthWnZ/33ndOj3vt7yn2LJh5ru2TUntYxo44M+nDByaXH9+elwGjqRy1NCZzLpxbZw3IuuM6lxeceTk/K25OemL87PSn/69OJ+TuR7kDZ5+mJzk+R33o6KX8z0k3g2FPxebHZPxR9B921FkmkqzyTcWQ0cZkj5IyRHHcp7euN32+LXXhy4Vszk6Ln/eXwEwuijgyKGXmkf8zIwwNiRh0d+s8/Hx7x7pzk6I+WnJq9cVHav7/5zw9bU/ZcOH7qFCtCJwQ+6aIBpn5oUChF1a+I+mffbj23dc7Qg50XjI7rFhN1pDv6umN+1JFeSPvEjDz6x5iow/fEjDxy3/yRR/ohfWjB6KMD5gz9dsCXa89+zRhj/wMAAP//3NzIOwAAAAZJREFUAwCnwkA7tYeu3QAAAABJRU5ErkJggg==\" alt=\"Growatt\" width=\"28\" height=\"28\" style=\"height:28px;width:28px;border-radius:4px;object-fit:contain;background:#000\"/><span>Growatt Cloud</span></div>",
           "xs": 12,
           "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud'",
-          "noTranslation": true
+          "noTranslation": true,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "growattCloudAuth": {
           "type": "select",
           "label": {
             "en": "Cloud auth",
-            "de": "Cloud-Anmeldung"
+            "de": "Cloud-Anmeldung",
+            "ru": "Cloud auth",
+            "pt": "Cloud auth",
+            "nl": "Cloud auth",
+            "fr": "Cloud auth",
+            "it": "Cloud auth",
+            "es": "Cloud auth",
+            "pl": "Cloud auth",
+            "uk": "Cloud auth",
+            "zh-cn": "Cloud auth"
           },
           "options": [
             {
               "label": {
                 "en": "OpenAPI token (default)",
-                "de": "OpenAPI-Token (Standard)"
+                "de": "OpenAPI-Token (Standard)",
+                "ru": "OpenAPI token (default)",
+                "pt": "OpenAPI token (default)",
+                "nl": "OpenAPI token (default)",
+                "fr": "OpenAPI token (default)",
+                "it": "OpenAPI token (default)",
+                "es": "OpenAPI token (default)",
+                "pl": "OpenAPI token (default)",
+                "uk": "OpenAPI token (default)",
+                "zh-cn": "OpenAPI token (default)"
               },
               "value": "openapi"
             },
             {
               "label": {
                 "en": "Shine login (user/password)",
-                "de": "Shine-Login (User/Passwort)"
+                "de": "Shine-Login (User/Passwort)",
+                "ru": "Shine login (user/password)",
+                "pt": "Shine login (user/password)",
+                "nl": "Shine login (user/password)",
+                "fr": "Shine login (user/password)",
+                "it": "Shine login (user/password)",
+                "es": "Shine login (user/password)",
+                "pl": "Shine login (user/password)",
+                "uk": "Shine login (user/password)",
+                "zh-cn": "Shine login (user/password)"
               },
               "value": "shine"
             }
@@ -249,24 +512,57 @@
           "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud'",
           "help": {
             "en": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
-            "de": "OpenAPI: queryLastData rate-limitiert (~120s / FREQUENTLY_ACCESS bei diesem Account). Shine-Login: getestet Default 60s, Minimum 30s — nicht schneller pollen."
-          }
+            "de": "OpenAPI: queryLastData rate-limitiert (~120s / FREQUENTLY_ACCESS bei diesem Account). Shine-Login: getestet Default 60s, Minimum 30s — nicht schneller pollen.",
+            "ru": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "pt": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "nl": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "fr": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "it": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "es": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "pl": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "uk": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster.",
+            "zh-cn": "OpenAPI: queryLastData is rate-limited (~120s / FREQUENTLY_ACCESS on this account). Shine login: tested at 60s default and 30s minimum — do not poll faster."
+          },
+          "lg": 4,
+          "xl": 4
         },
         "_shineCloudLockWarn": {
           "type": "staticText",
           "format": "html",
           "text": {
             "en": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
-            "de": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ OpenAPI bevorzugen. Shine-Poll ≥30 s; Relogins vermeiden (Portalsperr-Risiko).</div>"
+            "de": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ OpenAPI bevorzugen. Shine-Poll ≥30 s; Relogins vermeiden (Portalsperr-Risiko).</div>",
+            "ru": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "pt": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "nl": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "fr": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "it": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "es": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "pl": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "uk": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>",
+            "zh-cn": "<div style=\"background:#fff8e1;border:1px solid #ffb300;border-radius:8px;padding:10px 12px;color:#5d4037;font-size:0.95rem;line-height:1.35\">⚠ Prefer OpenAPI when possible. Shine poll ≥30s; avoid frequent re-logins (portal lock risk).</div>"
           },
           "xs": 12,
-          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || data.growattCloudAuth !== 'shine'"
+          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || data.growattCloudAuth !== 'shine'",
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "growattToken": {
           "type": "password",
           "label": {
             "en": "API token (Shine OpenAPI)",
-            "de": "API-Token (Shine OpenAPI)"
+            "de": "API-Token (Shine OpenAPI)",
+            "ru": "API token (Shine OpenAPI)",
+            "pt": "API token (Shine OpenAPI)",
+            "nl": "API token (Shine OpenAPI)",
+            "fr": "API token (Shine OpenAPI)",
+            "it": "API token (Shine OpenAPI)",
+            "es": "API token (Shine OpenAPI)",
+            "pl": "API token (Shine OpenAPI)",
+            "uk": "API token (Shine OpenAPI)",
+            "zh-cn": "API token (Shine OpenAPI)"
           },
           "xs": 12,
           "sm": 12,
@@ -274,54 +570,127 @@
           "hidden": "data.manufacturer !== 'growatt' || (data.growattFeedMode === 'cloud' && data.growattCloudAuth === 'shine')",
           "help": {
             "en": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
-            "de": "Pflicht für OpenAPI-Poll. Optional für Suche/Lokal. Verschlüsselt. Details: README."
-          }
+            "de": "Pflicht für OpenAPI-Poll. Optional für Suche/Lokal. Verschlüsselt. Details: README.",
+            "ru": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "pt": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "nl": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "fr": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "it": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "es": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "pl": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "uk": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README.",
+            "zh-cn": "Required for OpenAPI poll. Optional for search/local. Encrypted. Details: README."
+          },
+          "lg": 8,
+          "xl": 8
         },
         "growattUser": {
           "type": "text",
           "label": {
             "en": "Shine web user",
-            "de": "Shine-Web-User"
+            "de": "Shine-Web-User",
+            "ru": "Shine web user",
+            "pt": "Shine web user",
+            "nl": "Shine web user",
+            "fr": "Shine web user",
+            "it": "Shine web user",
+            "es": "Shine web user",
+            "pl": "Shine web user",
+            "uk": "Shine web user",
+            "zh-cn": "Shine web user"
           },
           "help": {
             "en": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
-            "de": "Wie server.growatt.com. Für Lokal-Setup und Shine-Cloud-Poll. Verschlüsselt gespeichert."
+            "de": "Wie server.growatt.com. Für Lokal-Setup und Shine-Cloud-Poll. Verschlüsselt gespeichert.",
+            "ru": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "pt": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "nl": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "fr": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "it": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "es": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "pl": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "uk": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted.",
+            "zh-cn": "Same as server.growatt.com. Used for local stick setup and Shine cloud poll. Stored encrypted."
           },
           "xs": 12,
           "sm": 6,
           "md": 6,
           "newLine": true,
-          "hidden": "data.manufacturer !== 'growatt' || (data.growattFeedMode !== 'local' && !(data.growattFeedMode === 'cloud' && data.growattCloudAuth === 'shine'))"
+          "hidden": "data.manufacturer !== 'growatt' || (data.growattFeedMode !== 'local' && !(data.growattFeedMode === 'cloud' && data.growattCloudAuth === 'shine'))",
+          "lg": 6,
+          "xl": 6
         },
         "growattPassword": {
           "type": "password",
           "label": {
             "en": "Shine web password",
-            "de": "Shine-Web-Passwort"
+            "de": "Shine-Web-Passwort",
+            "ru": "Shine web password",
+            "pt": "Shine web password",
+            "nl": "Shine web password",
+            "fr": "Shine web password",
+            "it": "Shine web password",
+            "es": "Shine web password",
+            "pl": "Shine web password",
+            "uk": "Shine web password",
+            "zh-cn": "Shine web password"
           },
           "help": {
             "en": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
-            "de": "Verschlüsselt gespeichert. Bei Shine-Cloud-Poll Relogins vermeiden (Portalsperr-Risiko)."
+            "de": "Verschlüsselt gespeichert. Bei Shine-Cloud-Poll Relogins vermeiden (Portalsperr-Risiko).",
+            "ru": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "pt": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "nl": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "fr": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "it": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "es": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "pl": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "uk": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk).",
+            "zh-cn": "Stored encrypted. Avoid frequent re-logins when using Shine cloud poll (portal lock risk)."
           },
           "xs": 12,
           "sm": 6,
           "md": 6,
-          "hidden": "data.manufacturer !== 'growatt' || (data.growattFeedMode !== 'local' && !(data.growattFeedMode === 'cloud' && data.growattCloudAuth === 'shine'))"
+          "hidden": "data.manufacturer !== 'growatt' || (data.growattFeedMode !== 'local' && !(data.growattFeedMode === 'cloud' && data.growattCloudAuth === 'shine'))",
+          "lg": 6,
+          "xl": 6
         },
         "_searchHint": {
           "type": "staticText",
           "text": {
             "en": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
-            "de": "Instanz muss laufen. Suchen, dann Zeilen aktivieren, die den Fake-SM speisen (Leistungen summiert)."
+            "de": "Instanz muss laufen. Suchen, dann Zeilen aktivieren, die den Fake-SM speisen (Leistungen summiert).",
+            "ru": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "pt": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "nl": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "fr": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "it": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "es": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "pl": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "uk": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed).",
+            "zh-cn": "Instance must be running. Search, then enable rows that feed the Fake SM (powers summed)."
           },
           "xs": 12,
-          "hidden": "data.manufacturer !== 'growatt' || !data.growattToken"
+          "hidden": "data.manufacturer !== 'growatt' || !data.growattToken",
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "discoverBtn": {
           "type": "sendTo",
           "label": {
             "en": "Search plants / devices",
-            "de": "Anlagen / Geräte suchen"
+            "de": "Anlagen / Geräte suchen",
+            "ru": "Search plants / devices",
+            "pt": "Search plants / devices",
+            "nl": "Search plants / devices",
+            "fr": "Search plants / devices",
+            "it": "Search plants / devices",
+            "es": "Search plants / devices",
+            "pl": "Search plants / devices",
+            "uk": "Search plants / devices",
+            "zh-cn": "Search plants / devices"
           },
           "command": "discoverDevices",
           "jsonData": "{\"manufacturer\":\"${data.manufacturer}\",\"growattUser\":\"${data.growattUser}\",\"growattPassword\":\"${data.growattPassword}\"}",
@@ -332,13 +701,24 @@
           "xs": 12,
           "sm": 6,
           "md": 4,
-          "hidden": "data.manufacturer !== 'growatt' || !data.growattToken"
+          "hidden": "data.manufacturer !== 'growatt' || !data.growattToken",
+          "lg": 4,
+          "xl": 4
         },
         "devices": {
           "type": "table",
           "label": {
             "en": "Devices for Fake SM",
-            "de": "Geräte für Fake-SM"
+            "de": "Geräte für Fake-SM",
+            "ru": "Devices for Fake SM",
+            "pt": "Devices for Fake SM",
+            "nl": "Devices for Fake SM",
+            "fr": "Devices for Fake SM",
+            "it": "Devices for Fake SM",
+            "es": "Devices for Fake SM",
+            "pl": "Devices for Fake SM",
+            "uk": "Devices for Fake SM",
+            "zh-cn": "Devices for Fake SM"
           },
           "xs": 12,
           "noDelete": true,
@@ -353,7 +733,12 @@
                 "de": "Nutzen"
               },
               "default": false,
-              "width": "5%"
+              "width": "5%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -363,7 +748,12 @@
                 "de": "Anlage"
               },
               "readOnly": true,
-              "width": "12%"
+              "width": "12%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -373,7 +763,12 @@
                 "de": "Plant-ID"
               },
               "readOnly": true,
-              "width": "8%"
+              "width": "8%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -383,7 +778,12 @@
                 "de": "Geräte-SN"
               },
               "readOnly": true,
-              "width": "11%"
+              "width": "11%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -393,7 +793,12 @@
                 "de": "Stick-SN"
               },
               "readOnly": true,
-              "width": "12%"
+              "width": "12%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -403,7 +808,12 @@
                 "de": "Typ"
               },
               "readOnly": true,
-              "width": "30%"
+              "width": "30%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -417,9 +827,18 @@
               "tooltip": {
                 "en": "Maximum power configured in the inverter (pmax), which can differ from the nameplate.",
                 "de": "Im Wechselrichter eingestellte Maximalleistung (pmax), kann vom Typenschild abweichen."
-              }
+              },
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             }
-          ]
+          ],
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "_stickStatusLive": {
           "type": "state",
@@ -427,13 +846,24 @@
           "control": "text",
           "label": {
             "en": "Stick status (live)",
-            "de": "Stick-Status (live)"
+            "de": "Stick-Status (live)",
+            "ru": "Stick status (live)",
+            "pt": "Stick status (live)",
+            "nl": "Stick status (live)",
+            "fr": "Stick status (live)",
+            "it": "Stick status (live)",
+            "es": "Stick status (live)",
+            "pl": "Stick status (live)",
+            "uk": "Stick status (live)",
+            "zh-cn": "Stick status (live)"
           },
           "xs": 12,
           "sm": 8,
           "md": 8,
           "newLine": true,
-          "hidden": true
+          "hidden": true,
+          "lg": 8,
+          "xl": 8
         },
         "_stickSnLive": {
           "type": "state",
@@ -441,12 +871,23 @@
           "control": "text",
           "label": {
             "en": "Local stick SN",
-            "de": "Lokaler Stick (SN)"
+            "de": "Lokaler Stick (SN)",
+            "ru": "Local stick SN",
+            "pt": "Local stick SN",
+            "nl": "Local stick SN",
+            "fr": "Local stick SN",
+            "it": "Local stick SN",
+            "es": "Local stick SN",
+            "pl": "Local stick SN",
+            "uk": "Local stick SN",
+            "zh-cn": "Local stick SN"
           },
           "xs": 12,
           "sm": 4,
           "md": 4,
-          "hidden": true
+          "hidden": true,
+          "lg": 4,
+          "xl": 4
         },
         "_localConnectionLive": {
           "type": "state",
@@ -454,12 +895,23 @@
           "control": "text",
           "label": {
             "en": "On local proxy",
-            "de": "Am lokalen Proxy"
+            "de": "Am lokalen Proxy",
+            "ru": "On local proxy",
+            "pt": "On local proxy",
+            "nl": "On local proxy",
+            "fr": "On local proxy",
+            "it": "On local proxy",
+            "es": "On local proxy",
+            "pl": "On local proxy",
+            "uk": "On local proxy",
+            "zh-cn": "On local proxy"
           },
-          "xs": 6,
+          "xs": 12,
           "sm": 2,
           "md": 2,
-          "hidden": true
+          "hidden": true,
+          "lg": 2,
+          "xl": 2
         },
         "_proxyClientCountLive": {
           "type": "state",
@@ -467,12 +919,23 @@
           "control": "text",
           "label": {
             "en": "Proxy TCP sessions",
-            "de": "Proxy-TCP-Sessions"
+            "de": "Proxy-TCP-Sessions",
+            "ru": "Proxy TCP sessions",
+            "pt": "Proxy TCP sessions",
+            "nl": "Proxy TCP sessions",
+            "fr": "Proxy TCP sessions",
+            "it": "Proxy TCP sessions",
+            "es": "Proxy TCP sessions",
+            "pl": "Proxy TCP sessions",
+            "uk": "Proxy TCP sessions",
+            "zh-cn": "Proxy TCP sessions"
           },
-          "xs": 6,
+          "xs": 12,
           "sm": 2,
           "md": 2,
-          "hidden": true
+          "hidden": true,
+          "lg": 2,
+          "xl": 2
         },
         "_localFrameStatusLive": {
           "type": "state",
@@ -480,31 +943,62 @@
           "control": "text",
           "label": {
             "en": "Local frame decode",
-            "de": "Lokale Frame-Auswertung"
+            "de": "Lokale Frame-Auswertung",
+            "ru": "Local frame decode",
+            "pt": "Local frame decode",
+            "nl": "Local frame decode",
+            "fr": "Local frame decode",
+            "it": "Local frame decode",
+            "es": "Local frame decode",
+            "pl": "Local frame decode",
+            "uk": "Local frame decode",
+            "zh-cn": "Local frame decode"
           },
           "xs": 12,
           "sm": 8,
           "md": 8,
-          "hidden": true
+          "hidden": true,
+          "lg": 8,
+          "xl": 8
         },
         "_cloudStickRedirectBanner": {
           "type": "staticText",
           "format": "html",
           "text": {
             "en": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
-            "de": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick-Umleitung aktiv</b> — Proxy :5279 leitet zu Growatt. Mit dem Button wieder Cloud.</span></div>"
+            "de": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick-Umleitung aktiv</b> — Proxy :5279 leitet zu Growatt. Mit dem Button wieder Cloud.</span></div>",
+            "ru": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "pt": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "nl": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "fr": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "it": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "es": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "pl": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "uk": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>",
+            "zh-cn": "<div style=\"display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1px solid #FFB300;border-radius:8px;padding:10px 12px;color:#5D4037;font-size:0.95rem;line-height:1.35\"><span aria-hidden=\"true\">⚠</span><span><b>Stick redirect active</b> — proxy :5279 forwards to Growatt. Use the button to restore cloud.</span></div>"
           },
           "xs": 12,
           "sm": 8,
           "md": 8,
           "newLine": true,
-          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || !data.cloudStickRedirectActive"
+          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || !data.cloudStickRedirectActive",
+          "lg": 8,
+          "xl": 8
         },
         "restoreCloudStickCloudBtn": {
           "type": "sendTo",
           "label": {
             "en": "Remove redirect",
-            "de": "Umleitung entfernen"
+            "de": "Umleitung entfernen",
+            "ru": "Remove redirect",
+            "pt": "Remove redirect",
+            "nl": "Remove redirect",
+            "fr": "Remove redirect",
+            "it": "Remove redirect",
+            "es": "Remove redirect",
+            "pl": "Remove redirect",
+            "uk": "Remove redirect",
+            "zh-cn": "Remove redirect"
           },
           "command": "restoreCloudStick",
           "jsonData": "{\"localPlantId\":\"${data.localPlantId}\",\"localStickSn\":\"${data.cloudStickRedirectSn}\",\"growattUser\":\"${data.growattUser}\",\"growattPassword\":\"${data.growattPassword}\",\"growattFeedMode\":\"${data.growattFeedMode}\"}",
@@ -515,33 +1009,70 @@
           "xs": 12,
           "sm": 4,
           "md": 4,
-          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || !data.cloudStickRedirectActive"
+          "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud' || !data.cloudStickRedirectActive",
+          "lg": 4,
+          "xl": 4
         },
         "cloudStickRedirectActive": {
           "type": "checkbox",
           "label": {
             "en": "Stick redirect active (internal)",
-            "de": "Stick-Umleitung aktiv (intern)"
+            "de": "Stick-Umleitung aktiv (intern)",
+            "ru": "Stick redirect active (internal)",
+            "pt": "Stick redirect active (internal)",
+            "nl": "Stick redirect active (internal)",
+            "fr": "Stick redirect active (internal)",
+            "it": "Stick redirect active (internal)",
+            "es": "Stick redirect active (internal)",
+            "pl": "Stick redirect active (internal)",
+            "uk": "Stick redirect active (internal)",
+            "zh-cn": "Stick redirect active (internal)"
           },
           "default": false,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "cloudStickRedirectSn": {
           "type": "text",
           "label": {
             "en": "Redirect stick SN (internal)",
-            "de": "Umleitungs-Stick-SN (intern)"
+            "de": "Umleitungs-Stick-SN (intern)",
+            "ru": "Redirect stick SN (internal)",
+            "pt": "Redirect stick SN (internal)",
+            "nl": "Redirect stick SN (internal)",
+            "fr": "Redirect stick SN (internal)",
+            "it": "Redirect stick SN (internal)",
+            "es": "Redirect stick SN (internal)",
+            "pl": "Redirect stick SN (internal)",
+            "uk": "Redirect stick SN (internal)",
+            "zh-cn": "Redirect stick SN (internal)"
           },
           "default": "",
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "cloudExpertSettings": {
           "type": "panel",
           "label": {
             "en": "Expert: source (Growatt OpenAPI)",
-            "de": "Experten: Quelle (Growatt OpenAPI)"
+            "de": "Experten: Quelle (Growatt OpenAPI)",
+            "ru": "Expert: source (Growatt OpenAPI)",
+            "pt": "Expert: source (Growatt OpenAPI)",
+            "nl": "Expert: source (Growatt OpenAPI)",
+            "fr": "Expert: source (Growatt OpenAPI)",
+            "it": "Expert: source (Growatt OpenAPI)",
+            "es": "Expert: source (Growatt OpenAPI)",
+            "pl": "Expert: source (Growatt OpenAPI)",
+            "uk": "Expert: source (Growatt OpenAPI)",
+            "zh-cn": "Expert: source (Growatt OpenAPI)"
           },
           "collapsable": true,
           "xs": 12,
@@ -550,42 +1081,88 @@
               "type": "staticText",
               "text": {
                 "en": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
-                "de": "Gilt für alle angehakten Growatt-Geräte (Leistungen werden summiert). Nicht pro Gerät."
+                "de": "Gilt für alle angehakten Growatt-Geräte (Leistungen werden summiert). Nicht pro Gerät.",
+                "ru": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "pt": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "nl": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "fr": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "it": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "es": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "pl": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "uk": "Applies to all enabled Growatt devices (powers are summed). Not per device.",
+                "zh-cn": "Applies to all enabled Growatt devices (powers are summed). Not per device."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "powerFields": {
               "type": "text",
               "label": {
                 "en": "Power fields (comma-separated priority)",
-                "de": "Leistungsfelder (Komma, Priorität)"
+                "de": "Leistungsfelder (Komma, Priorität)",
+                "ru": "Power fields (comma-separated priority)",
+                "pt": "Power fields (comma-separated priority)",
+                "nl": "Power fields (comma-separated priority)",
+                "fr": "Power fields (comma-separated priority)",
+                "it": "Power fields (comma-separated priority)",
+                "es": "Power fields (comma-separated priority)",
+                "pl": "Power fields (comma-separated priority)",
+                "uk": "Power fields (comma-separated priority)",
+                "zh-cn": "Power fields (comma-separated priority)"
               },
               "default": "ppv,pac,outPower,powerOfPhotovoltaic,chargePower",
               "xs": 12,
               "sm": 12,
-              "md": 8
+              "md": 8,
+              "lg": 8,
+              "xl": 8
             },
             "powerSign": {
               "type": "number",
               "label": {
                 "en": "Power sign (Location 3 feed-in usually -1)",
-                "de": "Leistungsvorzeichen (Location 3 meist -1)"
+                "de": "Leistungsvorzeichen (Location 3 meist -1)",
+                "ru": "Power sign (Location 3 feed-in usually -1)",
+                "pt": "Power sign (Location 3 feed-in usually -1)",
+                "nl": "Power sign (Location 3 feed-in usually -1)",
+                "fr": "Power sign (Location 3 feed-in usually -1)",
+                "it": "Power sign (Location 3 feed-in usually -1)",
+                "es": "Power sign (Location 3 feed-in usually -1)",
+                "pl": "Power sign (Location 3 feed-in usually -1)",
+                "uk": "Power sign (Location 3 feed-in usually -1)",
+                "zh-cn": "Power sign (Location 3 feed-in usually -1)"
               },
               "default": -1,
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             },
             "powerKwThreshold": {
               "type": "number",
               "label": {
                 "en": "Treat values below as kW (0=off)",
-                "de": "Werte darunter als kW (0=aus)"
+                "de": "Werte darunter als kW (0=aus)",
+                "ru": "Treat values below as kW (0=off)",
+                "pt": "Treat values below as kW (0=off)",
+                "nl": "Treat values below as kW (0=off)",
+                "fr": "Treat values below as kW (0=off)",
+                "it": "Treat values below as kW (0=off)",
+                "es": "Treat values below as kW (0=off)",
+                "pl": "Treat values below as kW (0=off)",
+                "uk": "Treat values below as kW (0=off)",
+                "zh-cn": "Treat values below as kW (0=off)"
               },
               "default": 0,
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             }
           },
           "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'cloud'"
@@ -596,21 +1173,33 @@
           "default": 0,
           "readOnly": true,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "localStickSn": {
           "type": "text",
           "label": "localStickSn",
           "default": "",
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "localPlantId": {
           "type": "text",
           "label": "localPlantId",
           "default": "",
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "_localStickPanel": {
           "type": "custom",
@@ -628,7 +1217,11 @@
           "default": false,
           "readOnly": true,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "localSetupVerified": {
           "type": "checkbox",
@@ -636,14 +1229,22 @@
           "default": false,
           "readOnly": true,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "localEnabled": {
           "type": "checkbox",
           "label": "localEnabled",
           "default": false,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "stickCloudOnline": {
           "type": "checkbox",
@@ -651,7 +1252,11 @@
           "default": false,
           "readOnly": true,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "stickOnlineLabel": {
           "type": "text",
@@ -659,13 +1264,26 @@
           "default": "WR nicht verbunden",
           "readOnly": true,
           "hidden": true,
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "localExpertSettings": {
           "type": "panel",
           "label": {
             "en": "Expert: local stick / proxy",
-            "de": "Experten: lokaler Stick / Proxy"
+            "de": "Experten: lokaler Stick / Proxy",
+            "ru": "Expert: local stick / proxy",
+            "pt": "Expert: local stick / proxy",
+            "nl": "Expert: local stick / proxy",
+            "fr": "Expert: local stick / proxy",
+            "it": "Expert: local stick / proxy",
+            "es": "Expert: local stick / proxy",
+            "pl": "Expert: local stick / proxy",
+            "uk": "Expert: local stick / proxy",
+            "zh-cn": "Expert: local stick / proxy"
           },
           "collapsable": true,
           "xs": 12,
@@ -674,15 +1292,37 @@
               "type": "staticText",
               "text": {
                 "en": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
-                "de": "Stick-SN unter Schritt 2. Host-IP wird beim Konfigurieren automatisch gesetzt (unten überschreibbar)."
+                "de": "Stick-SN unter Schritt 2. Host-IP wird beim Konfigurieren automatisch gesetzt (unten überschreibbar).",
+                "ru": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "pt": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "nl": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "fr": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "it": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "es": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "pl": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "uk": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed).",
+                "zh-cn": "Stick SN is chosen under step 2. Host IP is chosen automatically on configure (override below if needed)."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "analyzeLocalNetworkBtn": {
               "type": "sendTo",
               "label": {
                 "en": "Analyze network",
-                "de": "Netzwerk prüfen"
+                "de": "Netzwerk prüfen",
+                "ru": "Analyze network",
+                "pt": "Analyze network",
+                "nl": "Analyze network",
+                "fr": "Analyze network",
+                "it": "Analyze network",
+                "es": "Analyze network",
+                "pl": "Analyze network",
+                "uk": "Analyze network",
+                "zh-cn": "Analyze network"
               },
               "command": "analyzeLocalNetwork",
               "jsonData": "{\"advertisedModbusIp\":\"${data.advertisedModbusIp}\",\"localPort\":\"${data.localPort}\",\"growattFeedMode\":\"${data.growattFeedMode}\"}",
@@ -691,21 +1331,34 @@
               "timeout": 30000,
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             },
             "advertisedModbusIp": {
               "type": "selectSendTo",
               "command": "listLocalHostIps",
               "label": {
                 "en": "Host IP for stick server",
-                "de": "Host-IP für Stick-Server"
+                "de": "Host-IP für Stick-Server",
+                "ru": "Host IP for stick server",
+                "pt": "Host IP for stick server",
+                "nl": "Host IP for stick server",
+                "fr": "Host IP for stick server",
+                "it": "Host IP for stick server",
+                "es": "Host IP for stick server",
+                "pl": "Host IP for stick server",
+                "uk": "Host IP for stick server",
+                "zh-cn": "Host IP for stick server"
               },
               "alsoDependsOn": [
                 "localPort"
               ],
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             },
             "_localNetworkHintState": {
               "type": "state",
@@ -713,67 +1366,128 @@
               "control": "text",
               "label": {
                 "en": "Network analysis",
-                "de": "Netzwerkanalyse"
+                "de": "Netzwerkanalyse",
+                "ru": "Network analysis",
+                "pt": "Network analysis",
+                "nl": "Network analysis",
+                "fr": "Network analysis",
+                "it": "Network analysis",
+                "es": "Network analysis",
+                "pl": "Network analysis",
+                "uk": "Network analysis",
+                "zh-cn": "Network analysis"
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "localForwardCloud": {
               "type": "checkbox",
               "label": {
                 "en": "Forward stick traffic to Growatt cloud",
-                "de": "Stick-Traffic an Growatt-Cloud weiterleiten"
+                "de": "Stick-Traffic an Growatt-Cloud weiterleiten",
+                "ru": "Forward stick traffic to Growatt cloud",
+                "pt": "Forward stick traffic to Growatt cloud",
+                "nl": "Forward stick traffic to Growatt cloud",
+                "fr": "Forward stick traffic to Growatt cloud",
+                "it": "Forward stick traffic to Growatt cloud",
+                "es": "Forward stick traffic to Growatt cloud",
+                "pl": "Forward stick traffic to Growatt cloud",
+                "uk": "Forward stick traffic to Growatt cloud",
+                "zh-cn": "Forward stick traffic to Growatt cloud"
               },
               "default": true,
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             },
             "localPort": {
               "type": "number",
               "label": {
                 "en": "Local listen port",
-                "de": "Lokaler Listen-Port"
+                "de": "Lokaler Listen-Port",
+                "ru": "Local listen port",
+                "pt": "Local listen port",
+                "nl": "Local listen port",
+                "fr": "Local listen port",
+                "it": "Local listen port",
+                "es": "Local listen port",
+                "pl": "Local listen port",
+                "uk": "Local listen port",
+                "zh-cn": "Local listen port"
               },
               "default": 5279,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "localUpstreamHost": {
               "type": "text",
               "label": {
                 "en": "Upstream IP override (empty = auto)",
-                "de": "Upstream-IP Override (leer = auto)"
+                "de": "Upstream-IP Override (leer = auto)",
+                "ru": "Upstream IP override (empty = auto)",
+                "pt": "Upstream IP override (empty = auto)",
+                "nl": "Upstream IP override (empty = auto)",
+                "fr": "Upstream IP override (empty = auto)",
+                "it": "Upstream IP override (empty = auto)",
+                "es": "Upstream IP override (empty = auto)",
+                "pl": "Upstream IP override (empty = auto)",
+                "uk": "Upstream IP override (empty = auto)",
+                "zh-cn": "Upstream IP override (empty = auto)"
               },
               "default": "",
               "xs": 12,
               "sm": 6,
-              "md": 4
+              "md": 4,
+              "lg": 4,
+              "xl": 4
             },
             "stickStatusText": {
               "type": "text",
               "label": {
                 "en": "Last status detail",
-                "de": "Letztes Status-Detail"
+                "de": "Letztes Status-Detail",
+                "ru": "Last status detail",
+                "pt": "Last status detail",
+                "nl": "Last status detail",
+                "fr": "Last status detail",
+                "it": "Last status detail",
+                "es": "Last status detail",
+                "pl": "Last status detail",
+                "uk": "Last status detail",
+                "zh-cn": "Last status detail"
               },
               "readOnly": true,
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             }
           },
           "hidden": "data.manufacturer !== 'growatt' || data.growattFeedMode !== 'local'"
-        },
-        "stickRedirects": {
-          "type": "json",
-          "label": "stickRedirects",
-          "default": {},
-          "hidden": true,
-          "xs": 12
         },
         "inverterVarsPanel": {
           "type": "panel",
           "label": {
             "en": "Inverter variables",
-            "de": "WR-Variablen"
+            "de": "WR-Variablen",
+            "ru": "Inverter variables",
+            "pt": "Inverter variables",
+            "nl": "Inverter variables",
+            "fr": "Inverter variables",
+            "it": "Inverter variables",
+            "es": "Inverter variables",
+            "pl": "Inverter variables",
+            "uk": "Inverter variables",
+            "zh-cn": "Inverter variables"
           },
           "collapsable": true,
           "xs": 12,
@@ -783,15 +1497,37 @@
               "type": "staticText",
               "text": {
                 "en": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
-                "de": "Datenpunkte unter inverter.<SN>. Intervall-Spalte folgt der Polling-Vorlage (Anwenden). Lokal: Catalog-Raten (Leistung oft 5s)."
+                "de": "Datenpunkte unter inverter.<SN>. Intervall-Spalte folgt der Polling-Vorlage (Anwenden). Lokal: Catalog-Raten (Leistung oft 5s).",
+                "ru": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "pt": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "nl": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "fr": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "it": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "es": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "pl": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "uk": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s).",
+                "zh-cn": "Enable datapoints under inverter.<SN>. Interval column follows Polling preset (Apply). Local: catalog rates (power often 5s)."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "inverterVars": {
               "type": "table",
               "label": {
                 "en": "Variables",
-                "de": "Variablen"
+                "de": "Variablen",
+                "ru": "Variables",
+                "pt": "Variables",
+                "nl": "Variables",
+                "fr": "Variables",
+                "it": "Variables",
+                "es": "Variables",
+                "pl": "Variables",
+                "uk": "Variables",
+                "zh-cn": "Variables"
               },
               "xs": 12,
               "noDelete": true,
@@ -805,14 +1541,24 @@
                     "de": "An"
                   },
                   "default": false,
-                  "width": "6%"
+                  "width": "6%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 },
                 {
                   "type": "text",
                   "attr": "id",
                   "title": "ID",
                   "readOnly": true,
-                  "width": "12%"
+                  "width": "12%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 },
                 {
                   "type": "text",
@@ -822,7 +1568,12 @@
                     "de": "Art"
                   },
                   "readOnly": true,
-                  "width": "10%"
+                  "width": "10%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 },
                 {
                   "type": "text",
@@ -832,7 +1583,12 @@
                     "de": "Bezeichnung"
                   },
                   "readOnly": true,
-                  "width": "22%"
+                  "width": "22%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 },
                 {
                   "type": "text",
@@ -842,7 +1598,12 @@
                     "de": "WR-Typen"
                   },
                   "readOnly": true,
-                  "width": "26%"
+                  "width": "26%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 },
                 {
                   "type": "number",
@@ -854,9 +1615,18 @@
                   "min": 5,
                   "max": 3600,
                   "default": 120,
-                  "width": "14%"
+                  "width": "14%",
+                  "xs": 12,
+                  "sm": 12,
+                  "md": 12,
+                  "lg": 12,
+                  "xl": 12
                 }
-              ]
+              ],
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             }
           }
         },
@@ -864,12 +1634,23 @@
           "type": "staticText",
           "text": {
             "en": "Free adapter — donations welcome.",
-            "de": "Kostenloser Adapter — Spenden willkommen."
+            "de": "Kostenloser Adapter — Spenden willkommen.",
+            "ru": "Free adapter — donations welcome.",
+            "pt": "Free adapter — donations welcome.",
+            "nl": "Free adapter — donations welcome.",
+            "fr": "Free adapter — donations welcome.",
+            "it": "Free adapter — donations welcome.",
+            "es": "Free adapter — donations welcome.",
+            "pl": "Free adapter — donations welcome.",
+            "uk": "Free adapter — donations welcome.",
+            "zh-cn": "Free adapter — donations welcome."
           },
           "newLine": true,
           "xs": 12,
           "sm": 9,
-          "md": 10
+          "md": 9,
+          "lg": 9,
+          "xl": 9
         },
         "_donateBtn": {
           "type": "staticImage",
@@ -889,14 +1670,32 @@
       "type": "panel",
       "label": {
         "en": "Modbus / Fronius",
-        "de": "Modbus / Fronius"
+        "de": "Modbus / Fronius",
+        "ru": "Modbus / Fronius",
+        "pt": "Modbus / Fronius",
+        "nl": "Modbus / Fronius",
+        "fr": "Modbus / Fronius",
+        "it": "Modbus / Fronius",
+        "es": "Modbus / Fronius",
+        "pl": "Modbus / Fronius",
+        "uk": "Modbus / Fronius",
+        "zh-cn": "Modbus / Fronius"
       },
       "items": {
         "_gen24Header": {
           "type": "header",
           "text": {
             "en": "Add Fake Smart Meter on Gen24",
-            "de": "Fake Smart Meter am Gen24 hinzufügen"
+            "de": "Fake Smart Meter am Gen24 hinzufügen",
+            "ru": "Add Fake Smart Meter on Gen24",
+            "pt": "Add Fake Smart Meter on Gen24",
+            "nl": "Add Fake Smart Meter on Gen24",
+            "fr": "Add Fake Smart Meter on Gen24",
+            "it": "Add Fake Smart Meter on Gen24",
+            "es": "Add Fake Smart Meter on Gen24",
+            "pl": "Add Fake Smart Meter on Gen24",
+            "uk": "Add Fake Smart Meter on Gen24",
+            "zh-cn": "Add Fake Smart Meter on Gen24"
           },
           "size": 2,
           "xs": 12
@@ -906,15 +1705,37 @@
           "format": "html",
           "text": {
             "en": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
-            "de": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24-Web-UI als <b>Techniker</b>: Komponenten → Hinzufügen → Fronius Smart Meter (TCP).</li><li>IP = ioBroker-IP unten, Port <b>502</b>, Modbus-Adresse = Unit-ID hier (Default <b>3</b>, nie 1).</li><li>Anwendung: <b>Erzeugerzähler</b>.</li><li>Danach unten <b>Gen24 suchen</b> und Master anhaken.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Nur Primo/Symo GEN24.</p>"
+            "de": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24-Web-UI als <b>Techniker</b>: Komponenten → Hinzufügen → Fronius Smart Meter (TCP).</li><li>IP = ioBroker-IP unten, Port <b>502</b>, Modbus-Adresse = Unit-ID hier (Default <b>3</b>, nie 1).</li><li>Anwendung: <b>Erzeugerzähler</b>.</li><li>Danach unten <b>Gen24 suchen</b> und Master anhaken.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Nur Primo/Symo GEN24.</p>",
+            "ru": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "pt": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "nl": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "fr": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "it": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "es": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "pl": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "uk": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>",
+            "zh-cn": "<ol style=\"margin:0;padding-left:1.25rem;line-height:1.45\"><li>Gen24 web UI as <b>Technician</b>: Components → Add → Fronius Smart Meter (TCP).</li><li>IP = ioBroker IP below, Port <b>502</b>, Modbus address = Unit ID here (default <b>3</b>, never 1).</li><li>Application: <b>Producer meter</b> (Erzeugerzähler).</li><li>Then <b>Search Gen24</b> below and enable the master.</li></ol><p style=\"margin:8px 0 0;font-size:0.85rem;opacity:0.75\">Details: <a href=\"https://github.com/passuff/ioBroker.fronius-fake-sm/blob/main/README.md#gen24-add-fake-sm-as-secondary-meter\" target=\"_blank\" rel=\"noopener noreferrer\">README → Gen24</a>. Primo/Symo GEN24 only.</p>"
           },
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "_froniusScan": {
           "type": "header",
           "text": {
             "en": "Gen24 master (network search)",
-            "de": "Gen24-Master (Netzwerksuche)"
+            "de": "Gen24-Master (Netzwerksuche)",
+            "ru": "Gen24 master (network search)",
+            "pt": "Gen24 master (network search)",
+            "nl": "Gen24 master (network search)",
+            "fr": "Gen24 master (network search)",
+            "it": "Gen24 master (network search)",
+            "es": "Gen24 master (network search)",
+            "pl": "Gen24 master (network search)",
+            "uk": "Gen24 master (network search)",
+            "zh-cn": "Gen24 master (network search)"
           },
           "size": 2,
           "xs": 12
@@ -923,15 +1744,37 @@
           "type": "staticText",
           "text": {
             "en": "Pick the inverter that already reports meters (master). Empty list → search first.",
-            "de": "Wechselrichter mit gemeldeten Zählern wählen (Master). Leere Liste → zuerst suchen."
+            "de": "Wechselrichter mit gemeldeten Zählern wählen (Master). Leere Liste → zuerst suchen.",
+            "ru": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "pt": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "nl": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "fr": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "it": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "es": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "pl": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "uk": "Pick the inverter that already reports meters (master). Empty list → search first.",
+            "zh-cn": "Pick the inverter that already reports meters (master). Empty list → search first."
           },
-          "xs": 12
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "discoverFroniusBtn": {
           "type": "sendTo",
           "label": {
             "en": "Search Gen24",
-            "de": "Gen24 suchen"
+            "de": "Gen24 suchen",
+            "ru": "Search Gen24",
+            "pt": "Search Gen24",
+            "nl": "Search Gen24",
+            "fr": "Search Gen24",
+            "it": "Search Gen24",
+            "es": "Search Gen24",
+            "pl": "Search Gen24",
+            "uk": "Search Gen24",
+            "zh-cn": "Search Gen24"
           },
           "command": "discoverFronius",
           "jsonData": "{}",
@@ -941,22 +1784,46 @@
           "variant": "contained",
           "xs": 12,
           "sm": 6,
-          "md": 4
+          "md": 4,
+          "lg": 4,
+          "xl": 4
         },
         "_froniusEmptyHint": {
           "type": "staticText",
           "text": {
             "en": "No Gen24 found yet — search first, then enable the master.",
-            "de": "Noch kein Gen24 — zuerst suchen, dann Master anhaken."
+            "de": "Noch kein Gen24 — zuerst suchen, dann Master anhaken.",
+            "ru": "No Gen24 found yet — search first, then enable the master.",
+            "pt": "No Gen24 found yet — search first, then enable the master.",
+            "nl": "No Gen24 found yet — search first, then enable the master.",
+            "fr": "No Gen24 found yet — search first, then enable the master.",
+            "it": "No Gen24 found yet — search first, then enable the master.",
+            "es": "No Gen24 found yet — search first, then enable the master.",
+            "pl": "No Gen24 found yet — search first, then enable the master.",
+            "uk": "No Gen24 found yet — search first, then enable the master.",
+            "zh-cn": "No Gen24 found yet — search first, then enable the master."
           },
           "xs": 12,
-          "hidden": "data.froniusDevices && data.froniusDevices.length"
+          "hidden": "data.froniusDevices && data.froniusDevices.length",
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "froniusDevices": {
           "type": "table",
           "label": {
             "en": "Found Gen24 inverters (enable master)",
-            "de": "Gefundene Gen24-WR (Master anhaken)"
+            "de": "Gefundene Gen24-WR (Master anhaken)",
+            "ru": "Found Gen24 inverters (enable master)",
+            "pt": "Found Gen24 inverters (enable master)",
+            "nl": "Found Gen24 inverters (enable master)",
+            "fr": "Found Gen24 inverters (enable master)",
+            "it": "Found Gen24 inverters (enable master)",
+            "es": "Found Gen24 inverters (enable master)",
+            "pl": "Found Gen24 inverters (enable master)",
+            "uk": "Found Gen24 inverters (enable master)",
+            "zh-cn": "Found Gen24 inverters (enable master)"
           },
           "xs": 12,
           "noDelete": true,
@@ -970,14 +1837,24 @@
                 "de": "Nutzen"
               },
               "default": false,
-              "width": "8%"
+              "width": "8%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
               "attr": "ip",
               "title": "IP",
               "readOnly": true,
-              "width": "14%"
+              "width": "14%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -987,14 +1864,24 @@
                 "de": "Hostname"
               },
               "readOnly": true,
-              "width": "22%"
+              "width": "22%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
               "attr": "serial",
               "title": "SN",
               "readOnly": true,
-              "width": "14%"
+              "width": "14%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -1004,7 +1891,12 @@
                 "de": "Modell"
               },
               "readOnly": true,
-              "width": "22%"
+              "width": "22%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             {
               "type": "text",
@@ -1014,9 +1906,18 @@
                 "de": "Zähler"
               },
               "readOnly": true,
-              "width": "20%"
+              "width": "20%",
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             }
-          ]
+          ],
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
         },
         "_gen24HostIpHint": {
           "type": "state",
@@ -1024,38 +1925,87 @@
           "control": "text",
           "label": {
             "en": "ioBroker IP (for Gen24)",
-            "de": "ioBroker-IP (für Gen24)"
+            "de": "ioBroker-IP (für Gen24)",
+            "ru": "ioBroker IP (for Gen24)",
+            "pt": "ioBroker IP (for Gen24)",
+            "nl": "ioBroker IP (for Gen24)",
+            "fr": "ioBroker IP (for Gen24)",
+            "it": "ioBroker IP (for Gen24)",
+            "es": "ioBroker IP (for Gen24)",
+            "pl": "ioBroker IP (for Gen24)",
+            "uk": "ioBroker IP (for Gen24)",
+            "zh-cn": "ioBroker IP (for Gen24)"
           },
           "help": {
             "en": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
-            "de": "LAN-IP dieses Hosts für Gen24-Modbus. Entspricht der Host-IP unter Lokal-Einrichtung, falls gesetzt."
+            "de": "LAN-IP dieses Hosts für Gen24-Modbus. Entspricht der Host-IP unter Lokal-Einrichtung, falls gesetzt.",
+            "ru": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "pt": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "nl": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "fr": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "it": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "es": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "pl": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "uk": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set.",
+            "zh-cn": "LAN IP of this host for Gen24 Modbus. Same value as Host IP under Local setup when set."
           },
           "xs": 12,
           "sm": 6,
-          "md": 4
+          "md": 4,
+          "lg": 4,
+          "xl": 4
         },
         "modbusUnitId": {
           "type": "number",
           "label": {
             "en": "Modbus address (Gen24 secondary)",
-            "de": "Modbus-Adresse (Gen24 Sekundär)"
+            "de": "Modbus-Adresse (Gen24 Sekundär)",
+            "ru": "Modbus address (Gen24 secondary)",
+            "pt": "Modbus address (Gen24 secondary)",
+            "nl": "Modbus address (Gen24 secondary)",
+            "fr": "Modbus address (Gen24 secondary)",
+            "it": "Modbus address (Gen24 secondary)",
+            "es": "Modbus address (Gen24 secondary)",
+            "pl": "Modbus address (Gen24 secondary)",
+            "uk": "Modbus address (Gen24 secondary)",
+            "zh-cn": "Modbus address (Gen24 secondary)"
           },
           "help": {
             "en": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
-            "de": "Gleicher Wert wie Gen24 Modbus-Adresse. Default 3; ändern wenn belegt. Nie 1 (Primär)."
+            "de": "Gleicher Wert wie Gen24 Modbus-Adresse. Default 3; ändern wenn belegt. Nie 1 (Primär).",
+            "ru": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "pt": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "nl": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "fr": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "it": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "es": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "pl": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "uk": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary).",
+            "zh-cn": "Same as Gen24 Modbus address. Default 3; change if already used. Never 1 (primary)."
           },
           "default": 3,
           "min": 2,
           "max": 127,
           "xs": 12,
           "sm": 6,
-          "md": 4
+          "md": 4,
+          "lg": 4,
+          "xl": 4
         },
         "expertSettings": {
           "type": "panel",
           "label": {
             "en": "Expert: poll, pipeline, Fake SM",
-            "de": "Experten: Poll, Pipeline, Fake-SM"
+            "de": "Experten: Poll, Pipeline, Fake-SM",
+            "ru": "Expert: poll, pipeline, Fake SM",
+            "pt": "Expert: poll, pipeline, Fake SM",
+            "nl": "Expert: poll, pipeline, Fake SM",
+            "fr": "Expert: poll, pipeline, Fake SM",
+            "it": "Expert: poll, pipeline, Fake SM",
+            "es": "Expert: poll, pipeline, Fake SM",
+            "pl": "Expert: poll, pipeline, Fake SM",
+            "uk": "Expert: poll, pipeline, Fake SM",
+            "zh-cn": "Expert: poll, pipeline, Fake SM"
           },
           "collapsable": true,
           "xs": 12,
@@ -1064,15 +2014,37 @@
               "type": "staticText",
               "text": {
                 "en": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
-                "de": "Instanzweit: alle Growatt-Geräte werden summiert, dann zu einem Fake-SM geglättet."
+                "de": "Instanzweit: alle Growatt-Geräte werden summiert, dann zu einem Fake-SM geglättet.",
+                "ru": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "pt": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "nl": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "fr": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "it": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "es": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "pl": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "uk": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM.",
+                "zh-cn": "Instance-wide: all Growatt devices are summed, then smoothed into one Fake SM."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "_srcPollHeader": {
               "type": "header",
               "text": {
                 "en": "Source fetch (cloud)",
-                "de": "Quellen-Abruf (Cloud)"
+                "de": "Quellen-Abruf (Cloud)",
+                "ru": "Source fetch (cloud)",
+                "pt": "Source fetch (cloud)",
+                "nl": "Source fetch (cloud)",
+                "fr": "Source fetch (cloud)",
+                "it": "Source fetch (cloud)",
+                "es": "Source fetch (cloud)",
+                "pl": "Source fetch (cloud)",
+                "uk": "Source fetch (cloud)",
+                "zh-cn": "Source fetch (cloud)"
               },
               "size": 3,
               "xs": 12
@@ -1081,49 +2053,111 @@
               "type": "staticText",
               "text": {
                 "en": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
-                "de": "Cloud-/Fake-SM-Poll-Zahlen stehen unter Fremd-WR → Polling-Vorlage (dort Anwenden). Hier nur editieren, wenn die Vorlage schon angewendet wurde."
+                "de": "Cloud-/Fake-SM-Poll-Zahlen stehen unter Fremd-WR → Polling-Vorlage (dort Anwenden). Hier nur editieren, wenn die Vorlage schon angewendet wurde.",
+                "ru": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "pt": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "nl": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "fr": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "it": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "es": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "pl": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "uk": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset.",
+                "zh-cn": "Cloud/Fake-SM poll numbers live under Fremd-WR → Polling preset (Apply there). Edit here only if you already applied a preset."
               },
-              "xs": 12
+              "xs": 12,
+              "sm": 12,
+              "md": 12,
+              "lg": 12,
+              "xl": 12
             },
             "froniusRatedW": {
               "type": "number",
               "label": {
                 "en": "Fronius rated power (W)",
-                "de": "Fronius Nennleistung (W)"
+                "de": "Fronius Nennleistung (W)",
+                "ru": "Fronius rated power (W)",
+                "pt": "Fronius rated power (W)",
+                "nl": "Fronius rated power (W)",
+                "fr": "Fronius rated power (W)",
+                "it": "Fronius rated power (W)",
+                "es": "Fronius rated power (W)",
+                "pl": "Fronius rated power (W)",
+                "uk": "Fronius rated power (W)",
+                "zh-cn": "Fronius rated power (W)"
               },
               "help": {
                 "en": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
-                "de": "Gen24-Nennleistung für Tages-Vergleich (z. B. 10000). 0 = API versuchen / Relativcheck überspringen."
+                "de": "Gen24-Nennleistung für Tages-Vergleich (z. B. 10000). 0 = API versuchen / Relativcheck überspringen.",
+                "ru": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "pt": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "nl": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "fr": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "it": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "es": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "pl": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "uk": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check.",
+                "zh-cn": "Gen24 nameplate for daylight comparison (e.g. 10000). 0 = try API / skip relative check."
               },
               "min": 0,
               "max": 200000,
               "default": 0,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "growattRatedW": {
               "type": "number",
               "label": {
                 "en": "Growatt rated fallback (W)",
-                "de": "Growatt Nennleistung Fallback (W)"
+                "de": "Growatt Nennleistung Fallback (W)",
+                "ru": "Growatt rated fallback (W)",
+                "pt": "Growatt rated fallback (W)",
+                "nl": "Growatt rated fallback (W)",
+                "fr": "Growatt rated fallback (W)",
+                "it": "Growatt rated fallback (W)",
+                "es": "Growatt rated fallback (W)",
+                "pl": "Growatt rated fallback (W)",
+                "uk": "Growatt rated fallback (W)",
+                "zh-cn": "Growatt rated fallback (W)"
               },
               "help": {
                 "en": "Used only if device pmax is missing. Prefer pmax from device search.",
-                "de": "Nur wenn Geräte-pmax fehlt. Bevorzugt pmax aus der Gerätesuche."
+                "de": "Nur wenn Geräte-pmax fehlt. Bevorzugt pmax aus der Gerätesuche.",
+                "ru": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "pt": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "nl": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "fr": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "it": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "es": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "pl": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "uk": "Used only if device pmax is missing. Prefer pmax from device search.",
+                "zh-cn": "Used only if device pmax is missing. Prefer pmax from device search."
               },
               "min": 0,
               "max": 200000,
               "default": 0,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "_pipelineHeader": {
               "type": "header",
               "text": {
                 "en": "Pipeline (sum → Fake SM)",
-                "de": "Pipeline (Summe → Fake-SM)"
+                "de": "Pipeline (Summe → Fake-SM)",
+                "ru": "Pipeline (sum → Fake SM)",
+                "pt": "Pipeline (sum → Fake SM)",
+                "nl": "Pipeline (sum → Fake SM)",
+                "fr": "Pipeline (sum → Fake SM)",
+                "it": "Pipeline (sum → Fake SM)",
+                "es": "Pipeline (sum → Fake SM)",
+                "pl": "Pipeline (sum → Fake SM)",
+                "uk": "Pipeline (sum → Fake SM)",
+                "zh-cn": "Pipeline (sum → Fake SM)"
               },
               "size": 3,
               "xs": 12
@@ -1132,57 +2166,126 @@
               "type": "number",
               "label": {
                 "en": "EMA tau (s)",
-                "de": "EMA tau (s)"
+                "de": "EMA tau (s)",
+                "ru": "EMA tau (s)",
+                "pt": "EMA tau (s)",
+                "nl": "EMA tau (s)",
+                "fr": "EMA tau (s)",
+                "it": "EMA tau (s)",
+                "es": "EMA tau (s)",
+                "pl": "EMA tau (s)",
+                "uk": "EMA tau (s)",
+                "zh-cn": "EMA tau (s)"
               },
               "help": {
                 "en": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
-                "de": "Zeitkonstante der Leistungsglättung. Lokal-Vorlage: 3s (Register folgt Stick schnell); OpenAPI/Shine: 20s."
+                "de": "Zeitkonstante der Leistungsglättung. Lokal-Vorlage: 3s (Register folgt Stick schnell); OpenAPI/Shine: 20s.",
+                "ru": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "pt": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "nl": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "fr": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "it": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "es": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "pl": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "uk": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s.",
+                "zh-cn": "Power smoothing time constant. Local preset uses 3s so registers track stick pac quickly; OpenAPI/Shine stay at 20s."
               },
               "default": 20,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "maxDeltaWPerTick": {
               "type": "number",
               "label": {
                 "en": "Max ΔP per tick (W)",
-                "de": "Max ΔP pro Takt (W)"
+                "de": "Max ΔP pro Takt (W)",
+                "ru": "Max ΔP per tick (W)",
+                "pt": "Max ΔP per tick (W)",
+                "nl": "Max ΔP per tick (W)",
+                "fr": "Max ΔP per tick (W)",
+                "it": "Max ΔP per tick (W)",
+                "es": "Max ΔP per tick (W)",
+                "pl": "Max ΔP per tick (W)",
+                "uk": "Max ΔP per tick (W)",
+                "zh-cn": "Max ΔP per tick (W)"
               },
               "default": 200,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "powerEpsilonW": {
               "type": "number",
               "label": {
                 "en": "State write deadband (W)",
-                "de": "State-Schreib-Deadband (W)"
+                "de": "State-Schreib-Deadband (W)",
+                "ru": "State write deadband (W)",
+                "pt": "State write deadband (W)",
+                "nl": "State write deadband (W)",
+                "fr": "State write deadband (W)",
+                "it": "State write deadband (W)",
+                "es": "State write deadband (W)",
+                "pl": "State write deadband (W)",
+                "uk": "State write deadband (W)",
+                "zh-cn": "State write deadband (W)"
               },
               "default": 5,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "eOffsetMode": {
               "type": "select",
               "label": {
                 "en": "eTotal / Fake-SM energy mode",
-                "de": "eTotal / Fake-SM-Energie-Modus"
+                "de": "eTotal / Fake-SM-Energie-Modus",
+                "ru": "eTotal / Fake-SM energy mode",
+                "pt": "eTotal / Fake-SM energy mode",
+                "nl": "eTotal / Fake-SM energy mode",
+                "fr": "eTotal / Fake-SM energy mode",
+                "it": "eTotal / Fake-SM energy mode",
+                "es": "eTotal / Fake-SM energy mode",
+                "pl": "eTotal / Fake-SM energy mode",
+                "uk": "eTotal / Fake-SM energy mode",
+                "zh-cn": "eTotal / Fake-SM energy mode"
               },
               "options": [
                 {
                   "label": {
                     "en": "Auto baselines (recommended)",
-                    "de": "Auto-Baselines (empfohlen)"
+                    "de": "Auto-Baselines (empfohlen)",
+                    "ru": "Auto baselines (recommended)",
+                    "pt": "Auto baselines (recommended)",
+                    "nl": "Auto baselines (recommended)",
+                    "fr": "Auto baselines (recommended)",
+                    "it": "Auto baselines (recommended)",
+                    "es": "Auto baselines (recommended)",
+                    "pl": "Auto baselines (recommended)",
+                    "uk": "Auto baselines (recommended)",
+                    "zh-cn": "Auto baselines (recommended)"
                   },
                   "value": "auto"
                 },
                 {
                   "label": {
                     "en": "Manual offset",
-                    "de": "Manueller Offset"
+                    "de": "Manueller Offset",
+                    "ru": "Manual offset",
+                    "pt": "Manual offset",
+                    "nl": "Manual offset",
+                    "fr": "Manual offset",
+                    "it": "Manual offset",
+                    "es": "Manual offset",
+                    "pl": "Manual offset",
+                    "uk": "Manual offset",
+                    "zh-cn": "Manual offset"
                   },
                   "value": "manual"
                 }
@@ -1190,33 +2293,73 @@
               "default": "auto",
               "help": {
                 "en": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
-                "de": "Auto: Baselines pro Gerät; Fake-SM-Energie = Σ max(eTotal−Baseline, 0). Manuell: global eTotal − Offset. Details: README."
+                "de": "Auto: Baselines pro Gerät; Fake-SM-Energie = Σ max(eTotal−Baseline, 0). Manuell: global eTotal − Offset. Details: README.",
+                "ru": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "pt": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "nl": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "fr": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "it": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "es": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "pl": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "uk": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README.",
+                "zh-cn": "Auto: per-device baselines; Fake-SM energy = Σ max(eTotal−baseline, 0). Manual: global eTotal − offset. Details: README."
               },
               "xs": 12,
               "sm": 6,
-              "md": 6
+              "md": 6,
+              "lg": 6,
+              "xl": 6
             },
             "eTotalOffsetKwh": {
               "type": "number",
               "label": {
                 "en": "eTotal offset (kWh, manual mode)",
-                "de": "eTotal-Offset (kWh, manueller Modus)"
+                "de": "eTotal-Offset (kWh, manueller Modus)",
+                "ru": "eTotal offset (kWh, manual mode)",
+                "pt": "eTotal offset (kWh, manual mode)",
+                "nl": "eTotal offset (kWh, manual mode)",
+                "fr": "eTotal offset (kWh, manual mode)",
+                "it": "eTotal offset (kWh, manual mode)",
+                "es": "eTotal offset (kWh, manual mode)",
+                "pl": "eTotal offset (kWh, manual mode)",
+                "uk": "eTotal offset (kWh, manual mode)",
+                "zh-cn": "eTotal offset (kWh, manual mode)"
               },
               "help": {
                 "en": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
-                "de": "Nur im manuellen Modus. Bei Mehr-WR Auto-Baselines bevorzugen."
+                "de": "Nur im manuellen Modus. Bei Mehr-WR Auto-Baselines bevorzugen.",
+                "ru": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "pt": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "nl": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "fr": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "it": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "es": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "pl": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "uk": "Only in Manual mode. Prefer Auto baselines for multi-WR.",
+                "zh-cn": "Only in Manual mode. Prefer Auto baselines for multi-WR."
               },
               "default": 0,
               "hidden": "data.eOffsetMode !== 'manual'",
               "xs": 12,
               "sm": 6,
-              "md": 6
+              "md": 6,
+              "lg": 6,
+              "xl": 6
             },
             "resetEnergyBaselinesBtn": {
               "type": "sendTo",
               "label": {
                 "en": "Reset energy baselines",
-                "de": "Energie-Baselines zurücksetzen"
+                "de": "Energie-Baselines zurücksetzen",
+                "ru": "Reset energy baselines",
+                "pt": "Reset energy baselines",
+                "nl": "Reset energy baselines",
+                "fr": "Reset energy baselines",
+                "it": "Reset energy baselines",
+                "es": "Reset energy baselines",
+                "pl": "Reset energy baselines",
+                "uk": "Reset energy baselines",
+                "zh-cn": "Reset energy baselines"
               },
               "command": "resetEnergyBaselines",
               "jsonData": "{}",
@@ -1226,18 +2369,38 @@
               "variant": "outlined",
               "help": {
                 "en": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
-                "de": "Löscht Baselines; nächste Samples sperren neu. Kann Solar.web-Energie springen — nur bewusst nutzen."
+                "de": "Löscht Baselines; nächste Samples sperren neu. Kann Solar.web-Energie springen — nur bewusst nutzen.",
+                "ru": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "pt": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "nl": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "fr": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "it": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "es": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "pl": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "uk": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally.",
+                "zh-cn": "Clears baselines; next samples re-lock. May jump Solar.web energy — use only intentionally."
               },
               "xs": 12,
               "sm": 6,
               "md": 4,
-              "hidden": "data.eOffsetMode === 'manual'"
+              "hidden": "data.eOffsetMode === 'manual'",
+              "lg": 4,
+              "xl": 4
             },
             "_fakeSmHeader": {
               "type": "header",
               "text": {
                 "en": "Fake Smart Meter (what Gen24 sees)",
-                "de": "Fake Smart Meter (was der Gen24 sieht)"
+                "de": "Fake Smart Meter (was der Gen24 sieht)",
+                "ru": "Fake Smart Meter (what Gen24 sees)",
+                "pt": "Fake Smart Meter (what Gen24 sees)",
+                "nl": "Fake Smart Meter (what Gen24 sees)",
+                "fr": "Fake Smart Meter (what Gen24 sees)",
+                "it": "Fake Smart Meter (what Gen24 sees)",
+                "es": "Fake Smart Meter (what Gen24 sees)",
+                "pl": "Fake Smart Meter (what Gen24 sees)",
+                "uk": "Fake Smart Meter (what Gen24 sees)",
+                "zh-cn": "Fake Smart Meter (what Gen24 sees)"
               },
               "size": 3,
               "xs": 12
@@ -1246,38 +2409,80 @@
               "type": "text",
               "label": {
                 "en": "Listen address",
-                "de": "Listen-Adresse"
+                "de": "Listen-Adresse",
+                "ru": "Listen address",
+                "pt": "Listen address",
+                "nl": "Listen address",
+                "fr": "Listen address",
+                "it": "Listen address",
+                "es": "Listen address",
+                "pl": "Listen address",
+                "uk": "Listen address",
+                "zh-cn": "Listen address"
               },
               "default": "0.0.0.0",
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "modbusPort": {
               "type": "number",
               "label": {
                 "en": "Port (Gen24 usually 502)",
-                "de": "Port (Gen24 meist 502)"
+                "de": "Port (Gen24 meist 502)",
+                "ru": "Port (Gen24 usually 502)",
+                "pt": "Port (Gen24 usually 502)",
+                "nl": "Port (Gen24 usually 502)",
+                "fr": "Port (Gen24 usually 502)",
+                "it": "Port (Gen24 usually 502)",
+                "es": "Port (Gen24 usually 502)",
+                "pl": "Port (Gen24 usually 502)",
+                "uk": "Port (Gen24 usually 502)",
+                "zh-cn": "Port (Gen24 usually 502)"
               },
               "default": 502,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "fakeUniqueId": {
               "type": "number",
               "label": {
                 "en": "Fake unique ID / Location",
-                "de": "Fake Unique-ID / Location"
+                "de": "Fake Unique-ID / Location",
+                "ru": "Fake unique ID / Location",
+                "pt": "Fake unique ID / Location",
+                "nl": "Fake unique ID / Location",
+                "fr": "Fake unique ID / Location",
+                "it": "Fake unique ID / Location",
+                "es": "Fake unique ID / Location",
+                "pl": "Fake unique ID / Location",
+                "uk": "Fake unique ID / Location",
+                "zh-cn": "Fake unique ID / Location"
               },
               "help": {
                 "en": "Internal Location id (usually 3). Not the Modbus address.",
-                "de": "Interne Location-ID (meist 3). Nicht die Modbus-Adresse."
+                "de": "Interne Location-ID (meist 3). Nicht die Modbus-Adresse.",
+                "ru": "Internal Location id (usually 3). Not the Modbus address.",
+                "pt": "Internal Location id (usually 3). Not the Modbus address.",
+                "nl": "Internal Location id (usually 3). Not the Modbus address.",
+                "fr": "Internal Location id (usually 3). Not the Modbus address.",
+                "it": "Internal Location id (usually 3). Not the Modbus address.",
+                "es": "Internal Location id (usually 3). Not the Modbus address.",
+                "pl": "Internal Location id (usually 3). Not the Modbus address.",
+                "uk": "Internal Location id (usually 3). Not the Modbus address.",
+                "zh-cn": "Internal Location id (usually 3). Not the Modbus address."
               },
               "default": 3,
               "xs": 12,
               "sm": 6,
-              "md": 3
+              "md": 3,
+              "lg": 3,
+              "xl": 3
             },
             "u1": {
               "type": "number",
@@ -1285,7 +2490,9 @@
               "default": 237,
               "xs": 12,
               "sm": 4,
-              "md": 2
+              "md": 2,
+              "lg": 2,
+              "xl": 2
             },
             "u2": {
               "type": "number",
@@ -1293,7 +2500,9 @@
               "default": 237,
               "xs": 12,
               "sm": 4,
-              "md": 2
+              "md": 2,
+              "lg": 2,
+              "xl": 2
             },
             "u3": {
               "type": "number",
@@ -1301,24 +2510,46 @@
               "default": 239,
               "xs": 12,
               "sm": 4,
-              "md": 2
+              "md": 2,
+              "lg": 2,
+              "xl": 2
             },
             "frequency": {
               "type": "number",
               "label": {
                 "en": "Frequency (Hz)",
-                "de": "Frequenz (Hz)"
+                "de": "Frequenz (Hz)",
+                "ru": "Frequency (Hz)",
+                "pt": "Frequency (Hz)",
+                "nl": "Frequency (Hz)",
+                "fr": "Frequency (Hz)",
+                "it": "Frequency (Hz)",
+                "es": "Frequency (Hz)",
+                "pl": "Frequency (Hz)",
+                "uk": "Frequency (Hz)",
+                "zh-cn": "Frequency (Hz)"
               },
               "default": 50,
               "xs": 12,
               "sm": 4,
-              "md": 2
+              "md": 2,
+              "lg": 2,
+              "xl": 2
             },
             "_labHeader": {
               "type": "header",
               "text": {
                 "en": "Lab / FOTA (dangerous)",
-                "de": "Lab / FOTA (gefährlich)"
+                "de": "Lab / FOTA (gefährlich)",
+                "ru": "Lab / FOTA (dangerous)",
+                "pt": "Lab / FOTA (dangerous)",
+                "nl": "Lab / FOTA (dangerous)",
+                "fr": "Lab / FOTA (dangerous)",
+                "it": "Lab / FOTA (dangerous)",
+                "es": "Lab / FOTA (dangerous)",
+                "pl": "Lab / FOTA (dangerous)",
+                "uk": "Lab / FOTA (dangerous)",
+                "zh-cn": "Lab / FOTA (dangerous)"
               },
               "size": 3,
               "xs": 12
@@ -1329,18 +2560,34 @@
                 "en": "Enable lab/FOTA admin commands",
                 "de": "Lab-/FOTA-Admin-Befehle aktivieren",
                 "fr": "Activer les commandes admin lab/FOTA",
-                "es": "Activar comandos admin lab/FOTA"
+                "es": "Activar comandos admin lab/FOTA",
+                "ru": "Enable lab/FOTA admin commands",
+                "pt": "Enable lab/FOTA admin commands",
+                "nl": "Enable lab/FOTA admin commands",
+                "it": "Enable lab/FOTA admin commands",
+                "pl": "Enable lab/FOTA admin commands",
+                "uk": "Enable lab/FOTA admin commands",
+                "zh-cn": "Enable lab/FOTA admin commands"
               },
               "help": {
                 "en": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
                 "de": "Standard aus. Wenn an, sind sendTo Lab/FOTA/Reboot/AES erlaubt (nur Lab-Sticks). Nie an Produktionsanlagen aktivieren.",
                 "fr": "Désactivé par défaut. Si activé, autorise sendTo lab/FOTA/reboot/AES (sticks lab uniquement).",
-                "es": "Desactivado por defecto. Si está activo, permite sendTo lab/FOTA/reboot/AES (solo sticks de lab)."
+                "es": "Desactivado por defecto. Si está activo, permite sendTo lab/FOTA/reboot/AES (solo sticks de lab).",
+                "ru": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "pt": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "nl": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "it": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "pl": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "uk": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants.",
+                "zh-cn": "Off by default. When on, sendTo lab/FOTA/reboot/AES commands are allowed (lab sticks only). Never enable on production plants."
               },
               "default": false,
               "xs": 12,
               "sm": 6,
-              "md": 6
+              "md": 6,
+              "lg": 6,
+              "xl": 6
             }
           }
         }

@@ -4,13 +4,13 @@
  * Smoke-run without js-controller: Modbus + optional Growatt OpenAPI.
  *
  * Usage:
- *   set GROWATT_TOKEN=...
- *   node run-standalone.js [--port 1502]
+ *   node test/manual-run-standalone.js --port 1502 --token <openapi-token> [--device-sn SN] [--device-type min] [--plant-id ID] [--poll-s 60] [--e-offset 0]
  */
 
-const { GrowattOpenApiClient } = require('./lib/growattOpenApi');
-const { Smoother } = require('./lib/smoother');
-const { FroniusModbusServer } = require('./lib/modbusServer');
+const path = require('path');
+const { GrowattOpenApiClient } = require(path.join(__dirname, '..', 'lib', 'growattOpenApi'));
+const { Smoother } = require(path.join(__dirname, '..', 'lib', 'smoother'));
+const { FroniusModbusServer } = require(path.join(__dirname, '..', 'lib', 'modbusServer'));
 
 function arg(name, fallback) {
     const i = process.argv.indexOf(name);
@@ -21,12 +21,15 @@ function arg(name, fallback) {
 }
 
 async function main() {
-    const port = Number(arg('--port', process.env.MODBUS_PORT || 1502));
-    const token = process.env.GROWATT_TOKEN || '';
-    const deviceSn = process.env.GROWATT_DEVICE_SN || 'FRJ7CJD0S7';
-    const deviceType = process.env.GROWATT_DEVICE_TYPE || 'min';
+    const port = Number(arg('--port', 1502));
+    const token = String(arg('--token', ''));
+    const deviceSn = String(arg('--device-sn', 'FRJ7CJD0S7'));
+    const deviceType = String(arg('--device-type', 'min'));
+    const plantId = String(arg('--plant-id', '10053900'));
+    const pollS = Number(arg('--poll-s', 60));
+    const eOffset = Number(arg('--e-offset', 0));
 
-    const smoother = new Smoother({ eTotalOffsetKwh: Number(process.env.E_OFFSET || 0) });
+    const smoother = new Smoother({ eTotalOffsetKwh: eOffset });
     const modbus = new FroniusModbusServer({
         host: '0.0.0.0',
         port,
@@ -42,7 +45,7 @@ async function main() {
               token,
               deviceSn,
               deviceType,
-              plantId: process.env.GROWATT_PLANT_ID || '10053900',
+              plantId,
               log: console.log,
           })
         : null;
@@ -62,7 +65,7 @@ async function main() {
     }
 
     await poll();
-    setInterval(poll, Number(process.env.POLL_S || 60) * 1000);
+    setInterval(poll, pollS * 1000);
 
     setInterval(() => {
         const r = smoother.update(lastSample.power_w, lastSample.e_total_kwh, undefined, 5);
@@ -79,10 +82,10 @@ async function main() {
         );
     }, 5000);
 
-    console.log(`Standalone Fake SM on :${port} (set GROWATT_TOKEN for live cloud)`);
+    console.log(`Standalone Fake SM on :${port} (pass --token for live cloud)`);
 }
 
 main().catch((err) => {
     console.error(err);
-    process.exit(1);
+    throw err;
 });

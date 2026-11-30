@@ -351,7 +351,7 @@ class FroniusFakeSm extends utils.Adapter {
         const cloudAuth = isShineCloudAuth(this) ? 'shine' : 'openapi';
         const effPollS = effectivePollIntervalS(this);
         const firstDelayMs = Math.max(15, Math.min(effPollS, 60)) * 1000;
-        this._pollTimer = setTimeout(() => {
+        this._pollTimer = globalThis.setTimeout(() => {
             pollOnce(this)
                 .catch((err) => this.log.error(`Poll error: ${err && err.stack ? err.stack : err}`))
                 .finally(() => scheduleNextPoll(this));
@@ -502,7 +502,7 @@ class FroniusFakeSm extends utils.Adapter {
                     const { markLocalSetupVerified } = require('./lib/localProxy');
                     const sn = deferred === true ? '' : String(deferred);
                     // Persist after quiet window so the stick's first TCP session survives
-                    setTimeout(() => {
+                    globalThis.setTimeout(() => {
                         void markLocalSetupVerified(this, sn).catch((err) => {
                             this.log.warn(
                                 `deferred markLocalSetupVerified: ${err && err.message ? err.message : err}`,
@@ -695,16 +695,16 @@ class FroniusFakeSm extends utils.Adapter {
                 this._frameCapture.stop('unload');
             }
             if (this._pollTimer) {
-                clearTimeout(this._pollTimer);
+                globalThis.clearTimeout(this._pollTimer);
             }
             if (this._smoothTimer) {
-                clearTimeout(this._smoothTimer);
+                globalThis.clearTimeout(this._smoothTimer);
             }
             if (this._persistLayoutTimer) {
-                clearTimeout(this._persistLayoutTimer);
+                globalThis.clearTimeout(this._persistLayoutTimer);
             }
             if (this._persistPublishedTimer) {
-                clearTimeout(this._persistPublishedTimer);
+                globalThis.clearTimeout(this._persistPublishedTimer);
                 this._persistPublishedTimer = null;
             }
             stopStickOnlineMonitor(this);
@@ -717,7 +717,7 @@ class FroniusFakeSm extends utils.Adapter {
                 }
                 await Promise.race([
                     Promise.resolve(stoppable.stop()).catch(() => undefined),
-                    new Promise((r) => setTimeout(r, ms)),
+                    new Promise((r) => globalThis.setTimeout(r, ms)),
                 ]);
             };
             await stopWithBudget(this.localServer);
@@ -729,7 +729,7 @@ class FroniusFakeSm extends utils.Adapter {
                     persistLastPublishedNative(this).catch((err) => {
                         this.log.debug(`persistLastPublishedNative: ${err.message}`);
                     }),
-                    new Promise((r) => setTimeout(r, 800)),
+                    new Promise((r) => globalThis.setTimeout(r, 800)),
                 ]);
             } catch (err) {
                 this.log.debug(`persistLastPublishedNative: ${err.message}`);
