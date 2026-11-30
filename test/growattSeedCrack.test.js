@@ -9,9 +9,11 @@ const {
     recoverSessionKey,
     recoverSessionKeyAsync,
     predictSeedTiers,
+    advanceSeedHint,
     centerOutSeeds,
     DEFAULT_SEED_RATE,
     MARGIN_FLOOR,
+    LAST_SEED_RADIUS,
     resetWarmWorker,
 } = require('../lib/growattSeedCrack');
 const { AesSession, redactKey } = require('../lib/growattAesSession');
@@ -31,8 +33,12 @@ assert.strictEqual(redactKey('ab'), '****');
 {
     const t0 = 1_000_000;
     const tiers = predictSeedTiers({ seed: 109817, at: t0 }, t0 + 545_000);
-    assert.ok(tiers.length >= 1);
-    const [lo, hi, center] = tiers[0];
+    assert.ok(tiers.length >= 2, 'last-seed + predicted');
+    const [lastLo, lastHi, lastCenter] = tiers[0];
+    assert.strictEqual(lastCenter, 109817);
+    assert.ok(109817 >= lastLo && 109817 < lastHi);
+    assert.ok(lastHi - lastLo <= 2 * LAST_SEED_RADIUS + 2);
+    const [lo, hi, center] = tiers[1];
     assert.ok(164015 >= lo && 164015 < hi, `predicted window [${lo},${hi}) must contain 164015`);
     assert.ok(center != null, 'predicted tier must carry center for center-out');
     // Tighter margin: floor 1000 + 0.05*100*545 = 3725
@@ -40,12 +46,37 @@ assert.strictEqual(redactKey('ab'), '****');
     assert.ok(hi - lo <= 2 * margin + 2, `window too wide: ${hi - lo}`);
 }
 
+// Reuse after long dt: last seed still first tier (avoids ~45s scan from 0)
+{
+    const t0 = 1_000_000;
+    const last = 890314;
+    const tiers = predictSeedTiers({ seed: last, at: t0, rate: 100 }, t0 + 600_000);
+    assert.strictEqual(tiers[0][2], last);
+    assert.ok(last >= tiers[0][0] && last < tiers[0][1]);
+    const pred = tiers[1][2];
+    assert.ok(pred > last + 50_000, 'pred advanced');
+    assert.ok(last < tiers[1][0], 'last seed outside predicted window (lab overshoot)');
+}
+
 // Adaptive rate: faster rate widens pred
 {
     const t0 = 1_000_000;
     const slow = predictSeedTiers({ seed: 100000, at: t0, rate: 50 }, t0 + 100_000);
     const fast = predictSeedTiers({ seed: 100000, at: t0, rate: 200 }, t0 + 100_000);
-    assert.ok(fast[0][2] > slow[0][2], 'higher rate → higher pred center');
+    assert.ok(fast[1][2] > slow[1][2], 'higher rate → higher pred center');
+}
+
+// Same-seed HIT must not refresh `at`
+{
+    const prev = { seed: 890314, at: 1_000_000, rate: 100 };
+    const same = advanceSeedHint(prev, 890314, 1_600_000);
+    assert.strictEqual(same.at, 1_000_000);
+    assert.strictEqual(same.seed, 890314);
+    assert.strictEqual(same.rate, 100);
+    const advanced = advanceSeedHint(prev, 951476, 1_600_000);
+    assert.strictEqual(advanced.at, 1_600_000);
+    assert.strictEqual(advanced.seed, 951476);
+    assert.ok(advanced.rate > 10);
 }
 
 // Center-out visits center first, then neighbors
@@ -56,7 +87,10 @@ assert.strictEqual(redactKey('ab'), '****');
 }
 
 const cap = path.join(__dirname, '..', '..', 'fw-analysis', 'captures', 'capture-2026-11-23T19-30-09.log');
-assert.ok(fs.existsSync(cap), 'capture missing');
+if (!fs.existsSync(cap)) {
+    console.log('growattSeedCrack.test.js OK (prediction only; capture missing)');
+    process.exit(0);
+}
 let upRaw = null;
 for (const ln of fs.readFileSync(cap, 'utf8').split(/\r?\n/)) {
     const m = ln.match(/hex=([0-9a-fA-F]+)/);
