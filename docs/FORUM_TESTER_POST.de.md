@@ -1,7 +1,8 @@
 # Forum-Post (Tester) — Copy & paste
 
-**Kategorie:** Tester → Adapter noch nicht im offiziellen Repo  
-**Titel:** `[Tester] fronius-fake-sm — Fake Fronius Smart Meter (Gen24) aus Growatt Cloud/Stick`
+**Kategorie:** Tester → …nicht in offiziellem Repo  
+**Titel:** `Test Adapter fronius-fake-sm v0.5.x`  
+**Forum:** https://forum.iobroker.net/category/ (Unterkategorie „…nicht in offiziellem Repo“)
 
 ---
 
@@ -11,18 +12,22 @@ ich suche Tester für einen neuen Adapter:
 
 **ioBroker.fronius-fake-sm** — leichter Fake Fronius Smart Meter (Modbus TCP) für Gen24 als Erzeugerzähler / Sekundärzähler. Datenquelle v1: **Growatt OpenAPI (Cloud)** oder optional **lokaler ShineWiFi-X-Proxy** (`:5279`).
 
-## Repo / Install (noch nicht auf npm / Latest — oder frisch veröffentlicht)
+## Aktuelle Testversion
 
+- Version: **0.5.55** (GitHub `main`)
 - GitHub: https://github.com/passuff/ioBroker.fronius-fake-sm
-- Install über Admin → Adapter → **von GitHub** (URL):
+- Issue/Feedback: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1
+- npm / Latest: noch nicht (Forum-Validierung zuerst)
+
+## Installation
+
+Im ioBroker-Admin → Adapter → **von GitHub / eigener URL**:
 
 ```
 https://github.com/passuff/ioBroker.fronius-fake-sm/tarball/main
 ```
 
-Alternativ, sobald auf npm: Adapter-Suche nach `fronius-fake-sm` (Latest).
-
-Hardware-Matrix und Limits: README → **Supported hardware**.
+Anschließend Instanz anlegen. Hardware-Matrix: README → **Supported hardware**.
 
 ## Was bitte testen?
 
@@ -47,8 +52,6 @@ Hardware-Matrix und Limits: README → **Supported hardware**.
 - Linux Port 502 oft `setcap` / Privilegien nötig
 - Registermap angelehnt an pelle8 Fake-SM (**kein Fork**)
 
-Feedback gerne hier oder als GitHub Issue: https://github.com/passuff/ioBroker.fronius-fake-sm/issues  
-
-Danke!
+Feedback gerne hier oder als GitHub Issue. Danke!
 
 *(Optional / freiwillig: Wer den Adapter hilfreich findet und etwas zurückgeben möchte — [PayPal](https://paypal.me/MichaelHeckler). Der Adapter bleibt kostenlos.)*

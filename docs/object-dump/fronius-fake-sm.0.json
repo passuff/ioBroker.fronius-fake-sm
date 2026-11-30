@@ -1,0 +1,667 @@
+{
+  "objects": [
+    {
+      "_id": "fronius-fake-sm.0.info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.connection",
+      "type": "state",
+      "common": {
+        "name": "Connected to source API",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.modbusListening",
+      "type": "state",
+      "common": {
+        "name": "Modbus TCP server listening",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.modbusPort",
+      "type": "state",
+      "common": {
+        "name": "Actual Modbus TCP listen port",
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 502
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.modbusClientConnected",
+      "type": "state",
+      "common": {
+        "name": "Gen24 Modbus TCP client connected",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.gen24MeterVisible",
+      "type": "state",
+      "common": {
+        "name": "Gen24 Solar API sees Fake-SM Loc",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.gen24MeterPower",
+      "type": "state",
+      "common": {
+        "name": "Gen24 Fake-SM power from Solar API",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.gen24MeterLastSeen",
+      "type": "state",
+      "common": {
+        "name": "Last time Gen24 reported Fake-SM Visible",
+        "type": "number",
+        "role": "value.time",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.lastPoll",
+      "type": "state",
+      "common": {
+        "name": "Last successful cloud poll",
+        "type": "number",
+        "role": "value.time",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.lastError",
+      "type": "state",
+      "common": {
+        "name": "Last error message",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.enabledDeviceCount",
+      "type": "state",
+      "common": {
+        "name": "Enabled devices feeding Fake SM",
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.froniusIp",
+      "type": "state",
+      "common": {
+        "name": "Selected Fronius IP",
+        "type": "string",
+        "role": "info.ip",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.froniusPvW",
+      "type": "state",
+      "common": {
+        "name": "Fronius site PV power (daylight proxy)",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.froniusUtil",
+      "type": "state",
+      "common": {
+        "name": "Fronius PV utilisation of rated power",
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.expectedGrowattW",
+      "type": "state",
+      "common": {
+        "name": "Expected Growatt power from Fronius utilisation",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.lastNonZeroPower",
+      "type": "state",
+      "common": {
+        "name": "Timestamp of last non-zero Growatt power",
+        "type": "number",
+        "role": "value.time",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.advertisedModbusIp",
+      "type": "state",
+      "common": {
+        "name": "ioBroker IP for Gen24 config",
+        "type": "string",
+        "role": "info.ip",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.lastPublishedEProduced",
+      "type": "state",
+      "common": {
+        "name": "Last Fake-SM eProduced published to Fronius",
+        "type": "number",
+        "role": "value.energy",
+        "unit": "kWh",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.eBaselineSum",
+      "type": "state",
+      "common": {
+        "name": "Sum of active device eBaselines (auto mode)",
+        "type": "number",
+        "role": "value.energy",
+        "unit": "kWh",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter",
+      "type": "channel",
+      "common": {
+        "name": "Meter values served to Fronius"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter.power",
+      "type": "state",
+      "common": {
+        "name": "Raw cloud power (sum)",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter.powerSmooth",
+      "type": "state",
+      "common": {
+        "name": "Smoothed power (Modbus)",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter.eProduced",
+      "type": "state",
+      "common": {
+        "name": "Produced energy (Modbus)",
+        "type": "number",
+        "role": "value.energy",
+        "unit": "kWh",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter.eTotalCloud",
+      "type": "state",
+      "common": {
+        "name": "Cloud eTotal (sum)",
+        "type": "number",
+        "role": "value.energy",
+        "unit": "kWh",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.meter.current1",
+      "type": "state",
+      "common": {
+        "name": "Phase 1 current",
+        "type": "number",
+        "role": "value.current",
+        "unit": "A",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localEnabled",
+      "type": "state",
+      "common": {
+        "name": "Local connection active",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localConnection",
+      "type": "state",
+      "common": {
+        "name": "Local stick proxy connected",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localCalibrated",
+      "type": "state",
+      "common": {
+        "name": "Local record layout calibrated",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickSn",
+      "type": "state",
+      "common": {
+        "name": "Connected stick serial",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localIpHint",
+      "type": "state",
+      "common": {
+        "name": "ioBroker IP for stick server redirect",
+        "type": "string",
+        "role": "info.ip",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.lastLocalFrame",
+      "type": "state",
+      "common": {
+        "name": "Last local stick frame",
+        "type": "number",
+        "role": "value.time",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.setupStatus",
+      "type": "state",
+      "common": {
+        "name": "Local stick setup status",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localNetworkHint",
+      "type": "state",
+      "common": {
+        "name": "Local network analysis summary",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickOnline",
+      "type": "state",
+      "common": {
+        "name": "Stick online (Shine or local proxy)",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickOnlineLabel",
+      "type": "state",
+      "common": {
+        "name": "Stick online status label",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": "WR nicht verbunden"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickStatus",
+      "type": "state",
+      "common": {
+        "name": "Unified stick status (Shine + proxy + SERVERIP)",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickTarget",
+      "type": "state",
+      "common": {
+        "name": "Stick SERVERIP target label",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": "unbekannt"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickFw",
+      "type": "state",
+      "common": {
+        "name": "Stick firmware version (Shine best-effort)",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localFrameStatus",
+      "type": "state",
+      "common": {
+        "name": "Local frame decode health",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localFrameUnknown",
+      "type": "state",
+      "common": {
+        "name": "Local frames unknown / undecodable",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.proxyClientCount",
+      "type": "state",
+      "common": {
+        "name": "Active stick TCP sessions on local proxy",
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localSetupVerified",
+      "type": "state",
+      "common": {
+        "name": "Local stick setup verified",
+        "type": "boolean",
+        "role": "indicator",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.localWorkflowStatus",
+      "type": "state",
+      "common": {
+        "name": "Local workflow status summary",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.wfStickConfigured",
+      "type": "state",
+      "common": {
+        "name": "ShineWifi stick configured label",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": "nicht konfiguriert"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.wfLocalConnected",
+      "type": "state",
+      "common": {
+        "name": "Local stick connection label",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": "nicht hergestellt"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.info.stickRedirectSummary",
+      "type": "state",
+      "common": {
+        "name": "Per-stick redirect summary on local proxy",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local",
+      "type": "channel",
+      "common": {
+        "name": "Local stick values"
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local.pacW",
+      "type": "state",
+      "common": {
+        "name": "Local AC power",
+        "type": "number",
+        "role": "value.power",
+        "unit": "W",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local.eTotalKwh",
+      "type": "state",
+      "common": {
+        "name": "Local eTotal",
+        "type": "number",
+        "role": "value.energy",
+        "unit": "kWh",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local.vac1",
+      "type": "state",
+      "common": {
+        "name": "Local AC voltage L1",
+        "type": "number",
+        "role": "value.voltage",
+        "unit": "V",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local.fac",
+      "type": "state",
+      "common": {
+        "name": "Local AC frequency",
+        "type": "number",
+        "role": "value.frequency",
+        "unit": "Hz",
+        "read": true,
+        "write": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "fronius-fake-sm.0.local.recordType",
+      "type": "state",
+      "common": {
+        "name": "Local record type key",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    }
+  ],
+  "exportedAt": "2026-11-30T23:05:18.792Z",
+  "note": "Template from io-package instanceObjects; replace with live Admin export for Latest PR if available."
+}

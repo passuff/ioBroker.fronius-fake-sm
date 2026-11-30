@@ -1,0 +1,1 @@
+# Object dump for Latest PR\n\nLive dump preferred (Admin → Objects → export ronius-fake-sm.0).\n\nTemplate generated from io-package.json instanceObjects: [object-dump/fronius-fake-sm.0.json](object-dump/fronius-fake-sm.0.json).\n\nSee https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md\n
