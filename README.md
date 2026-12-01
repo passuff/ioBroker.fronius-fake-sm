@@ -125,6 +125,9 @@ Free adapter. If it helps you, a voluntary donation is welcome.
 [![Donate with PayPal](admin/paypal-donate-button.png)](https://paypal.me/MichaelHeckler)
 
 ## Changelog
+### 0.5.56 (2026-12-01)
+
+- (Passuff) Validate npm Trusted Publishing via OIDC tag deploy
 
 ### 0.5.55
 

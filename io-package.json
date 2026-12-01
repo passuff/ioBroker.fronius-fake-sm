@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "fronius-fake-sm",
-    "version": "0.5.55",
+    "version": "0.5.56",
     "news": {
+      "0.5.56": {
+        "en": "Validate npm Trusted Publishing via OIDC tag deploy",
+        "de": "Validieren Sie npm Trusted Publishing per OIDC Tag Deploy",
+        "ru": "Подтвердите доверенную публикацию npm с помощью развертывания тегов OIDC",
+        "pt": "Valide o npm Trusted Publishing via OIDC tag deploy",
+        "nl": "Valideer npm Trusted Publishing via de implementatie van OIDC-tags",
+        "fr": "Validez npm Trusted Publishing via OIDC tag deploy",
+        "it": "Convalida npm Trusted Publishing con OIDC tag deploy",
+        "es": "Validar npm Trusted Publishing mediante OIDC tag deploy",
+        "pl": "Sprawdzanie poprawności npm Trusted Publishing za pomocą wdrożenia tagów OIDC",
+        "uk": "Перевірка довіреної публікації npm за допомогою розгортання мітки OIDC",
+        "zh-cn": "通过 OIDC 标签部署验证 npm 可信发布"
+      },
       "0.5.55": {
         "en": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env)",
         "de": "Schnellerer AES-Seed-Recover; Stick-Gap-Watch; lokal Fake-SM powerSmooth 0,5W; compact-sicher (kein process.env)",
@@ -80,19 +93,6 @@
         "pl": "Single stick session (drop zombies); unknown-FW frame health warning; proxyClientCount [pl]",
         "uk": "Single stick session (drop zombies); unknown-FW frame health warning; proxyClientCount [uk]",
         "zh-cn": "Single stick session (drop zombies); unknown-FW frame health warning; proxyClientCount [zh-cn]"
-      },
-      "0.5.49": {
-        "en": "dropProxyClients sendTo for handshake capture; no boot native write for pending",
-        "de": "dropProxyClients sendTo für Handshake-Capture; kein Boot-Native-Write für pending",
-        "ru": "dropProxyClients sendTo for handshake capture; no boot native write for pending [ru]",
-        "pt": "dropProxyClients sendTo for handshake capture; no boot native write for pending [pt]",
-        "nl": "dropProxyClients sendTo for handshake capture; no boot native write for pending [nl]",
-        "fr": "dropProxyClients sendTo for handshake capture; no boot native write for pending [fr]",
-        "it": "dropProxyClients sendTo for handshake capture; no boot native write for pending [it]",
-        "es": "dropProxyClients sendTo for handshake capture; no boot native write for pending [es]",
-        "pl": "dropProxyClients sendTo for handshake capture; no boot native write for pending [pl]",
-        "uk": "dropProxyClients sendTo for handshake capture; no boot native write for pending [uk]",
-        "zh-cn": "dropProxyClients sendTo for handshake capture; no boot native write for pending [zh-cn]"
       }
     },
     "titleLang": {
