@@ -1,8 +1,8 @@
 # Forum-Post (Tester) — Copy & paste
 
-**Kategorie:** Tester → …nicht in offiziellem Repo  
-**Titel:** `Test Adapter fronius-fake-sm v0.5.x`  
-**Forum:** https://forum.iobroker.net/category/ (Unterkategorie „…nicht in offiziellem Repo“)
+**Kategorie:** Tester → Adapter noch nicht im offiziellen Repo  
+**Titel:** `[Tester] fronius-fake-sm — Fake Fronius Smart Meter (Gen24) aus Growatt Cloud/Stick`  
+**Forum:** https://forum.iobroker.net/category/23/%C3%BCber-adapter-noch-nicht-im-offiziellen-repo
 
 ---
 
@@ -14,18 +14,22 @@ ich suche Tester für einen neuen Adapter:
 
 ## Aktuelle Testversion
 
-- Version: **0.5.55** (GitHub `main`)
+- Version: **0.5.56** (npm + GitHub)
+- npm: https://www.npmjs.com/package/iobroker.fronius-fake-sm
 - GitHub: https://github.com/passuff/ioBroker.fronius-fake-sm
 - Issue/Feedback: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1
-- npm / Latest: noch nicht (Forum-Validierung zuerst)
+- Latest-PR (offen): https://github.com/ioBroker/ioBroker.repositories/pull/7337
 
 ## Installation
 
-Im ioBroker-Admin → Adapter → **von GitHub / eigener URL**:
+**Variante A — GitHub (sofort, empfohlen für Tester):**  
+ioBroker-Admin → Adapter → **von GitHub / eigener URL**:
 
 ```
 https://github.com/passuff/ioBroker.fronius-fake-sm/tarball/main
 ```
+
+**Variante B — npm:** Adapter-Suche nach `fronius-fake-sm` (sobald Latest gemerged ist; bis dahin ggf. Custom/GitHub).
 
 Anschließend Instanz anlegen. Hardware-Matrix: README → **Supported hardware**.
 
