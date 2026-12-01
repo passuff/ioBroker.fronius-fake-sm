@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "fronius-fake-sm",
-    "version": "0.5.56",
+    "version": "0.5.57",
     "news": {
+      "0.5.57": {
+        "en": "Repochecker fixes: ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay() instead of custom sleep helpers, news cleanup, dependabot",
+        "de": "Repochecker behebt: ESLint/Prettier mit Lint in CI, Adapter-Core 3.4.x, adapter.delay () statt Schlafhilfen, News Cleanup, Dependabot",
+        "ru": "Исправления Repochecker: ESLint/Prettier с линтом в CI, ядро адаптера 3.4.x, adapter.delay () вместо настраиваемых помощников сна, очистка новостей, dependabot",
+        "pt": "Correções do Repochecker: ESLint/Prettier com lint em CI, adapter-core 3.4.x, adapter.delay () em vez de Sleep Helpers, news cleanup, dependabot",
+        "nl": "Repochecker-oplossingen: ESLINT/mooier met pluis in CI, adapter-core 3.4.x, adapter.delay () in plaats van aangepaste slaaphulpmiddelen, nieuwsopruiming, dependabot",
+        "fr": "Correctifs Repochecker : ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay () au lieu de Custom Sleep Helpers, News Cleanup, dependabot",
+        "it": "Correzioni Repochecker: ESLint/Prettier con lint in CI, adapter-core 3.4.x, adapter.delay () invece di sleep helper personalizzati, news",
+        "es": "Repochecker fixes: ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay () en lugar de ayudantes de sueño personalizados, news cleanup, dependabot",
+        "pl": "Poprawki Repochecker: eSlint/Prettier z włóknem w CI, adapter-core 3.4.x, adapter.delay () zamiast niestandardowych pomocników uśpienia, czyszczenie wiadomości, dependabot",
+        "uk": "Виправлення репочекера: ESLINT/Prettier з lint в CI, адаптер-ядро 3.4.x, адаптер.delay () замість користувацьких помічників сну, очищення новин, dependabot",
+        "zh-cn": "Repochecker 修复：在 CI 中使用 lint 的 ESLint/Prettier、adapter-core 3.4.x、adapter.delay () 代替自定义睡眠助手、新闻清理、dependabot"
+      },
       "0.5.56": {
         "en": "Validate npm Trusted Publishing via OIDC tag deploy",
         "de": "Validieren Sie npm Trusted Publishing per OIDC Tag Deploy",
