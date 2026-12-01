@@ -7,13 +7,17 @@
 
 Lightweight **Fake Fronius Smart Meter** (Modbus TCP) for **Fronius GEN24** as secondary / producer meter. Data comes from **Growatt OpenAPI** (cloud) or an optional **local ShineWiFi-X stick proxy** on TCP `:5279`.
 
+**Side benefit:** it is also a **fast Growatt adapter** — useful plant/inverter readings in ioBroker via cloud OpenAPI/Shine (and optional local stick proxy) **without flashing custom firmware** on the stick (no Grott/custom FW required for the cloud path).
+
+**Scope:** **v1 supports Growatt only** as the external inverter source. Other manufacturers may follow later (same Fake Fronius SM → Gen24 path).
+
 One adapter process:
 
 1. Polls Growatt OpenAPI (default) or receives local stick traffic
 2. Smooths power and integrates energy (anti Solar.web spikes)
 3. Serves Modbus TCP with a Fronius TS65A-3 style register map (inspired by [pelle8/Fake-Fronius-Smartmeter](https://github.com/pelle8/Fake-Fronius-Smartmeter); **not a fork**)
 
-No Mosquitto, no Blockly, no `growatt.0`, no external Python Fake-SM.
+No Mosquitto, no Blockly, no `growatt.0`, no external Python Fake-SM, no stick custom firmware for cloud polling.
 
 German user guide: [docs/de/README.md](docs/de/README.md). Developer notes: [DEVELOPMENT.md](DEVELOPMENT.md).
 
@@ -125,6 +129,14 @@ Free adapter. If it helps you, a voluntary donation is welcome.
 [![Donate with PayPal](admin/paypal-donate-button.png)](https://paypal.me/MichaelHeckler)
 
 ## Changelog
+<!--
+  Placeholder for the next version (at the beginning of the line):
+  ### **WORK IN PROGRESS**
+-->
+### **WORK IN PROGRESS**
+
+- (Passuff) Repochecker fixes: ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay() instead of custom sleep helpers, news cleanup, dependabot
+
 ### 0.5.56 (2026-12-01)
 
 - (Passuff) Validate npm Trusted Publishing via OIDC tag deploy
@@ -133,11 +145,7 @@ Free adapter. If it helps you, a voluntary donation is welcome.
 
 - (Passuff) Faster AES seed-recover (last-seed tier); gap-watch clarification; local Fake-SM powerSmooth 0.5 W; compact-safe config (no process.env)
 
-### 0.5.45
-
-- (Passuff) Document supported Growatt sticks (Wifi-X / Lan-X) and Gen24-only Fronius target
-
-See `io-package.json` `common.news` for the full per-version history.
+Older changes: [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
 
 ## License
 

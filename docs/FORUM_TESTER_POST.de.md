@@ -1,16 +1,28 @@
 # Forum-Post (Tester) — Copy & paste
 
-**Kategorie:** Tester → Adapter noch nicht im offiziellen Repo  
-**Titel:** `[Tester] fronius-fake-sm — Fake Fronius Smart Meter (Gen24) aus Growatt Cloud/Stick`  
-**Forum:** https://forum.iobroker.net/category/23/%C3%BCber-adapter-noch-nicht-im-offiziellen-repo
+**Kategorie:** Deutsch → Tester → **…nicht in offiziellem Repo**  
+**Titel:** `Test Adapter fronius-fake-sm v0.5.x`  
+**Forum:** https://forum.iobroker.net/category/197/...nicht-in-offiziellem-repo  
+**Hinweis:** Wenn du dort nicht posten kannst → @homoran im Chat um Freischaltung bitten.
 
 ---
 
 Hallo,
 
-ich suche Tester für einen neuen Adapter:
+ich suche Tester für einen neuen Adapter: **fronius-fake-sm**.
 
-**ioBroker.fronius-fake-sm** — leichter Fake Fronius Smart Meter (Modbus TCP) für Gen24 als Erzeugerzähler / Sekundärzähler. Datenquelle v1: **Growatt OpenAPI (Cloud)** oder optional **lokaler ShineWiFi-X-Proxy** (`:5279`).
+**Wofür?** Wenn du einen **Fronius GEN24** hast und zusätzlich **Growatt**-WR (oder -Speicher) im Haus, soll der Gen24 die Growatt-Erzeugung sauber als eigenen Erzeugerzähler sehen — z. B. für Solar.web / Lastmanagement / Hybrid-Setups. Dafür braucht man normalerweise einen echten Fronius Smart Meter; dieser Adapter **emuliert** genau so einen Zähler per **Modbus TCP**.
+
+**Was macht er konkret?**
+1. Holt die Growatt-Leistung aus der **Cloud (OpenAPI/Shine)** oder optional **lokal** vom Stick (`ShineWiFi-X`, Port `:5279`).
+2. Glättet Leistung und führt Energie weiter (weniger Sprünge nach Restart).
+3. Stellt dem Gen24 einen **Fake Fronius Smart Meter** als **Sekundärzähler / Erzeugerzähler** bereit (typisch Loc/Unit **3**, Port **502**).
+
+**Nebeneffekt:** Auch ohne Gen24 interessant — der Adapter ist ein **schneller Growatt-Adapter**: Messwerte zügig in ioBroker pollen, **ohne** den Stick mit Custom-Firmware zu flashen (Cloud-Pfad braucht kein Grott/Custom-FW).
+
+**Umfang:** Aktuell **nur Growatt** als Fremd-WR. Weitere Wechselrichter sind optional später denkbar (Fake SM → Gen24 bleibt).
+
+Kein physischer Fronius-SM nötig, kein Mosquitto, kein Blockly, kein separater Python-Fake-SM — alles in **einer** Adapter-Instanz.
 
 ## Aktuelle Testversion
 
@@ -52,7 +64,7 @@ Anschließend Instanz anlegen. Hardware-Matrix: README → **Supported hardware*
 
 - Gen24-UI / Solar API langsamer als 1 s Modbus (1 s Fake-SM ≠ 1 Hz in der Fronius-UI)
 - Stick verlässt abends oft den lokalen Proxy; nur Gap-Warnung — **kein** Auto-Re-Redirect (Shine-Lockout)
-- Nach kaltem Adapter-Restart: AES Seed-Recover typisch &lt;1–2 s
+- Nach kaltem Adapter-Restart: AES Seed-Recover typisch <1–2 s
 - Linux Port 502 oft `setcap` / Privilegien nötig
 - Registermap angelehnt an pelle8 Fake-SM (**kein Fork**)
 

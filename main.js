@@ -20,11 +20,7 @@ const {
     loadLastNonZeroPower,
 } = require('./lib/adapterPoll');
 const { isAutoOffsetMode, getLastPublished } = require('./lib/energyBaselines');
-const {
-    seedEnergyFallback,
-    pushEnergyToModbus,
-    finalizeEnergySeedAfterModbus,
-} = require('./lib/energyBoot');
+const { seedEnergyFallback, pushEnergyToModbus, finalizeEnergySeedAfterModbus } = require('./lib/energyBoot');
 const {
     onModbusClientOpen,
     onModbusClientData,
@@ -182,19 +178,19 @@ class FroniusFakeSm extends utils.Adapter {
             unitId: Number(cfg.modbusUnitId ?? 3),
             fakeUniqueId: Number(cfg.fakeUniqueId ?? 3),
             allowedRemoteIps,
-            log: (m) => this.log.info(m),
-            debug: (m) => this.log.debug(m),
-            error: (m) => this.log.error(m),
-            onClientOpen: (meta) => onModbusClientOpen(this, meta),
-            onClientData: (meta) => onModbusClientData(this, meta),
-            onClientClose: (meta) => onModbusClientClose(this, meta),
+            log: m => this.log.info(m),
+            debug: m => this.log.debug(m),
+            error: m => this.log.error(m),
+            onClientOpen: meta => onModbusClientOpen(this, meta),
+            onClientData: meta => onModbusClientData(this, meta),
+            onClientClose: meta => onModbusClientClose(this, meta),
         });
 
         if (cfg.froniusIp) {
             this.log.info(
-                `Target Fronius ${cfg.froniusIp}` +
-                    (cfg.froniusSerial ? ` SN=${cfg.froniusSerial}` : '') +
-                    ` → set Gen24 Location ${cfg.fakeUniqueId || 3} meter IP to ${cfg.advertisedModbusIp || '<this host>'}`,
+                `Target Fronius ${cfg.froniusIp}${
+                    cfg.froniusSerial ? ` SN=${cfg.froniusSerial}` : ''
+                } → set Gen24 Location ${cfg.fakeUniqueId || 3} meter IP to ${cfg.advertisedModbusIp || '<this host>'}`,
             );
             await this.setStateAsync('info.froniusIp', { val: String(cfg.froniusIp), ack: true });
         }
@@ -217,9 +213,7 @@ class FroniusFakeSm extends utils.Adapter {
                     val: `Modbus lauscht auf Port ${this.modbus.port} (Fallback) — Gen24 muss denselben Port nutzen`,
                     ack: true,
                 });
-                this.log.warn(
-                    `Modbus fallback port ${this.modbus.port} active — Gen24 secondary meter must match`,
-                );
+                this.log.warn(`Modbus fallback port ${this.modbus.port} active — Gen24 secondary meter must match`);
             }
             await publishModbusClientConnected(this, false);
             pushEnergyToModbus(this);
@@ -353,11 +347,11 @@ class FroniusFakeSm extends utils.Adapter {
         const firstDelayMs = Math.max(15, Math.min(effPollS, 60)) * 1000;
         this._pollTimer = globalThis.setTimeout(() => {
             pollOnce(this)
-                .catch((err) => this.log.error(`Poll error: ${err && err.stack ? err.stack : err}`))
+                .catch(err => this.log.error(`Poll error: ${err && err.stack ? err.stack : err}`))
                 .finally(() => scheduleNextPoll(this));
         }, firstDelayMs);
         this.log.info(
-            `Started growatt devices=${this._enabledDevices.map((d) => d.deviceSn).join(',')} ` +
+            `Started growatt devices=${this._enabledDevices.map(d => d.deviceSn).join(',')} ` +
                 `cloudAuth=${cloudAuth} poll=${effPollS}s (cfg=${cfg.pollIntervalS ?? (cloudAuth === 'shine' ? 60 : 120)} ` +
                 `floor=${this._pollFloorS || (cloudAuth === 'shine' ? 60 : 120)}) ` +
                 `night=${cfg.nightPollIntervalS ?? 300}s smooth=${cfg.smoothIntervalS}s ` +
@@ -369,13 +363,13 @@ class FroniusFakeSm extends utils.Adapter {
 
     _getEnabledDevices() {
         const devices = Array.isArray(this.config.devices) ? this.config.devices : [];
-        return devices.filter((d) => d && d.enabled && d.deviceSn);
+        return devices.filter(d => d && d.enabled && d.deviceSn);
     }
 
     _powerFields() {
         return String(this.config.powerFields || '')
             .split(',')
-            .map((s) => s.trim())
+            .map(s => s.trim())
             .filter(Boolean);
     }
 
@@ -393,7 +387,7 @@ class FroniusFakeSm extends utils.Adapter {
                     powerFields: this._powerFields(),
                     powerSign: Number(this.config.powerSign ?? -1),
                     powerKwThreshold: powerKw > 0 ? powerKw : 100,
-                    log: (m) => this.log.info(m),
+                    log: m => this.log.info(m),
                 });
             } else {
                 this._shinePollClient.deviceSn = String(device.deviceSn || '');
@@ -413,7 +407,8 @@ class FroniusFakeSm extends utils.Adapter {
             powerFields: this._powerFields(),
             powerSign: Number(this.config.powerSign ?? -1),
             powerKwThreshold: Number(this.config.powerKwThreshold ?? 0),
-            log: (m) => this.log.info(m),
+            log: m => this.log.info(m),
+            adapter: this,
         });
     }
 
@@ -503,10 +498,8 @@ class FroniusFakeSm extends utils.Adapter {
                     const sn = deferred === true ? '' : String(deferred);
                     // Persist after quiet window so the stick's first TCP session survives
                     globalThis.setTimeout(() => {
-                        void markLocalSetupVerified(this, sn).catch((err) => {
-                            this.log.warn(
-                                `deferred markLocalSetupVerified: ${err && err.message ? err.message : err}`,
-                            );
+                        void markLocalSetupVerified(this, sn).catch(err => {
+                            this.log.warn(`deferred markLocalSetupVerified: ${err && err.message ? err.message : err}`);
                         });
                     }, POST_SETUP_QUIET_MS + 500);
                 }
@@ -633,7 +626,9 @@ class FroniusFakeSm extends utils.Adapter {
         if (obj.command === 'setLabUartAesKey') {
             try {
                 const msg = obj.message || {};
-                const sn = String(msg.sn || this.config.localStickSn || '').trim().toUpperCase();
+                const sn = String(msg.sn || this.config.localStickSn || '')
+                    .trim()
+                    .toUpperCase();
                 const key = String(msg.key || '');
                 const iv = msg.iv != null ? String(msg.iv) : undefined;
                 if (!/^[0-9a-fA-F]{32}$/.test(key)) {
@@ -681,6 +676,7 @@ class FroniusFakeSm extends utils.Adapter {
 
     /**
      * Writable inverter settings (inverter.<sn>.settings.<id>.value).
+     *
      * @param {string} id
      * @param {ioBroker.State|null|undefined} state
      */
@@ -717,7 +713,7 @@ class FroniusFakeSm extends utils.Adapter {
                 }
                 await Promise.race([
                     Promise.resolve(stoppable.stop()).catch(() => undefined),
-                    new Promise((r) => globalThis.setTimeout(r, ms)),
+                    new Promise(r => globalThis.setTimeout(r, ms)),
                 ]);
             };
             await stopWithBudget(this.localServer);
@@ -726,10 +722,10 @@ class FroniusFakeSm extends utils.Adapter {
             try {
                 const { persistLastPublishedNative } = require('./lib/energyBaselines');
                 await Promise.race([
-                    persistLastPublishedNative(this).catch((err) => {
+                    persistLastPublishedNative(this).catch(err => {
                         this.log.debug(`persistLastPublishedNative: ${err.message}`);
                     }),
-                    new Promise((r) => globalThis.setTimeout(r, 800)),
+                    new Promise(r => globalThis.setTimeout(r, 800)),
                 ]);
             } catch (err) {
                 this.log.debug(`persistLastPublishedNative: ${err.message}`);
@@ -751,8 +747,7 @@ class FroniusFakeSm extends utils.Adapter {
 }
 
 if (require.main !== module) {
-    module.exports = (options) => new FroniusFakeSm(options);
+    module.exports = options => new FroniusFakeSm(options);
 } else {
-    // eslint-disable-next-line no-new
     new FroniusFakeSm({});
 }

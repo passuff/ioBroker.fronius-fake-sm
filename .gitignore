@@ -7,7 +7,8 @@ src-admin/build/
 npm-debug.log*
 *.log
 .DS_Store
-.vscode/
+.vscode/*
+!.vscode/settings.json
 .idea/
 .shine-pause-until
 .commitinfo

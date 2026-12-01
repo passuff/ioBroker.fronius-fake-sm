@@ -2,6 +2,10 @@
 
 Leichter **Fake Fronius Smart Meter** (Modbus TCP) für **Fronius GEN24** als Sekundär-/Erzeugerzähler. Datenquelle: **Growatt OpenAPI** (Cloud) oder optional **lokaler ShineWiFi-X-Proxy** auf TCP `:5279`.
 
+**Nebeneffekt:** Gleichzeitig ein **schneller Growatt-Adapter** — Messwerte der Anlage/WR in ioBroker über Cloud OpenAPI/Shine (und optional lokalen Stick-Proxy) **ohne Custom-Firmware** auf dem Stick (kein Grott/Custom-FW nötig für den Cloud-Pfad).
+
+**Umfang:** **v1 nur Growatt** als Fremd-WR. Weitere Wechselrichter-Hersteller sind optional später geplant (gleicher Fake-Fronius-SM → Gen24-Pfad).
+
 Englische Projekt-README (Changelog, License): [../../README.md](../../README.md).
 
 ## Unterstützte Hardware
