@@ -31,7 +31,7 @@ Kein physischer Fronius-SM nötig, kein Mosquitto, kein Blockly, kein separater 
 - GitHub: https://github.com/passuff/ioBroker.fronius-fake-sm
 - Issue/Feedback: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1
 - Früherer Latest-PR (geschlossen): https://github.com/ioBroker/ioBroker.repositories/pull/7337
-- Neuer Latest-PR: folgt nach grünem Recheck
+- Neuer Latest-PR: https://github.com/ioBroker/ioBroker.repositories/pull/7354
 
 ## Installation
 
