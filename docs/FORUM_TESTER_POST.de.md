@@ -1,7 +1,7 @@
 # Forum-Post (Tester) — Copy & paste
 
 **Kategorie:** Deutsch → Tester → **…nicht in offiziellem Repo**  
-**Titel:** `Test Adapter fronius-fake-sm v0.5.x`  
+**Titel:** `Test Adapter fronius-fake-sm v0.5.57`  
 **Forum:** https://forum.iobroker.net/category/197/...nicht-in-offiziellem-repo  
 **Hinweis:** Wenn du dort nicht posten kannst → @homoran im Chat um Freischaltung bitten.
 
@@ -26,11 +26,12 @@ Kein physischer Fronius-SM nötig, kein Mosquitto, kein Blockly, kein separater 
 
 ## Aktuelle Testversion
 
-- Version: **0.5.56** (npm + GitHub)
+- Version: **0.5.57** (npm + GitHub)
 - npm: https://www.npmjs.com/package/iobroker.fronius-fake-sm
 - GitHub: https://github.com/passuff/ioBroker.fronius-fake-sm
 - Issue/Feedback: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1
-- Latest-PR (offen): https://github.com/ioBroker/ioBroker.repositories/pull/7337
+- Früherer Latest-PR (geschlossen): https://github.com/ioBroker/ioBroker.repositories/pull/7337
+- Neuer Latest-PR: folgt nach grünem Recheck
 
 ## Installation
 
