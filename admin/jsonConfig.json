@@ -1261,7 +1261,7 @@
         "stickOnlineLabel": {
           "type": "text",
           "label": "label",
-          "default": "WR nicht verbunden",
+          "default": "Inverter not connected",
           "readOnly": true,
           "hidden": true,
           "xs": 12,

@@ -110,7 +110,7 @@
     },
     "globalDependencies": [
       {
-        "admin": ">=7.6.20"
+        "admin": ">=8.0.0"
       }
     ]
   },
@@ -140,7 +140,7 @@
     "cloudStickRedirectSn": "",
     "stickRedirects": {},
     "stickCloudOnline": false,
-    "stickOnlineLabel": "WR nicht verbunden",
+    "stickOnlineLabel": "Inverter not connected",
     "stickStatusText": "",
     "devices": [],
     "powerFields": "ppv,pac,outPower,powerOfPhotovoltaic,chargePower",
@@ -872,7 +872,7 @@
         "role": "text",
         "read": true,
         "write": false,
-        "def": "WR nicht verbunden"
+        "def": "Inverter not connected"
       },
       "native": {}
     },
@@ -898,7 +898,7 @@
         "role": "text",
         "read": true,
         "write": false,
-        "def": "unbekannt"
+        "def": "unknown"
       },
       "native": {}
     },
@@ -989,7 +989,7 @@
         "role": "text",
         "read": true,
         "write": false,
-        "def": "nicht konfiguriert"
+        "def": "not configured"
       },
       "native": {}
     },
@@ -1002,7 +1002,7 @@
         "role": "text",
         "read": true,
         "write": false,
-        "def": "nicht hergestellt"
+        "def": "not established"
       },
       "native": {}
     },

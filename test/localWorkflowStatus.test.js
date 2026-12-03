@@ -22,7 +22,7 @@ const {
         buildLocalWorkflowStatus({ localSetupPending: false, localSetupVerified: true, localEnabled: true }, true),
         'Einrichtung: erledigt · Verbindung: ja · Lokal: an',
     );
-    assert.strictEqual(buildStickConfiguredLabel({}), 'nicht konfiguriert');
+    assert.strictEqual(buildStickConfiguredLabel({}), 'not configured');
     assert.strictEqual(buildStickConfiguredLabel({ localSetupPending: true }), 'umgeleitet – warte auf Stick');
     assert.strictEqual(buildStickConfiguredLabel({ localSetupVerified: true }), 'konfiguriert');
     assert.strictEqual(
@@ -30,8 +30,8 @@ const {
         'umgeleitet auf diesen Host',
     );
     assert.strictEqual(buildStickConfiguredLabel({ _liveTarget: 'hier' }), 'umgeleitet auf diesen Host');
-    assert.strictEqual(buildLocalConnectedLabel(false), 'nicht hergestellt');
-    assert.strictEqual(buildLocalConnectedLabel(true), 'hergestellt');
+    assert.strictEqual(buildLocalConnectedLabel(false), 'not established');
+    assert.strictEqual(buildLocalConnectedLabel(true), 'established');
 
     const states = {};
     const adapter = {
@@ -46,12 +46,12 @@ const {
     assert.ok(text.includes('umgeleitet'));
     assert.strictEqual(states['info.localWorkflowStatus'], text);
     assert.strictEqual(states['info.wfStickConfigured'], 'umgeleitet – warte auf Stick');
-    assert.strictEqual(states['info.wfLocalConnected'], 'nicht hergestellt');
+    assert.strictEqual(states['info.wfLocalConnected'], 'not established');
     assert.strictEqual(adapter._localConnected, false);
 
     await publishLocalWorkflowStatus(adapter, { connected: true });
     assert.ok(states['info.localWorkflowStatus'].includes('Verbindung: ja'));
-    assert.strictEqual(states['info.wfLocalConnected'], 'hergestellt');
+    assert.strictEqual(states['info.wfLocalConnected'], 'established');
 
     const snapAdapter = {
         config: {

@@ -126,7 +126,7 @@ async function testOfflineArmKnownRedirect() {
             growattFeedMode: 'cloud',
             localSetupPending: false,
             cloudStickRedirectActive: true,
-            stickOnlineLabel: 'WR nicht verbunden',
+            stickOnlineLabel: 'Inverter not connected',
         },
         log: { info() {}, warn() {} },
         async setStateAsync(id, st) {

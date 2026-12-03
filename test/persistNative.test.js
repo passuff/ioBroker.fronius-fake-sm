@@ -35,14 +35,14 @@ function testMergeBaselinesOnly() {
             plantName: 'MUTATED',
             eBaselineKwh: 2634.9,
             eBaselineLocked: true,
-            eBaselineStatus: 'fixiert',
+            eBaselineStatus: 'locked',
         },
     ];
     mergeDeviceBaselinesIntoNative(native, mem);
     assert.strictEqual(native.devices[0].enabled, true, 'enabled preserved');
     assert.strictEqual(native.devices[0].plantName, 'PV-Spielhaus', 'non-baseline fields preserved');
     assert.strictEqual(native.devices[0].eBaselineKwh, 2634.9);
-    assert.strictEqual(native.devices[0].eBaselineStatus, 'fixiert');
+    assert.strictEqual(native.devices[0].eBaselineStatus, 'locked');
 }
 
 async function testPersistNativeNoopAndWrite() {

@@ -31,7 +31,7 @@ const d1 = { enabled: true, deviceSn: 'A', eBaselineLocked: false, eBaselineKwh:
 assert.strictEqual(tryLockDeviceBaseline(d1, 0.5), false, 'ignore tiny eTotal');
 assert.strictEqual(tryLockDeviceBaseline(d1, 100), true);
 assert.strictEqual(d1.eBaselineKwh, 100);
-assert.strictEqual(d1.eBaselineStatus, 'fixiert');
+assert.strictEqual(d1.eBaselineStatus, 'locked');
 assert.strictEqual(tryLockDeviceBaseline(d1, 110), false, 'already locked');
 assert.strictEqual(deviceRelativeKwh(d1, 130), 30);
 assert.strictEqual(deviceRelativeKwh(d1, 90), 0, 'never negative');

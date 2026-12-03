@@ -61,7 +61,7 @@ const { deriveAggregateFlags, migrateLegacyFlags } = require('../lib/stickRedire
     // devices feed ≠ localStickSn: session on mis-pointed localStickSn must not warn
     const mismatchStates = {
         'info.lastError':
-            'Lokaler Stick sendet unbekannte Frames (SN GPG0CHF1CT, Peer 192.168.1.171, wire 0x28) — stale',
+            'Local stick sends unknown frames (SN GPG0CHF1CT, Peer 192.168.1.171, wire 0x28) — stale',
     };
     const mismatchLogs = [];
     const mismatch = {

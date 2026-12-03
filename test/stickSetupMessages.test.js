@@ -10,7 +10,7 @@ assert.ok(!MSG.offline.includes('no_ap_stick'));
 assert.ok(MSG.online('XGD', '1.2.3.4').includes('XGD'));
 assert.ok(MSG.offlineBlocked.includes('wartet') || MSG.offlineBlocked.includes('grün'));
 const { onlineLabel } = require('../lib/stickOnline');
-assert.strictEqual(onlineLabel(true), 'WR verbunden');
-assert.strictEqual(onlineLabel(false), 'WR nicht verbunden');
+assert.strictEqual(onlineLabel(true), 'Inverter connected');
+assert.strictEqual(onlineLabel(false), 'Inverter not connected');
 
 console.log('stickSetupMessages.test.js OK');

@@ -23,9 +23,9 @@ const { probeStickStatus } = require('../lib/stickOnline');
     };
     const ok = await probeStickStatus(okSession, '100', 'XGD1');
     assert.strictEqual(ok.online, true);
-    assert.ok(ok.text.startsWith('verbunden'));
+    assert.ok(ok.text.startsWith('connected'));
 
-    // list online but remote fail → nicht verbunden
+    // list online but remote fail → not connected
     const remoteFail = {
         async listDataloggers() {
             return [{ sn: 'XGD1', lost: false }];
@@ -36,7 +36,7 @@ const { probeStickStatus } = require('../lib/stickOnline');
     };
     const rf = await probeStickStatus(remoteFail, '100', 'XGD1');
     assert.strictEqual(rf.online, false);
-    assert.ok(rf.text.includes('Remote-Befehl') || rf.text.includes('nicht verbunden'));
+    assert.ok(rf.text.includes('remote command') || rf.text.includes('not connected'));
 
     // handleShineStatus success + cache
     let loginCalls = 0;
@@ -65,19 +65,19 @@ const { probeStickStatus } = require('../lib/stickOnline');
         callback: 1,
     };
     await handleShineStatus(adapter, obj);
-    assert.strictEqual(replies[0], 'verbunden (2 Anlagen)');
+    assert.strictEqual(replies[0], 'connected (2 plants)');
     assert.strictEqual(loginCalls, 1);
     await handleShineStatus(adapter, obj);
-    assert.strictEqual(replies[1], 'verbunden (2 Anlagen)');
+    assert.strictEqual(replies[1], 'connected (2 plants)');
     assert.strictEqual(loginCalls, 1, 'cache must skip second login');
 
     // After connect: clear + seed → shineStatus returns seeded text without new login
     const { clearStatusCaches, seedShineStatus } = require('../lib/localStatusAdmin');
     clearStatusCaches();
-    seedShineStatus('u', 'verbunden (2 Anlagen)');
+    seedShineStatus('u', 'connected (2 plants)');
     loginCalls = 0;
     await handleShineStatus(adapter, obj);
-    assert.strictEqual(replies[2], 'verbunden (2 Anlagen)');
+    assert.strictEqual(replies[2], 'connected (2 plants)');
     assert.strictEqual(loginCalls, 0, 'seeded cache must skip login');
 
     // clear after connect must force re-login
@@ -97,10 +97,10 @@ const { probeStickStatus } = require('../lib/stickOnline');
         message: { growattUser: 'u', growattPassword: 'p' },
         callback: 1,
     });
-    assert.ok(String(replies[0]).includes('kein Stick'));
+    assert.ok(String(replies[0]).includes('no stick'));
 
     clearStatusCaches();
-    seedShineStatus('u', 'verbunden (2 Anlagen)');
+    seedShineStatus('u', 'connected (2 plants)');
     replies.length = 0;
     const snapAdapter = {
         config: {

@@ -22,7 +22,7 @@ const {
         cloudStickRedirectSn: '',
     });
     assert.strictEqual(getStickEntry({}, 'X'), null);
-    assert.strictEqual(configuredLabelFromEntry(null), 'nicht konfiguriert');
+    assert.strictEqual(configuredLabelFromEntry(null), 'not configured');
 
     // upsert + aggregate
     const cfg = { stickRedirects: {} };

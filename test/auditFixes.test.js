@@ -69,7 +69,7 @@ assert.deepStrictEqual(
 );
 assert.ok(stickSelectOption({ sn: 'OLD', lost: true }).label.includes('offline'));
 
-assert.strictEqual(onlineLabel(true), 'WR verbunden');
+assert.strictEqual(onlineLabel(true), 'Inverter connected');
 
 // Seed layout plausibility
 const body = Buffer.alloc(128, 0);
