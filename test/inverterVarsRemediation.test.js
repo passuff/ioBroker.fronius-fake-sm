@@ -51,6 +51,9 @@ assert.strictEqual(getCatalogEntry('clock').apiType.default, 'pf_sys_year');
                 objects.set(id, obj);
             }
         },
+        async getObjectAsync(id) {
+            return objects.has(id) ? objects.get(id) : null;
+        },
         async delObjectAsync(id) {
             deleted.push(id);
             objects.delete(id);
