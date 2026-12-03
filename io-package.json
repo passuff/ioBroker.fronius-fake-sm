@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "fronius-fake-sm",
-    "version": "0.5.57",
+    "version": "0.5.58",
     "news": {
+      "0.5.58": {
+        "en": "Object structure: `inverter` is now a folder; existing installs are migrated from channel (device must not sit below a channel)\nLatest review fixes: sanitized inverter serial in object ids, safer orphan pruning, state roles, English default texts, admin >= 8.0.0",
+        "de": "Objektstruktur: `Inverter` ist jetzt ein Ordner; bestehende Anlagen werden vom Kanal migriert (Gerät darf nicht untergehen)\nAktuelle Testupdates: Serial in Object IDs, Safer Orphan Pruning, State Roles, englische Standardtexte, Admin >= 8.0.0",
+        "ru": "Структура объекта: `inverter` теперь является папкой; существующие установки перенесены из канала (устройство не должно находиться ниже канала)\nПоследние исправления в обзорах: серийный номер дезинфицированного инвертора в идентификаторах объектов, более безопасное удаление осиротевших объектов, роли штатов, тексты по умолчанию на английском языке, admin >= 8.0.0",
+        "pt": "Estrutura do objeto: `inverter` agora é uma pasta; instalações existentes migram do canal (não deve ficar abaixo)\nÚltimas correções: inversor higienizado, poda órfã mais segura, funções estaduais, textos padrão em inglês, admin >= 8.0.0",
+        "nl": "Objectstructuur: `inverter` is nu een map; bestaande installaties worden van het kanaal gemigreerd (het apparaat mag zich niet onder een kanaal bevinden)\nLaatste verbeteringen in de review: gezuiverde seriële omvormerserie in object-ID's, veiliger snoeien van weeskinderen, statusrollen, Engelse standaardteksten, admin >= 8.0.0",
+        "fr": "Structure des objets : « Inverter » est désormais un dossier ; les installations existantes sont migrées (l'appareil ne doit pas se trouver en dessous)\nDernières corrections : série aseptisée de l'onduleur dans les objets, élagage plus sûr des orphelins, rôles des États, textes en anglais par défaut, admin >= 8.0.0",
+        "it": "Struttura dell'oggetto: `inverter` è ora una cartella; le installazioni sono migrate dal canale\nUltime correzioni: ID seriale dell'inverter sanificato, safe orphan pruning, ruoli statali, testi predefiniti in inglese",
+        "es": "Estructura de objetos: `inverter` es ahora una carpeta; las instalaciones actuales migran del canal (el dispositivo no debe estar por debajo del canal)\nÚltimas revisiones: inversor esterilizado en ID de objetos, poda huérfana más segura, roles estatales, textos por defecto en inglés, admin >= 8.0.0",
+        "pl": "Struktura obiektu: `inwerter` jest teraz folderem; istniejące instalacje są migrowane z kanału (urządzenie nie może znajdować się poniżej kanału)\nNajnowsze poprawki recenzji: odkażony falownik szeregowy w identyfikatorach obiektów, bezpieczniejsze przycinanie sierocych, role stanu, domyślne teksty w języku angielskim, admin >= 8.0.0",
+        "uk": "Структура об'єкта: `inverter` тепер є папкою; існуючі установки переносяться з каналу (пристрій не повинен знаходитися нижче каналу)\nОстанні виправлення огляду: санітарний серійний інвертор в ідентифікаторах об'єктів, безпечніша обрізка сиріт, ролі стану, тексти за замовчуванням англійською мовою, адміністратор> = 8.0.0",
+        "zh-cn": "对象结构：`inverter`现在是一个文件夹；现有安装从频道迁移过来（设备不得位于频道下方）\n最新评论修复：对象 ID 中的逆变器序列经过消毒、更安全的孤儿修剪、状态角色、英文默认文本、管理员 >= 8.0.0"
+      },
       "0.5.57": {
         "en": "Repochecker fixes: ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay() instead of custom sleep helpers, news cleanup, dependabot",
         "de": "Repochecker behebt: ESLint/Prettier mit Lint in CI, Adapter-Core 3.4.x, adapter.delay () statt Schlafhilfen, News Cleanup, Dependabot",

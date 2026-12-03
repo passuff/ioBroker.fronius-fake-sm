@@ -133,7 +133,7 @@ Free adapter. If it helps you, a voluntary donation is welcome.
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.58 (2026-12-03)
 
 - (Passuff) Object structure: `inverter` is now a folder; existing installs are migrated from channel (device must not sit below a channel)
 - (Passuff) Latest review fixes: sanitized inverter serial in object ids, safer orphan pruning, state roles, English default texts, admin >= 8.0.0
