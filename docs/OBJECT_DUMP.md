@@ -21,7 +21,7 @@ Official guide (DE): https://github.com/ioBroker/ioBroker.repochecker/blob/maste
 7. Copy into `docs/object-dump/fronius-fake-sm.0.json` in this repo and commit when ready.
 8. On the Latest PR (currently https://github.com/ioBroker/ioBroker.repositories/pull/7354): attach the file (see below). Comment text can say the dump is attached; do not embed the JSON.
 
-REST alternative: `GET /v1/objects?filter=fronius-fake-sm.0.*&type=<t>` for each of `device`, `channel`, `folder`, `meta`, `state` and merge `val`/`ack`/`ts`/`lc`/`from` from `/v1/states`. Without `&type=` only states are returned.
+REST alternative: `scripts/export-object-dump.ps1 [-RestUrl http://host:8093]` exports every object type of `fronius-fake-sm.0`, merges state values, writes `docs/object-dump/fronius-fake-sm.0.json` and runs the repochecker (exit code 1 on errors). Plain `GET /v1/objects?filter=…` without `&type=` returns only states. Check that the instance runs the version under review first (`system.adapter.fronius-fake-sm.0` → `common.version`).
 
 ## Validate locally before upload
 
