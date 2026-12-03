@@ -80,6 +80,14 @@ assert.strictEqual(getCatalogEntry('clock').apiType.default, 'pf_sys_year');
     await ensureInverterVarObjects(adapter);
     assert.ok(deleted.includes('inverter.SN1.values.vac1'), 'orphan vac1 deleted');
 
+    // Legacy installs (<= 0.5.57) created "inverter" as channel → device below channel (repochecker E2003)
+    objects.set('inverter', { type: 'channel', common: { name: 'Inverter variables' }, native: {} });
+    adapter.extendObjectAsync = async (id, patch) => {
+        objects.set(id, { ...objects.get(id), ...patch });
+    };
+    await ensureInverterVarObjects(adapter);
+    assert.strictEqual(objects.get('inverter').type, 'folder', 'legacy inverter channel migrated to folder');
+
     // --- holding response parse ---
     const snBuf = Buffer.alloc(30, 0);
     Buffer.from('STICK1', 'ascii').copy(snBuf);

@@ -19,8 +19,34 @@ Official guide (DE): https://github.com/ioBroker/ioBroker.repochecker/blob/maste
 5. Optional: enable **Do not export values of states** if values contain secrets.
 6. Save as `fronius-fake-sm.0.json`.
 7. Copy into `docs/object-dump/fronius-fake-sm.0.json` in this repo and commit when ready.
-8. On the Latest PR (currently https://github.com/ioBroker/ioBroker.repositories/pull/7354): attach the file via GitHub UI (drag-and-drop on a new comment). Comment text can say the dump is attached; do not embed the JSON.
+8. On the Latest PR (currently https://github.com/ioBroker/ioBroker.repositories/pull/7354): attach the file (see below). Comment text can say the dump is attached; do not embed the JSON.
+
+REST alternative: `GET /v1/objects?filter=fronius-fake-sm.0.*&type=<t>` for each of `device`, `channel`, `folder`, `meta`, `state` and merge `val`/`ack`/`ts`/`lc`/`from` from `/v1/states`. Without `&type=` only states are returned.
+
+## Validate locally before upload
+
+```powershell
+cd ..\ioBroker.repositories
+node -e "const {checkObjectStructure}=require('@iobroker/repochecker/lib/objectStructure');const r=checkObjectStructure(require('../iobroker.fronius-fake-sm/docs/object-dump/fronius-fake-sm.0.json'),'fronius-fake-sm');console.log(r.errors,r.warnings)"
+```
+
+Must print `[] []`.
+
+## Upload from the CLI
+
+GitHub's official attachment API (`gh … --attach`) only accepts images/videos and requires push access to the target repo, so it cannot attach JSON to ioBroker.repositories. Use the session-based upload of `gh attach` (or `gh image`):
+
+```powershell
+gh extension install sudosubin/gh-attach
+$env:GH_ATTACH_SESSION_TOKEN = '<user_session cookie from github.com, DevTools → Application → Cookies>'
+gh attach docs/object-dump/fronius-fake-sm.0.json -R ioBroker/ioBroker.repositories --markdown
+Remove-Item Env:GH_ATTACH_SESSION_TOKEN
+```
+
+The output `[fronius-fake-sm.0.json](https://github.com/user-attachments/files/<id>/fronius-fake-sm.0.json)` goes into a PR comment, followed by `RE-CHECK!`. The `user_session` value grants full account access: set it only in your own terminal, clear the shell history afterwards, and never commit or paste it.
 
 ## Lessons learned (2026-12)
 
-Inline paste of a template dump into PR #7354 was rejected (“object dump is missing”). A live Admin file attachment is required for the review to start.
+- Inline paste of a template dump into PR #7354 was rejected (“object dump is missing”). A live file attachment is required for the review to start.
+- A states-only REST export produced 67× E3009 (missing `info`/`meter`/`local`/`inverter` parents).
+- The complete dump exposed E2003 in 0.5.57: `inverter` was a `channel` with the per-SN `device` below it. Fixed by creating `inverter` as `folder` and migrating existing installs; requires a new release before the dump is clean.

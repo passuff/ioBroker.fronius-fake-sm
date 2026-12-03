@@ -42,7 +42,9 @@ Smoke:
 
 - [x] Live Admin (or equivalent REST) export of running `fronius-fake-sm.0`
 - [x] Filename `fronius-fake-sm.0.json` (in `docs/object-dump/`, committed)
-- [ ] File attached on Latest PR as GitHub **user-attachments** link (not pasted into comment body; not raw.githubusercontent)
+- [x] Upload path works: `gh attach` → `user-attachments/files/…` link (see OBJECT_DUMP.md)
+- [ ] Dump contains all object types and passes local `checkObjectStructure` with 0 errors (needs release with `inverter` folder migration)
+- [ ] Clean dump attached on Latest PR + `RE-CHECK!` → bot reports no errors
 - [x] Not a template from `instanceObjects`
 
 See [`OBJECT_DUMP.md`](OBJECT_DUMP.md) and https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md

@@ -133,6 +133,11 @@ Free adapter. If it helps you, a voluntary donation is welcome.
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Passuff) Object structure: `inverter` is now a folder; existing installs are migrated from channel (device must not sit below a channel)
+- (Passuff) Latest review fixes: sanitized inverter serial in object ids, safer orphan pruning, state roles, English default texts, admin >= 8.0.0
+
 ### 0.5.57 (2026-12-01)
 
 - (Passuff) Repochecker fixes: ESLint/Prettier with lint in CI, adapter-core 3.4.x, adapter.delay() instead of custom sleep helpers, news cleanup, dependabot

@@ -22,6 +22,9 @@ function mockAdapter() {
                 objects.set(id, obj);
             }
         },
+        async getObjectAsync(id) {
+            return objects.has(id) ? objects.get(id) : null;
+        },
         async setStateChangedAsync(id, st) {
             states.set(id, st);
         },

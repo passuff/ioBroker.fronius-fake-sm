@@ -21,6 +21,10 @@ Hard rules from the 0.5.55–0.5.57 release and Latest PR #7354 cycle. Follow th
 - A template built from `io-package.json` `instanceObjects` is **not** a valid review dump (wrong shape: needs Admin map with `acl`/`from`/`val`, not `{ "objects": [...] }`).
 - Official guide: https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md
 - If the bot says the dump is missing: fix the **attachment**, do not re-paste inline.
+- The dump must contain **all** object types (`device`/`channel`/`folder`/`meta`/`state`). REST `GET /v1/objects?filter=…` returns only `state` unless `&type=` is given → bot reports E3009 (missing intermediate objects).
+- Validate locally **before** uploading: `checkObjectStructure` from `@iobroker/repochecker/lib/objectStructure` (installed in `ioBroker.repositories/node_modules`) must report 0 errors.
+- Upload: `gh pr comment --attach` / token API accepts only images/videos and needs push access → unusable for JSON on ioBroker.repositories. Use `gh attach <file> -R ioBroker/ioBroker.repositories --markdown` (extension `sudosubin/gh-attach`) with `GH_ATTACH_SESSION_TOKEN` (browser `user_session`, set by the user in their own terminal, never in chat/repo). Result must be `https://github.com/user-attachments/files/<id>/fronius-fake-sm.0.json`.
+- Hierarchy: `device` must never sit below a `channel` (E2003). Type changes of existing objects need an explicit migration (`setObjectNotExists` never changes the type).
 
 ## Latest PR workflow
 
@@ -59,3 +63,4 @@ Hard rules from the 0.5.55–0.5.57 release and Latest PR #7354 cycle. Follow th
 - Trusted Publishing misconfig looks like “npm missing” until OIDC deploy succeeds.
 - Passkey ≠ owner-change authority; invite/OTP required for bluefox.
 - macOS runner scarcity ≠ test failure.
+- States-only REST dump → 67× E3009; full-type dump exposed real E2003 (`inverter` channel above device) in published 0.5.57 → fix needs a release, not just a new dump.
