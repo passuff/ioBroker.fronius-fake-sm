@@ -1,667 +1,1719 @@
 {
-  "objects": [
-    {
-      "_id": "fronius-fake-sm.0.info",
-      "type": "channel",
-      "common": {
-        "name": "Information"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.connection",
-      "type": "state",
-      "common": {
-        "name": "Connected to source API",
-        "type": "boolean",
-        "role": "indicator.connected",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.modbusListening",
-      "type": "state",
-      "common": {
-        "name": "Modbus TCP server listening",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.modbusPort",
-      "type": "state",
-      "common": {
-        "name": "Actual Modbus TCP listen port",
-        "type": "number",
-        "role": "value",
-        "read": true,
-        "write": false,
-        "def": 502
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.modbusClientConnected",
-      "type": "state",
-      "common": {
-        "name": "Gen24 Modbus TCP client connected",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.gen24MeterVisible",
-      "type": "state",
-      "common": {
-        "name": "Gen24 Solar API sees Fake-SM Loc",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.gen24MeterPower",
-      "type": "state",
-      "common": {
-        "name": "Gen24 Fake-SM power from Solar API",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.gen24MeterLastSeen",
-      "type": "state",
-      "common": {
-        "name": "Last time Gen24 reported Fake-SM Visible",
-        "type": "number",
-        "role": "value.time",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.lastPoll",
-      "type": "state",
-      "common": {
-        "name": "Last successful cloud poll",
-        "type": "number",
-        "role": "value.time",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.lastError",
-      "type": "state",
-      "common": {
-        "name": "Last error message",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.enabledDeviceCount",
-      "type": "state",
-      "common": {
-        "name": "Enabled devices feeding Fake SM",
-        "type": "number",
-        "role": "value",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.froniusIp",
-      "type": "state",
-      "common": {
-        "name": "Selected Fronius IP",
-        "type": "string",
-        "role": "info.ip",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.froniusPvW",
-      "type": "state",
-      "common": {
-        "name": "Fronius site PV power (daylight proxy)",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.froniusUtil",
-      "type": "state",
-      "common": {
-        "name": "Fronius PV utilisation of rated power",
-        "type": "number",
-        "role": "value",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.expectedGrowattW",
-      "type": "state",
-      "common": {
-        "name": "Expected Growatt power from Fronius utilisation",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.lastNonZeroPower",
-      "type": "state",
-      "common": {
-        "name": "Timestamp of last non-zero Growatt power",
-        "type": "number",
-        "role": "value.time",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.advertisedModbusIp",
-      "type": "state",
-      "common": {
-        "name": "ioBroker IP for Gen24 config",
-        "type": "string",
-        "role": "info.ip",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.lastPublishedEProduced",
-      "type": "state",
-      "common": {
-        "name": "Last Fake-SM eProduced published to Fronius",
-        "type": "number",
-        "role": "value.energy",
-        "unit": "kWh",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.eBaselineSum",
-      "type": "state",
-      "common": {
-        "name": "Sum of active device eBaselines (auto mode)",
-        "type": "number",
-        "role": "value.energy",
-        "unit": "kWh",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter",
-      "type": "channel",
-      "common": {
-        "name": "Meter values served to Fronius"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter.power",
-      "type": "state",
-      "common": {
-        "name": "Raw cloud power (sum)",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter.powerSmooth",
-      "type": "state",
-      "common": {
-        "name": "Smoothed power (Modbus)",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter.eProduced",
-      "type": "state",
-      "common": {
-        "name": "Produced energy (Modbus)",
-        "type": "number",
-        "role": "value.energy",
-        "unit": "kWh",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter.eTotalCloud",
-      "type": "state",
-      "common": {
-        "name": "Cloud eTotal (sum)",
-        "type": "number",
-        "role": "value.energy",
-        "unit": "kWh",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.meter.current1",
-      "type": "state",
-      "common": {
-        "name": "Phase 1 current",
-        "type": "number",
-        "role": "value.current",
-        "unit": "A",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localEnabled",
-      "type": "state",
-      "common": {
-        "name": "Local connection active",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localConnection",
-      "type": "state",
-      "common": {
-        "name": "Local stick proxy connected",
-        "type": "boolean",
-        "role": "indicator.connected",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localCalibrated",
-      "type": "state",
-      "common": {
-        "name": "Local record layout calibrated",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickSn",
-      "type": "state",
-      "common": {
-        "name": "Connected stick serial",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localIpHint",
-      "type": "state",
-      "common": {
-        "name": "ioBroker IP for stick server redirect",
-        "type": "string",
-        "role": "info.ip",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.lastLocalFrame",
-      "type": "state",
-      "common": {
-        "name": "Last local stick frame",
-        "type": "number",
-        "role": "value.time",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.setupStatus",
-      "type": "state",
-      "common": {
-        "name": "Local stick setup status",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localNetworkHint",
-      "type": "state",
-      "common": {
-        "name": "Local network analysis summary",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickOnline",
-      "type": "state",
-      "common": {
-        "name": "Stick online (Shine or local proxy)",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickOnlineLabel",
-      "type": "state",
-      "common": {
-        "name": "Stick online status label",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": "WR nicht verbunden"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickStatus",
-      "type": "state",
-      "common": {
-        "name": "Unified stick status (Shine + proxy + SERVERIP)",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickTarget",
-      "type": "state",
-      "common": {
-        "name": "Stick SERVERIP target label",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": "unbekannt"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickFw",
-      "type": "state",
-      "common": {
-        "name": "Stick firmware version (Shine best-effort)",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localFrameStatus",
-      "type": "state",
-      "common": {
-        "name": "Local frame decode health",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localFrameUnknown",
-      "type": "state",
-      "common": {
-        "name": "Local frames unknown / undecodable",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.proxyClientCount",
-      "type": "state",
-      "common": {
-        "name": "Active stick TCP sessions on local proxy",
-        "type": "number",
-        "role": "value",
-        "read": true,
-        "write": false,
-        "def": 0
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localSetupVerified",
-      "type": "state",
-      "common": {
-        "name": "Local stick setup verified",
-        "type": "boolean",
-        "role": "indicator",
-        "read": true,
-        "write": false,
-        "def": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.localWorkflowStatus",
-      "type": "state",
-      "common": {
-        "name": "Local workflow status summary",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.wfStickConfigured",
-      "type": "state",
-      "common": {
-        "name": "ShineWifi stick configured label",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": "nicht konfiguriert"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.wfLocalConnected",
-      "type": "state",
-      "common": {
-        "name": "Local stick connection label",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": "nicht hergestellt"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.info.stickRedirectSummary",
-      "type": "state",
-      "common": {
-        "name": "Per-stick redirect summary on local proxy",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local",
-      "type": "channel",
-      "common": {
-        "name": "Local stick values"
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local.pacW",
-      "type": "state",
-      "common": {
-        "name": "Local AC power",
-        "type": "number",
-        "role": "value.power",
-        "unit": "W",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local.eTotalKwh",
-      "type": "state",
-      "common": {
-        "name": "Local eTotal",
-        "type": "number",
-        "role": "value.energy",
-        "unit": "kWh",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local.vac1",
-      "type": "state",
-      "common": {
-        "name": "Local AC voltage L1",
-        "type": "number",
-        "role": "value.voltage",
-        "unit": "V",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local.fac",
-      "type": "state",
-      "common": {
-        "name": "Local AC frequency",
-        "type": "number",
-        "role": "value.frequency",
-        "unit": "Hz",
-        "read": true,
-        "write": false
-      },
-      "native": {}
-    },
-    {
-      "_id": "fronius-fake-sm.0.local.recordType",
-      "type": "state",
-      "common": {
-        "name": "Local record type key",
-        "type": "string",
-        "role": "text",
-        "read": true,
-        "write": false,
-        "def": ""
-      },
-      "native": {}
-    }
-  ],
-  "exportedAt": "2026-11-30T23:05:18.792Z",
-  "note": "Template from io-package instanceObjects; replace with live Admin export for Latest PR if available."
+    "fronius-fake-sm.0.info.connection":  {
+                                              "_id":  "fronius-fake-sm.0.info.connection",
+                                              "type":  "state",
+                                              "common":  {
+                                                             "name":  "Connected to source API",
+                                                             "type":  "boolean",
+                                                             "role":  "indicator.connected",
+                                                             "read":  true,
+                                                             "write":  false,
+                                                             "def":  false
+                                                         },
+                                              "native":  {
+
+                                                         },
+                                              "acl":  {
+                                                          "object":  1636,
+                                                          "state":  1636,
+                                                          "owner":  "system.user.admin",
+                                                          "ownerGroup":  "system.group.administrator"
+                                                      },
+                                              "user":  "system.user.admin",
+                                              "enums":  {
+
+                                                        },
+                                              "val":  true,
+                                              "ack":  true,
+                                              "q":  0,
+                                              "lc":  1795891140727,
+                                              "ts":  1796307539715,
+                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                          },
+    "fronius-fake-sm.0.info.modbusListening":  {
+                                                   "_id":  "fronius-fake-sm.0.info.modbusListening",
+                                                   "type":  "state",
+                                                   "common":  {
+                                                                  "name":  "Modbus TCP server listening",
+                                                                  "type":  "boolean",
+                                                                  "role":  "indicator",
+                                                                  "read":  true,
+                                                                  "write":  false,
+                                                                  "def":  false
+                                                              },
+                                                   "native":  {
+
+                                                              },
+                                                   "acl":  {
+                                                               "object":  1636,
+                                                               "state":  1636,
+                                                               "owner":  "system.user.admin",
+                                                               "ownerGroup":  "system.group.administrator"
+                                                           },
+                                                   "user":  "system.user.admin",
+                                                   "enums":  {
+
+                                                             },
+                                                   "val":  true,
+                                                   "ack":  true,
+                                                   "q":  0,
+                                                   "lc":  1795891030390,
+                                                   "ts":  1795891030390,
+                                                   "from":  "system.adapter.fronius-fake-sm.0"
+                                               },
+    "fronius-fake-sm.0.info.lastPoll":  {
+                                            "_id":  "fronius-fake-sm.0.info.lastPoll",
+                                            "type":  "state",
+                                            "common":  {
+                                                           "name":  "Last successful cloud poll",
+                                                           "type":  "number",
+                                                           "role":  "value.time",
+                                                           "read":  true,
+                                                           "write":  false
+                                                       },
+                                            "native":  {
+
+                                                       },
+                                            "acl":  {
+                                                        "object":  1636,
+                                                        "state":  1636,
+                                                        "owner":  "system.user.admin",
+                                                        "ownerGroup":  "system.group.administrator"
+                                                    },
+                                            "user":  "system.user.admin",
+                                            "enums":  {
+
+                                                      },
+                                            "val":  1796307539658,
+                                            "ack":  true,
+                                            "q":  0,
+                                            "lc":  1796307539734,
+                                            "ts":  1796307539734,
+                                            "from":  "system.adapter.fronius-fake-sm.0"
+                                        },
+    "fronius-fake-sm.0.info.lastError":  {
+                                             "_id":  "fronius-fake-sm.0.info.lastError",
+                                             "type":  "state",
+                                             "common":  {
+                                                            "name":  "Last error message",
+                                                            "type":  "string",
+                                                            "role":  "text",
+                                                            "read":  true,
+                                                            "write":  false,
+                                                            "def":  ""
+                                                        },
+                                             "native":  {
+
+                                                        },
+                                             "acl":  {
+                                                         "object":  1636,
+                                                         "state":  1636,
+                                                         "owner":  "system.user.admin",
+                                                         "ownerGroup":  "system.group.administrator"
+                                                     },
+                                             "user":  "system.user.admin",
+                                             "enums":  {
+
+                                                       },
+                                             "val":  "",
+                                             "ack":  true,
+                                             "q":  0,
+                                             "lc":  1796140955179,
+                                             "ts":  1796283608174,
+                                             "from":  "system.adapter.fronius-fake-sm.0"
+                                         },
+    "fronius-fake-sm.0.meter.power":  {
+                                          "_id":  "fronius-fake-sm.0.meter.power",
+                                          "type":  "state",
+                                          "common":  {
+                                                         "name":  "Raw cloud power",
+                                                         "type":  "number",
+                                                         "role":  "value.power",
+                                                         "unit":  "W",
+                                                         "read":  true,
+                                                         "write":  false
+                                                     },
+                                          "native":  {
+
+                                                     },
+                                          "acl":  {
+                                                      "object":  1636,
+                                                      "state":  1636,
+                                                      "owner":  "system.user.admin",
+                                                      "ownerGroup":  "system.group.administrator"
+                                                  },
+                                          "user":  "system.user.admin",
+                                          "enums":  {
+
+                                                    },
+                                          "val":  -12.9,
+                                          "ack":  true,
+                                          "q":  0,
+                                          "lc":  1796307539798,
+                                          "ts":  1796307539798,
+                                          "from":  "system.adapter.fronius-fake-sm.0"
+                                      },
+    "fronius-fake-sm.0.meter.powerSmooth":  {
+                                                "_id":  "fronius-fake-sm.0.meter.powerSmooth",
+                                                "type":  "state",
+                                                "common":  {
+                                                               "name":  "Smoothed power (Modbus)",
+                                                               "type":  "number",
+                                                               "role":  "value.power",
+                                                               "unit":  "W",
+                                                               "read":  true,
+                                                               "write":  false
+                                                           },
+                                                "native":  {
+
+                                                           },
+                                                "acl":  {
+                                                            "object":  1636,
+                                                            "state":  1636,
+                                                            "owner":  "system.user.admin",
+                                                            "ownerGroup":  "system.group.administrator"
+                                                        },
+                                                "user":  "system.user.admin",
+                                                "enums":  {
+
+                                                          },
+                                                "val":  -13,
+                                                "ack":  true,
+                                                "q":  0,
+                                                "lc":  1796307548619,
+                                                "ts":  1796307548619,
+                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                            },
+    "fronius-fake-sm.0.meter.eProduced":  {
+                                              "_id":  "fronius-fake-sm.0.meter.eProduced",
+                                              "type":  "state",
+                                              "common":  {
+                                                             "name":  "Produced energy (Modbus)",
+                                                             "type":  "number",
+                                                             "role":  "value.energy",
+                                                             "unit":  "kWh",
+                                                             "read":  true,
+                                                             "write":  false
+                                                         },
+                                              "native":  {
+
+                                                         },
+                                              "acl":  {
+                                                          "object":  1636,
+                                                          "state":  1636,
+                                                          "owner":  "system.user.admin",
+                                                          "ownerGroup":  "system.group.administrator"
+                                                      },
+                                              "user":  "system.user.admin",
+                                              "enums":  {
+
+                                                        },
+                                              "val":  486581.6221,
+                                              "ack":  true,
+                                              "q":  0,
+                                              "lc":  1796122873472,
+                                              "ts":  1796307548665,
+                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                          },
+    "fronius-fake-sm.0.meter.eTotalCloud":  {
+                                                "_id":  "fronius-fake-sm.0.meter.eTotalCloud",
+                                                "type":  "state",
+                                                "common":  {
+                                                               "name":  "Cloud eTotal",
+                                                               "type":  "number",
+                                                               "role":  "value.energy",
+                                                               "unit":  "kWh",
+                                                               "read":  true,
+                                                               "write":  false
+                                                           },
+                                                "native":  {
+
+                                                           },
+                                                "acl":  {
+                                                            "object":  1636,
+                                                            "state":  1636,
+                                                            "owner":  "system.user.admin",
+                                                            "ownerGroup":  "system.group.administrator"
+                                                        },
+                                                "user":  "system.user.admin",
+                                                "enums":  {
+
+                                                          },
+                                                "val":  2688,
+                                                "ack":  true,
+                                                "q":  0,
+                                                "lc":  1796302518198,
+                                                "ts":  1796302518198,
+                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                            },
+    "fronius-fake-sm.0.meter.current1":  {
+                                             "_id":  "fronius-fake-sm.0.meter.current1",
+                                             "type":  "state",
+                                             "common":  {
+                                                            "name":  "Phase 1 current",
+                                                            "type":  "number",
+                                                            "role":  "value.current",
+                                                            "unit":  "A",
+                                                            "read":  true,
+                                                            "write":  false
+                                                        },
+                                             "native":  {
+
+                                                        },
+                                             "acl":  {
+                                                         "object":  1636,
+                                                         "state":  1636,
+                                                         "owner":  "system.user.admin",
+                                                         "ownerGroup":  "system.group.administrator"
+                                                     },
+                                             "user":  "system.user.admin",
+                                             "enums":  {
+
+                                                       },
+                                             "val":  -0.056,
+                                             "ack":  true,
+                                             "q":  0,
+                                             "lc":  1796307548666,
+                                             "ts":  1796307548666,
+                                             "from":  "system.adapter.fronius-fake-sm.0"
+                                         },
+    "fronius-fake-sm.0.info.enabledDeviceCount":  {
+                                                      "_id":  "fronius-fake-sm.0.info.enabledDeviceCount",
+                                                      "type":  "state",
+                                                      "common":  {
+                                                                     "name":  "Enabled devices feeding Fake SM",
+                                                                     "type":  "number",
+                                                                     "role":  "value",
+                                                                     "read":  true,
+                                                                     "write":  false,
+                                                                     "def":  0
+                                                                 },
+                                                      "native":  {
+
+                                                                 },
+                                                      "user":  "system.user.admin",
+                                                      "acl":  {
+                                                                  "object":  1636,
+                                                                  "state":  1636,
+                                                                  "owner":  "system.user.admin",
+                                                                  "ownerGroup":  "system.group.administrator"
+                                                              },
+                                                      "enums":  {
+
+                                                                },
+                                                      "val":  1,
+                                                      "ack":  true,
+                                                      "q":  0,
+                                                      "lc":  1795260818384,
+                                                      "ts":  1796283608179,
+                                                      "from":  "system.adapter.fronius-fake-sm.0"
+                                                  },
+    "fronius-fake-sm.0.info.froniusIp":  {
+                                             "_id":  "fronius-fake-sm.0.info.froniusIp",
+                                             "type":  "state",
+                                             "common":  {
+                                                            "name":  "Selected Fronius IP",
+                                                            "type":  "string",
+                                                            "role":  "info.ip",
+                                                            "read":  true,
+                                                            "write":  false,
+                                                            "def":  ""
+                                                        },
+                                             "native":  {
+
+                                                        },
+                                             "user":  "system.user.admin",
+                                             "acl":  {
+                                                         "object":  1636,
+                                                         "state":  1636,
+                                                         "owner":  "system.user.admin",
+                                                         "ownerGroup":  "system.group.administrator"
+                                                     },
+                                             "enums":  {
+
+                                                       },
+                                             "val":  "192.168.1.80",
+                                             "ack":  true,
+                                             "q":  0,
+                                             "lc":  1795261744653,
+                                             "ts":  1795891030360,
+                                             "from":  "system.adapter.fronius-fake-sm.0"
+                                         },
+    "fronius-fake-sm.0.info.advertisedModbusIp":  {
+                                                      "_id":  "fronius-fake-sm.0.info.advertisedModbusIp",
+                                                      "type":  "state",
+                                                      "common":  {
+                                                                     "name":  "Fake-SM IP to configure on Gen24",
+                                                                     "type":  "string",
+                                                                     "role":  "info.ip",
+                                                                     "read":  true,
+                                                                     "write":  false,
+                                                                     "def":  ""
+                                                                 },
+                                                      "native":  {
+
+                                                                 },
+                                                      "user":  "system.user.admin",
+                                                      "acl":  {
+                                                                  "object":  1636,
+                                                                  "state":  1636,
+                                                                  "owner":  "system.user.admin",
+                                                                  "ownerGroup":  "system.group.administrator"
+                                                              },
+                                                      "enums":  {
+
+                                                                },
+                                                      "val":  "192.168.1.19",
+                                                      "ack":  true,
+                                                      "q":  0,
+                                                      "lc":  1795261744708,
+                                                      "ts":  1795891030366,
+                                                      "from":  "system.adapter.fronius-fake-sm.0"
+                                                  },
+    "fronius-fake-sm.0.info.localConnection":  {
+                                                   "_id":  "fronius-fake-sm.0.info.localConnection",
+                                                   "type":  "state",
+                                                   "common":  {
+                                                                  "name":  "Local stick proxy connected",
+                                                                  "type":  "boolean",
+                                                                  "role":  "indicator.connected",
+                                                                  "read":  true,
+                                                                  "write":  false,
+                                                                  "def":  false
+                                                              },
+                                                   "native":  {
+
+                                                              },
+                                                   "user":  "system.user.admin",
+                                                   "acl":  {
+                                                               "object":  1636,
+                                                               "state":  1636,
+                                                               "owner":  "system.user.admin",
+                                                               "ownerGroup":  "system.group.administrator"
+                                                           },
+                                                   "enums":  {
+
+                                                             },
+                                                   "val":  true,
+                                                   "ack":  true,
+                                                   "q":  0,
+                                                   "lc":  1796307169967,
+                                                   "ts":  1796307539727,
+                                                   "from":  "system.adapter.fronius-fake-sm.0"
+                                               },
+    "fronius-fake-sm.0.info.localCalibrated":  {
+                                                   "_id":  "fronius-fake-sm.0.info.localCalibrated",
+                                                   "type":  "state",
+                                                   "common":  {
+                                                                  "name":  "Local record layout calibrated",
+                                                                  "type":  "boolean",
+                                                                  "role":  "indicator",
+                                                                  "read":  true,
+                                                                  "write":  false,
+                                                                  "def":  false
+                                                              },
+                                                   "native":  {
+
+                                                              },
+                                                   "user":  "system.user.admin",
+                                                   "acl":  {
+                                                               "object":  1636,
+                                                               "state":  1636,
+                                                               "owner":  "system.user.admin",
+                                                               "ownerGroup":  "system.group.administrator"
+                                                           },
+                                                   "enums":  {
+
+                                                             },
+                                                   "val":  true,
+                                                   "ack":  true,
+                                                   "q":  0,
+                                                   "lc":  1795479359178,
+                                                   "ts":  1795891030433,
+                                                   "from":  "system.adapter.fronius-fake-sm.0"
+                                               },
+    "fronius-fake-sm.0.info.stickSn":  {
+                                           "_id":  "fronius-fake-sm.0.info.stickSn",
+                                           "type":  "state",
+                                           "common":  {
+                                                          "name":  "Connected stick serial",
+                                                          "type":  "string",
+                                                          "role":  "text",
+                                                          "read":  true,
+                                                          "write":  false,
+                                                          "def":  ""
+                                                      },
+                                           "native":  {
+
+                                                      },
+                                           "user":  "system.user.admin",
+                                           "acl":  {
+                                                       "object":  1636,
+                                                       "state":  1636,
+                                                       "owner":  "system.user.admin",
+                                                       "ownerGroup":  "system.group.administrator"
+                                                   },
+                                           "enums":  {
+
+                                                     },
+                                           "val":  "XGD6CK737N",
+                                           "ack":  true,
+                                           "q":  0,
+                                           "lc":  1795590526099,
+                                           "ts":  1795590526099,
+                                           "from":  "system.adapter.fronius-fake-sm.0"
+                                       },
+    "fronius-fake-sm.0.info.localIpHint":  {
+                                               "_id":  "fronius-fake-sm.0.info.localIpHint",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "ioBroker IP for stick server redirect",
+                                                              "type":  "string",
+                                                              "role":  "info.ip",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  ""
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  "192.168.1.19",
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1795278187821,
+                                               "ts":  1795891030418,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.lastLocalFrame":  {
+                                                  "_id":  "fronius-fake-sm.0.info.lastLocalFrame",
+                                                  "type":  "state",
+                                                  "common":  {
+                                                                 "name":  "Last local stick frame",
+                                                                 "type":  "number",
+                                                                 "role":  "value.time",
+                                                                 "read":  true,
+                                                                 "write":  false
+                                                             },
+                                                  "native":  {
+
+                                                             },
+                                                  "user":  "system.user.admin",
+                                                  "acl":  {
+                                                              "object":  1636,
+                                                              "state":  1636,
+                                                              "owner":  "system.user.admin",
+                                                              "ownerGroup":  "system.group.administrator"
+                                                          },
+                                                  "enums":  {
+
+                                                            },
+                                                  "val":  1796307539658,
+                                                  "ack":  true,
+                                                  "q":  0,
+                                                  "lc":  1796307539714,
+                                                  "ts":  1796307539745,
+                                                  "from":  "system.adapter.fronius-fake-sm.0"
+                                              },
+    "fronius-fake-sm.0.local.pacW":  {
+                                         "_id":  "fronius-fake-sm.0.local.pacW",
+                                         "type":  "state",
+                                         "common":  {
+                                                        "name":  "Local AC power",
+                                                        "type":  "number",
+                                                        "role":  "value.power",
+                                                        "unit":  "W",
+                                                        "read":  true,
+                                                        "write":  false
+                                                    },
+                                         "native":  {
+
+                                                    },
+                                         "user":  "system.user.admin",
+                                         "acl":  {
+                                                     "object":  1636,
+                                                     "state":  1636,
+                                                     "owner":  "system.user.admin",
+                                                     "ownerGroup":  "system.group.administrator"
+                                                 },
+                                         "enums":  {
+
+                                                   },
+                                         "val":  12.9,
+                                         "ack":  true,
+                                         "q":  0,
+                                         "lc":  1796307539864,
+                                         "ts":  1796307539864,
+                                         "from":  "system.adapter.fronius-fake-sm.0"
+                                     },
+    "fronius-fake-sm.0.local.eTotalKwh":  {
+                                              "_id":  "fronius-fake-sm.0.local.eTotalKwh",
+                                              "type":  "state",
+                                              "common":  {
+                                                             "name":  "Local eTotal",
+                                                             "type":  "number",
+                                                             "role":  "value.energy",
+                                                             "unit":  "kWh",
+                                                             "read":  true,
+                                                             "write":  false
+                                                         },
+                                              "native":  {
+
+                                                         },
+                                              "user":  "system.user.admin",
+                                              "acl":  {
+                                                          "object":  1636,
+                                                          "state":  1636,
+                                                          "owner":  "system.user.admin",
+                                                          "ownerGroup":  "system.group.administrator"
+                                                      },
+                                              "enums":  {
+
+                                                        },
+                                              "val":  2688,
+                                              "ack":  true,
+                                              "q":  0,
+                                              "lc":  1796302518218,
+                                              "ts":  1796302518218,
+                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                          },
+    "fronius-fake-sm.0.local.vac1":  {
+                                         "_id":  "fronius-fake-sm.0.local.vac1",
+                                         "type":  "state",
+                                         "common":  {
+                                                        "name":  "Local AC voltage L1",
+                                                        "type":  "number",
+                                                        "role":  "value.voltage",
+                                                        "unit":  "V",
+                                                        "read":  true,
+                                                        "write":  false
+                                                    },
+                                         "native":  {
+
+                                                    },
+                                         "user":  "system.user.admin",
+                                         "acl":  {
+                                                     "object":  1636,
+                                                     "state":  1636,
+                                                     "owner":  "system.user.admin",
+                                                     "ownerGroup":  "system.group.administrator"
+                                                 },
+                                         "enums":  {
+
+                                                   },
+                                         "val":  231.6,
+                                         "ack":  true,
+                                         "q":  0,
+                                         "lc":  1796307539880,
+                                         "ts":  1796307539880,
+                                         "from":  "system.adapter.fronius-fake-sm.0"
+                                     },
+    "fronius-fake-sm.0.local.fac":  {
+                                        "_id":  "fronius-fake-sm.0.local.fac",
+                                        "type":  "state",
+                                        "common":  {
+                                                       "name":  "Local AC frequency",
+                                                       "type":  "number",
+                                                       "role":  "value.frequency",
+                                                       "unit":  "Hz",
+                                                       "read":  true,
+                                                       "write":  false
+                                                   },
+                                        "native":  {
+
+                                                   },
+                                        "user":  "system.user.admin",
+                                        "acl":  {
+                                                    "object":  1636,
+                                                    "state":  1636,
+                                                    "owner":  "system.user.admin",
+                                                    "ownerGroup":  "system.group.administrator"
+                                                },
+                                        "enums":  {
+
+                                                  },
+                                        "val":  50,
+                                        "ack":  true,
+                                        "q":  0,
+                                        "lc":  1796307539888,
+                                        "ts":  1796307539888,
+                                        "from":  "system.adapter.fronius-fake-sm.0"
+                                    },
+    "fronius-fake-sm.0.local.recordType":  {
+                                               "_id":  "fronius-fake-sm.0.local.recordType",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Local record type key",
+                                                              "type":  "string",
+                                                              "role":  "text",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  ""
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  "0x4_586",
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1796298174493,
+                                               "ts":  1796298174493,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.setupStatus":  {
+                                               "_id":  "fronius-fake-sm.0.info.setupStatus",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Local stick setup status",
+                                                              "type":  "string",
+                                                              "role":  "text",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  ""
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  "",
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1796112243841,
+                                               "ts":  1796112243841,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.stickOnline":  {
+                                               "_id":  "fronius-fake-sm.0.info.stickOnline",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Stick reachable via Growatt cloud",
+                                                              "type":  "boolean",
+                                                              "role":  "indicator",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  false
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  true,
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1796284033262,
+                                               "ts":  1796307386619,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.stickOnlineLabel":  {
+                                                    "_id":  "fronius-fake-sm.0.info.stickOnlineLabel",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Stick online status label",
+                                                                   "type":  "string",
+                                                                   "role":  "text",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  "WR nicht verbunden"
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  "WR verbunden",
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1796284033268,
+                                                    "ts":  1796307386626,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.localSetupVerified":  {
+                                                      "_id":  "fronius-fake-sm.0.info.localSetupVerified",
+                                                      "type":  "state",
+                                                      "common":  {
+                                                                     "name":  "Local stick setup verified",
+                                                                     "type":  "boolean",
+                                                                     "role":  "indicator",
+                                                                     "read":  true,
+                                                                     "write":  false,
+                                                                     "def":  false
+                                                                 },
+                                                      "native":  {
+
+                                                                 },
+                                                      "user":  "system.user.admin",
+                                                      "acl":  {
+                                                                  "object":  1636,
+                                                                  "state":  1636,
+                                                                  "owner":  "system.user.admin",
+                                                                  "ownerGroup":  "system.group.administrator"
+                                                              },
+                                                      "enums":  {
+
+                                                                },
+                                                      "val":  true,
+                                                      "ack":  true,
+                                                      "q":  0,
+                                                      "lc":  1795479546214,
+                                                      "ts":  1795568723573,
+                                                      "from":  "system.adapter.fronius-fake-sm.0"
+                                                  },
+    "fronius-fake-sm.0.info.localEnabled":  {
+                                                "_id":  "fronius-fake-sm.0.info.localEnabled",
+                                                "type":  "state",
+                                                "common":  {
+                                                               "name":  "Local connection active",
+                                                               "type":  "boolean",
+                                                               "role":  "indicator",
+                                                               "read":  true,
+                                                               "write":  false,
+                                                               "def":  false
+                                                           },
+                                                "native":  {
+
+                                                           },
+                                                "user":  "system.user.admin",
+                                                "acl":  {
+                                                            "object":  1636,
+                                                            "state":  1636,
+                                                            "owner":  "system.user.admin",
+                                                            "ownerGroup":  "system.group.administrator"
+                                                        },
+                                                "enums":  {
+
+                                                          },
+                                                "val":  true,
+                                                "ack":  true,
+                                                "q":  0,
+                                                "lc":  1795448099751,
+                                                "ts":  1795891030450,
+                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                            },
+    "fronius-fake-sm.0.info.lastPublishedEProduced":  {
+                                                          "_id":  "fronius-fake-sm.0.info.lastPublishedEProduced",
+                                                          "type":  "state",
+                                                          "common":  {
+                                                                         "name":  "Last Fake-SM eProduced published to Fronius",
+                                                                         "type":  "number",
+                                                                         "role":  "value.energy",
+                                                                         "unit":  "kWh",
+                                                                         "read":  true,
+                                                                         "write":  false
+                                                                     },
+                                                          "native":  {
+
+                                                                     },
+                                                          "user":  "system.user.admin",
+                                                          "acl":  {
+                                                                      "object":  1636,
+                                                                      "state":  1636,
+                                                                      "owner":  "system.user.admin",
+                                                                      "ownerGroup":  "system.group.administrator"
+                                                                  },
+                                                          "enums":  {
+
+                                                                    },
+                                                          "val":  486581.6221,
+                                                          "ack":  true,
+                                                          "q":  0,
+                                                          "lc":  1796122873473,
+                                                          "ts":  1796122873473,
+                                                          "from":  "system.adapter.fronius-fake-sm.0"
+                                                      },
+    "fronius-fake-sm.0.info.eBaselineSum":  {
+                                                "_id":  "fronius-fake-sm.0.info.eBaselineSum",
+                                                "type":  "state",
+                                                "common":  {
+                                                               "name":  "Sum of active device eBaselines (auto mode)",
+                                                               "type":  "number",
+                                                               "role":  "value.energy",
+                                                               "unit":  "kWh",
+                                                               "read":  true,
+                                                               "write":  false
+                                                           },
+                                                "native":  {
+
+                                                           },
+                                                "user":  "system.user.admin",
+                                                "acl":  {
+                                                            "object":  1636,
+                                                            "state":  1636,
+                                                            "owner":  "system.user.admin",
+                                                            "ownerGroup":  "system.group.administrator"
+                                                        },
+                                                "enums":  {
+
+                                                          },
+                                                "val":  12639.005,
+                                                "ack":  true,
+                                                "q":  0,
+                                                "lc":  1795479906345,
+                                                "ts":  1795479906345,
+                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                            },
+    "fronius-fake-sm.0.info.localNetworkHint":  {
+                                                    "_id":  "fronius-fake-sm.0.info.localNetworkHint",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Local network analysis summary",
+                                                                   "type":  "string",
+                                                                   "role":  "text",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  ""
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  "Ziel für Stick: 192.168.1.19:5279 — Port 5279 ist bereits belegt (Proxy läuft vermutlich schon) — OK für Setup.",
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1795451742448,
+                                                    "ts":  1795568611848,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.localWorkflowStatus":  {
+                                                       "_id":  "fronius-fake-sm.0.info.localWorkflowStatus",
+                                                       "type":  "state",
+                                                       "common":  {
+                                                                      "name":  "Local workflow status summary",
+                                                                      "type":  "string",
+                                                                      "role":  "text",
+                                                                      "read":  true,
+                                                                      "write":  false,
+                                                                      "def":  ""
+                                                                  },
+                                                       "native":  {
+
+                                                                  },
+                                                       "user":  "system.user.admin",
+                                                       "acl":  {
+                                                                   "object":  1636,
+                                                                   "state":  1636,
+                                                                   "owner":  "system.user.admin",
+                                                                   "ownerGroup":  "system.group.administrator"
+                                                               },
+                                                       "enums":  {
+
+                                                                 },
+                                                       "val":  "Einrichtung: erledigt · Verbindung: ja · Lokal: an",
+                                                       "ack":  true,
+                                                       "q":  0,
+                                                       "lc":  1796307170134,
+                                                       "ts":  1796307539715,
+                                                       "from":  "system.adapter.fronius-fake-sm.0"
+                                                   },
+    "fronius-fake-sm.0.info.wfStickConfigured":  {
+                                                     "_id":  "fronius-fake-sm.0.info.wfStickConfigured",
+                                                     "type":  "state",
+                                                     "common":  {
+                                                                    "name":  "ShineWifi stick configured label",
+                                                                    "type":  "string",
+                                                                    "role":  "text",
+                                                                    "read":  true,
+                                                                    "write":  false,
+                                                                    "def":  "nicht konfiguriert"
+                                                                },
+                                                     "native":  {
+
+                                                                },
+                                                     "user":  "system.user.admin",
+                                                     "acl":  {
+                                                                 "object":  1636,
+                                                                 "state":  1636,
+                                                                 "owner":  "system.user.admin",
+                                                                 "ownerGroup":  "system.group.administrator"
+                                                             },
+                                                     "enums":  {
+
+                                                               },
+                                                     "val":  "konfiguriert",
+                                                     "ack":  true,
+                                                     "q":  0,
+                                                     "lc":  1795568723701,
+                                                     "ts":  1796307539726,
+                                                     "from":  "system.adapter.fronius-fake-sm.0"
+                                                 },
+    "fronius-fake-sm.0.info.wfLocalConnected":  {
+                                                    "_id":  "fronius-fake-sm.0.info.wfLocalConnected",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Local stick connection label",
+                                                                   "type":  "string",
+                                                                   "role":  "text",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  "nicht hergestellt"
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  "hergestellt",
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1796307170144,
+                                                    "ts":  1796307539734,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.froniusPvW":  {
+                                              "_id":  "fronius-fake-sm.0.info.froniusPvW",
+                                              "type":  "state",
+                                              "common":  {
+                                                             "name":  "Fronius site PV power (daylight proxy)",
+                                                             "type":  "number",
+                                                             "role":  "value.power",
+                                                             "unit":  "W",
+                                                             "read":  true,
+                                                             "write":  false,
+                                                             "def":  0
+                                                         },
+                                              "native":  {
+
+                                                         },
+                                              "user":  "system.user.admin",
+                                              "acl":  {
+                                                          "object":  1636,
+                                                          "state":  1636,
+                                                          "owner":  "system.user.admin",
+                                                          "ownerGroup":  "system.group.administrator"
+                                                      },
+                                              "enums":  {
+
+                                                        },
+                                              "val":  9.4,
+                                              "ack":  true,
+                                              "q":  0,
+                                              "lc":  1796283607591,
+                                              "ts":  1796283607591,
+                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                          },
+    "fronius-fake-sm.0.info.froniusUtil":  {
+                                               "_id":  "fronius-fake-sm.0.info.froniusUtil",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Fronius PV utilisation of rated power",
+                                                              "type":  "number",
+                                                              "role":  "value",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  0
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  0.001,
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1796283607596,
+                                               "ts":  1796283607596,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.expectedGrowattW":  {
+                                                    "_id":  "fronius-fake-sm.0.info.expectedGrowattW",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Expected Growatt power from Fronius utilisation",
+                                                                   "type":  "number",
+                                                                   "role":  "value.power",
+                                                                   "unit":  "W",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  0
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  0,
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1795968177225,
+                                                    "ts":  1795968177225,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.lastNonZeroPower":  {
+                                                    "_id":  "fronius-fake-sm.0.info.lastNonZeroPower",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Timestamp of last non-zero Growatt power",
+                                                                   "type":  "number",
+                                                                   "role":  "value.time",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  0
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  1796307032606,
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1796307032667,
+                                                    "ts":  1796307032667,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.stickStatus":  {
+                                               "_id":  "fronius-fake-sm.0.info.stickStatus",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Unified stick status (Shine + proxy + SERVERIP)",
+                                                              "type":  "string",
+                                                              "role":  "text",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  ""
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  "online · SN XGD6CK737N · Shine + lokal · Peer 192.168.1.38 · zeigt auf 192.168.1.19 · Cloud-Forward aktiv · Update 2026-12-03 15:13:37 · FW 3.1.1.7 ungetestet",
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1796307386633,
+                                               "ts":  1796307386633,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.stickTarget":  {
+                                               "_id":  "fronius-fake-sm.0.info.stickTarget",
+                                               "type":  "state",
+                                               "common":  {
+                                                              "name":  "Stick SERVERIP target label",
+                                                              "type":  "string",
+                                                              "role":  "text",
+                                                              "read":  true,
+                                                              "write":  false,
+                                                              "def":  "unbekannt"
+                                                          },
+                                               "native":  {
+
+                                                          },
+                                               "user":  "system.user.admin",
+                                               "acl":  {
+                                                           "object":  1636,
+                                                           "state":  1636,
+                                                           "owner":  "system.user.admin",
+                                                           "ownerGroup":  "system.group.administrator"
+                                                       },
+                                               "enums":  {
+
+                                                         },
+                                               "val":  "hier (192.168.1.19)",
+                                               "ack":  true,
+                                               "q":  0,
+                                               "lc":  1795568700336,
+                                               "ts":  1796307386640,
+                                               "from":  "system.adapter.fronius-fake-sm.0"
+                                           },
+    "fronius-fake-sm.0.info.stickFw":  {
+                                           "_id":  "fronius-fake-sm.0.info.stickFw",
+                                           "type":  "state",
+                                           "common":  {
+                                                          "name":  "Stick firmware version (Shine best-effort)",
+                                                          "type":  "string",
+                                                          "role":  "text",
+                                                          "read":  true,
+                                                          "write":  false,
+                                                          "def":  ""
+                                                      },
+                                           "native":  {
+
+                                                      },
+                                           "user":  "system.user.admin",
+                                           "acl":  {
+                                                       "object":  1636,
+                                                       "state":  1636,
+                                                       "owner":  "system.user.admin",
+                                                       "ownerGroup":  "system.group.administrator"
+                                                   },
+                                           "enums":  {
+
+                                                     },
+                                           "val":  "3.1.1.7",
+                                           "ack":  true,
+                                           "q":  0,
+                                           "lc":  1795790779936,
+                                           "ts":  1796307386653,
+                                           "from":  "system.adapter.fronius-fake-sm.0"
+                                       },
+    "fronius-fake-sm.0.info.localFrameStatus":  {
+                                                    "_id":  "fronius-fake-sm.0.info.localFrameStatus",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Local frame decode health",
+                                                                   "type":  "string",
+                                                                   "role":  "text",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  ""
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  "ok",
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1796112243783,
+                                                    "ts":  1796112243783,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.info.localFrameUnknown":  {
+                                                     "_id":  "fronius-fake-sm.0.info.localFrameUnknown",
+                                                     "type":  "state",
+                                                     "common":  {
+                                                                    "name":  "Local frames unknown / undecodable",
+                                                                    "type":  "boolean",
+                                                                    "role":  "indicator",
+                                                                    "read":  true,
+                                                                    "write":  false,
+                                                                    "def":  false
+                                                                },
+                                                     "native":  {
+
+                                                                },
+                                                     "user":  "system.user.admin",
+                                                     "acl":  {
+                                                                 "object":  1636,
+                                                                 "state":  1636,
+                                                                 "owner":  "system.user.admin",
+                                                                 "ownerGroup":  "system.group.administrator"
+                                                             },
+                                                     "enums":  {
+
+                                                               },
+                                                     "val":  false,
+                                                     "ack":  true,
+                                                     "q":  0,
+                                                     "lc":  1796112243788,
+                                                     "ts":  1796112243788,
+                                                     "from":  "system.adapter.fronius-fake-sm.0"
+                                                 },
+    "fronius-fake-sm.0.info.proxyClientCount":  {
+                                                    "_id":  "fronius-fake-sm.0.info.proxyClientCount",
+                                                    "type":  "state",
+                                                    "common":  {
+                                                                   "name":  "Active stick TCP sessions on local proxy",
+                                                                   "type":  "number",
+                                                                   "role":  "value",
+                                                                   "read":  true,
+                                                                   "write":  false,
+                                                                   "def":  0
+                                                               },
+                                                    "native":  {
+
+                                                               },
+                                                    "user":  "system.user.admin",
+                                                    "acl":  {
+                                                                "object":  1636,
+                                                                "state":  1636,
+                                                                "owner":  "system.user.admin",
+                                                                "ownerGroup":  "system.group.administrator"
+                                                            },
+                                                    "enums":  {
+
+                                                              },
+                                                    "val":  1,
+                                                    "ack":  true,
+                                                    "q":  0,
+                                                    "lc":  1796307169967,
+                                                    "ts":  1796307216705,
+                                                    "from":  "system.adapter.fronius-fake-sm.0"
+                                                },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.pac":  {
+                                                             "type":  "state",
+                                                             "common":  {
+                                                                            "name":  "AC power",
+                                                                            "type":  "number",
+                                                                            "role":  "value.power",
+                                                                            "read":  true,
+                                                                            "write":  false,
+                                                                            "unit":  "W",
+                                                                            "desc":  "AC-Leistung"
+                                                                        },
+                                                             "native":  {
+                                                                            "catalogId":  "pac",
+                                                                            "kind":  "read"
+                                                                        },
+                                                             "user":  "system.user.admin",
+                                                             "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.pac",
+                                                             "acl":  {
+                                                                         "object":  1636,
+                                                                         "state":  1636,
+                                                                         "owner":  "system.user.admin",
+                                                                         "ownerGroup":  "system.group.administrator"
+                                                                     },
+                                                             "enums":  {
+
+                                                                       },
+                                                             "val":  12.9,
+                                                             "ack":  true,
+                                                             "q":  0,
+                                                             "lc":  1796307539827,
+                                                             "ts":  1796307539827,
+                                                             "from":  "system.adapter.fronius-fake-sm.0"
+                                                         },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.vac1":  {
+                                                              "type":  "state",
+                                                              "common":  {
+                                                                             "name":  "Grid voltage L1",
+                                                                             "type":  "number",
+                                                                             "role":  "value.voltage",
+                                                                             "read":  true,
+                                                                             "write":  false,
+                                                                             "unit":  "V",
+                                                                             "desc":  "Netzspannung L1"
+                                                                         },
+                                                              "native":  {
+                                                                             "catalogId":  "vac1",
+                                                                             "kind":  "read"
+                                                                         },
+                                                              "user":  "system.user.admin",
+                                                              "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.vac1",
+                                                              "acl":  {
+                                                                          "object":  1636,
+                                                                          "state":  1636,
+                                                                          "owner":  "system.user.admin",
+                                                                          "ownerGroup":  "system.group.administrator"
+                                                                      },
+                                                              "enums":  {
+
+                                                                        },
+                                                              "val":  231.60000000000002,
+                                                              "ack":  true,
+                                                              "q":  0,
+                                                              "lc":  1796307539835,
+                                                              "ts":  1796307539835,
+                                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                                          },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.fac":  {
+                                                             "type":  "state",
+                                                             "common":  {
+                                                                            "name":  "Grid frequency",
+                                                                            "type":  "number",
+                                                                            "role":  "value.frequency",
+                                                                            "read":  true,
+                                                                            "write":  false,
+                                                                            "unit":  "Hz",
+                                                                            "desc":  "Netzfrequenz"
+                                                                        },
+                                                             "native":  {
+                                                                            "catalogId":  "fac",
+                                                                            "kind":  "read"
+                                                                        },
+                                                             "user":  "system.user.admin",
+                                                             "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.fac",
+                                                             "acl":  {
+                                                                         "object":  1636,
+                                                                         "state":  1636,
+                                                                         "owner":  "system.user.admin",
+                                                                         "ownerGroup":  "system.group.administrator"
+                                                                     },
+                                                             "enums":  {
+
+                                                                       },
+                                                             "val":  50,
+                                                             "ack":  true,
+                                                             "q":  0,
+                                                             "lc":  1796307539847,
+                                                             "ts":  1796307539847,
+                                                             "from":  "system.adapter.fronius-fake-sm.0"
+                                                         },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.status":  {
+                                                                "type":  "state",
+                                                                "common":  {
+                                                                               "name":  "Status",
+                                                                               "type":  "number",
+                                                                               "role":  "value",
+                                                                               "read":  true,
+                                                                               "write":  false,
+                                                                               "unit":  "",
+                                                                               "desc":  "Status"
+                                                                           },
+                                                                "native":  {
+                                                                               "catalogId":  "status",
+                                                                               "kind":  "read"
+                                                                           },
+                                                                "user":  "system.user.admin",
+                                                                "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.status",
+                                                                "acl":  {
+                                                                            "object":  1636,
+                                                                            "state":  1636,
+                                                                            "owner":  "system.user.admin",
+                                                                            "ownerGroup":  "system.group.administrator"
+                                                                        },
+                                                                "enums":  {
+
+                                                                          },
+                                                                "val":  1,
+                                                                "ack":  true,
+                                                                "q":  0,
+                                                                "lc":  1795510799538,
+                                                                "ts":  1795510799538,
+                                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                                            },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.eToday":  {
+                                                                "type":  "state",
+                                                                "common":  {
+                                                                               "name":  "Energy today",
+                                                                               "type":  "number",
+                                                                               "role":  "value.energy",
+                                                                               "read":  true,
+                                                                               "write":  false,
+                                                                               "unit":  "kWh",
+                                                                               "desc":  "Energie heute"
+                                                                           },
+                                                                "native":  {
+                                                                               "catalogId":  "eToday",
+                                                                               "kind":  "read"
+                                                                           },
+                                                                "user":  "system.user.admin",
+                                                                "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.eToday",
+                                                                "acl":  {
+                                                                            "object":  1636,
+                                                                            "state":  1636,
+                                                                            "owner":  "system.user.admin",
+                                                                            "ownerGroup":  "system.group.administrator"
+                                                                        },
+                                                                "enums":  {
+
+                                                                          },
+                                                                "val":  0.3,
+                                                                "ack":  true,
+                                                                "q":  0,
+                                                                "lc":  1796227129661,
+                                                                "ts":  1796227129661,
+                                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                                            },
+    "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.eTotal":  {
+                                                                "type":  "state",
+                                                                "common":  {
+                                                                               "name":  "Energy total",
+                                                                               "type":  "number",
+                                                                               "role":  "value.energy",
+                                                                               "read":  true,
+                                                                               "write":  false,
+                                                                               "unit":  "kWh",
+                                                                               "desc":  "Energie gesamt"
+                                                                           },
+                                                                "native":  {
+                                                                               "catalogId":  "eTotal",
+                                                                               "kind":  "read"
+                                                                           },
+                                                                "user":  "system.user.admin",
+                                                                "_id":  "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.eTotal",
+                                                                "acl":  {
+                                                                            "object":  1636,
+                                                                            "state":  1636,
+                                                                            "owner":  "system.user.admin",
+                                                                            "ownerGroup":  "system.group.administrator"
+                                                                        },
+                                                                "enums":  {
+
+                                                                          },
+                                                                "val":  2688,
+                                                                "ack":  true,
+                                                                "q":  0,
+                                                                "lc":  1796302518212,
+                                                                "ts":  1796302518212,
+                                                                "from":  "system.adapter.fronius-fake-sm.0"
+                                                            },
+    "fronius-fake-sm.0.info.modbusClientConnected":  {
+                                                         "_id":  "fronius-fake-sm.0.info.modbusClientConnected",
+                                                         "type":  "state",
+                                                         "common":  {
+                                                                        "name":  "Gen24 Modbus TCP client connected",
+                                                                        "type":  "boolean",
+                                                                        "role":  "indicator",
+                                                                        "read":  true,
+                                                                        "write":  false,
+                                                                        "def":  false
+                                                                    },
+                                                         "native":  {
+
+                                                                    },
+                                                         "user":  "system.user.admin",
+                                                         "acl":  {
+                                                                     "object":  1636,
+                                                                     "state":  1636,
+                                                                     "owner":  "system.user.admin",
+                                                                     "ownerGroup":  "system.group.administrator"
+                                                                 },
+                                                         "enums":  {
+
+                                                                   },
+                                                         "val":  true,
+                                                         "ack":  true,
+                                                         "q":  0,
+                                                         "lc":  1796152282919,
+                                                         "ts":  1796152282919,
+                                                         "from":  "system.adapter.fronius-fake-sm.0"
+                                                     },
+    "fronius-fake-sm.0.info.gen24MeterVisible":  {
+                                                     "_id":  "fronius-fake-sm.0.info.gen24MeterVisible",
+                                                     "type":  "state",
+                                                     "common":  {
+                                                                    "name":  "Gen24 Solar API sees Fake-SM Loc",
+                                                                    "type":  "boolean",
+                                                                    "role":  "indicator",
+                                                                    "read":  true,
+                                                                    "write":  false,
+                                                                    "def":  false
+                                                                },
+                                                     "native":  {
+
+                                                                },
+                                                     "user":  "system.user.admin",
+                                                     "acl":  {
+                                                                 "object":  1636,
+                                                                 "state":  1636,
+                                                                 "owner":  "system.user.admin",
+                                                                 "ownerGroup":  "system.group.administrator"
+                                                             },
+                                                     "enums":  {
+
+                                                               },
+                                                     "val":  true,
+                                                     "ack":  true,
+                                                     "q":  0,
+                                                     "lc":  1796152328518,
+                                                     "ts":  1796307688814,
+                                                     "from":  "system.adapter.fronius-fake-sm.0"
+                                                 },
+    "fronius-fake-sm.0.info.gen24MeterPower":  {
+                                                   "_id":  "fronius-fake-sm.0.info.gen24MeterPower",
+                                                   "type":  "state",
+                                                   "common":  {
+                                                                  "name":  "Gen24 Fake-SM power from Solar API",
+                                                                  "type":  "number",
+                                                                  "role":  "value.power",
+                                                                  "unit":  "W",
+                                                                  "read":  true,
+                                                                  "write":  false,
+                                                                  "def":  0
+                                                              },
+                                                   "native":  {
+
+                                                              },
+                                                   "user":  "system.user.admin",
+                                                   "acl":  {
+                                                               "object":  1636,
+                                                               "state":  1636,
+                                                               "owner":  "system.user.admin",
+                                                               "ownerGroup":  "system.group.administrator"
+                                                           },
+                                                   "enums":  {
+
+                                                             },
+                                                   "val":  13,
+                                                   "ack":  true,
+                                                   "q":  0,
+                                                   "lc":  1796307553501,
+                                                   "ts":  1796307688818,
+                                                   "from":  "system.adapter.fronius-fake-sm.0"
+                                               },
+    "fronius-fake-sm.0.info.gen24MeterLastSeen":  {
+                                                      "_id":  "fronius-fake-sm.0.info.gen24MeterLastSeen",
+                                                      "type":  "state",
+                                                      "common":  {
+                                                                     "name":  "Last time Gen24 reported Fake-SM Visible",
+                                                                     "type":  "number",
+                                                                     "role":  "value.time",
+                                                                     "read":  true,
+                                                                     "write":  false
+                                                                 },
+                                                      "native":  {
+
+                                                                 },
+                                                      "user":  "system.user.admin",
+                                                      "acl":  {
+                                                                  "object":  1636,
+                                                                  "state":  1636,
+                                                                  "owner":  "system.user.admin",
+                                                                  "ownerGroup":  "system.group.administrator"
+                                                              },
+                                                      "enums":  {
+
+                                                                },
+                                                      "val":  1796307688818,
+                                                      "ack":  true,
+                                                      "q":  0,
+                                                      "lc":  1796307688820,
+                                                      "ts":  1796307688820,
+                                                      "from":  "system.adapter.fronius-fake-sm.0"
+                                                  },
+    "fronius-fake-sm.0.info.stickRedirectSummary":  {
+                                                        "_id":  "fronius-fake-sm.0.info.stickRedirectSummary",
+                                                        "type":  "state",
+                                                        "common":  {
+                                                                       "name":  "Per-stick redirect summary on local proxy",
+                                                                       "type":  "string",
+                                                                       "role":  "text",
+                                                                       "read":  true,
+                                                                       "write":  false,
+                                                                       "def":  ""
+                                                                   },
+                                                        "native":  {
+
+                                                                   },
+                                                        "user":  "system.user.admin",
+                                                        "acl":  {
+                                                                    "object":  1636,
+                                                                    "state":  1636,
+                                                                    "owner":  "system.user.admin",
+                                                                    "ownerGroup":  "system.group.administrator"
+                                                                },
+                                                        "enums":  {
+
+                                                                  },
+                                                        "val":  "GPG0CHF1CT: offline · XGD6CJH2Y0: offline · XGD6CK737N: verbunden",
+                                                        "ack":  true,
+                                                        "q":  0,
+                                                        "lc":  1796307239685,
+                                                        "ts":  1796307539744,
+                                                        "from":  "system.adapter.fronius-fake-sm.0"
+                                                    },
+    "fronius-fake-sm.0.info.modbusPort":  {
+                                              "_id":  "fronius-fake-sm.0.info.modbusPort",
+                                              "type":  "state",
+                                              "common":  {
+                                                             "name":  "Actual Modbus TCP listen port",
+                                                             "type":  "number",
+                                                             "role":  "value",
+                                                             "read":  true,
+                                                             "write":  false,
+                                                             "def":  502
+                                                         },
+                                              "native":  {
+
+                                                         },
+                                              "user":  "system.user.admin",
+                                              "acl":  {
+                                                          "object":  1636,
+                                                          "state":  1636,
+                                                          "owner":  "system.user.admin",
+                                                          "ownerGroup":  "system.group.administrator"
+                                                      },
+                                              "enums":  {
+
+                                                        },
+                                              "val":  502,
+                                              "ack":  true,
+                                              "q":  0,
+                                              "lc":  1795594921092,
+                                              "ts":  1795891030397,
+                                              "from":  "system.adapter.fronius-fake-sm.0"
+                                          }
 }

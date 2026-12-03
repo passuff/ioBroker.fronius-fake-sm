@@ -3,12 +3,13 @@
 ## Automated
 
 - [x] `npm run test:ci` (unit + package)
-- [x] GitHub Actions green on `main` (Test and Release success after checker/CI matrix update)
-- [ ] Online https://adapter-check.iobroker.in/ after npm publish (local Errors left: E2000 npm missing until Trusted Publishing)
-- [x] Tag `v0.5.55` on current `main`
-- [ ] npm Trusted Publishing configured → deploy publishes (tracked: issue #2)
-- [x] Latest draft PR: https://github.com/ioBroker/ioBroker.repositories/pull/7337
+- [x] GitHub Actions green on `main`
+- [x] Online https://adapter-check.iobroker.in/ after npm publish (0.5.57+)
+- [x] Tags `v0.5.55` … `v0.5.57` on `main`
+- [x] npm Trusted Publishing (OIDC) configured → deploy publishes
+- [x] Latest PR: https://github.com/ioBroker/ioBroker.repositories/pull/7354
 - [x] Tester mirror: https://github.com/passuff/ioBroker.fronius-fake-sm/issues/1 + `docs/FORUM_TESTER_POST.de.md`
+- [x] Forum thread: https://forum.iobroker.net/topic/85973/test-adapter-fronius-fake-sm-v0.5.x (edit, do not duplicate)
 
 ## Compact mode
 
@@ -37,10 +38,14 @@ Smoke:
 3. Optional local: Shine → redirect → proxyClientCount ≥ 1
 4. Restart instance → eProduced continuous
 
-## Object dump (for Latest PR)
+## Object dump (for Latest PR) — checklist
 
-See https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md  
-Script: `scripts/export-object-dump.sh` (lab) or Admin → Objects export for `fronius-fake-sm.0`.
+- [ ] Live Admin (or equivalent REST) export of running `fronius-fake-sm.0`
+- [ ] Filename `fronius-fake-sm.0.json`
+- [ ] File attached on Latest PR (not pasted into comment body)
+- [ ] Not a template from `instanceObjects`
+
+See [`OBJECT_DUMP.md`](OBJECT_DUMP.md) and https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md
 
 ## Known limits to document for testers
 

@@ -27,6 +27,12 @@ node scripts/sync-i18n.mjs
 
 `common.compact` is `true`. Do not use `process.env` or `process.exit` in adapter runtime sources (`main.js`, `lib/`). Lab allowlists belong in native config.
 
+## Latest / npm review
+
+See `docs/NPM_AND_LATEST.md` and `docs/OBJECT_DUMP.md`. Cursor rule: `.cursor/rules/iobroker-latest-review.mdc`.
+
+Object dump for Latest PRs must be a **live Admin export** attached as file `fronius-fake-sm.0.json` — never paste JSON into the PR comment, never use an `instanceObjects` template.
+
 ## Manual smoke without js-controller
 
 See `test/manual-run-standalone.js` (CLI args; not part of the published adapter path).

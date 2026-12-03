@@ -1,0 +1,61 @@
+---
+description: Lessons learned for npm publish, Latest PR review, object dump, CI, forum
+globs:
+  - docs/**
+  - .github/**
+  - io-package.json
+  - package.json
+  - DEVELOPMENT.md
+alwaysApply: false
+---
+
+# ioBroker Latest / npm / Review (fronius-fake-sm)
+
+Hard rules from the 0.5.55–0.5.57 release and Latest PR #7354 cycle. Follow these on every publish or Latest/Stable PR.
+
+## Object dump (blocker for review)
+
+- Use a **live Admin export** of instance `fronius-fake-sm.0` only (Expert mode → Object browser → select instance → Download → Only selected).
+- Filename must be exactly `fronius-fake-sm.0.json`.
+- Attach the dump to the Latest PR as a **file attachment**. Never paste JSON into the PR comment body — the bot will report “object dump is missing”.
+- A template built from `io-package.json` `instanceObjects` is **not** a valid review dump (wrong shape: needs Admin map with `acl`/`from`/`val`, not `{ "objects": [...] }`).
+- Official guide: https://github.com/ioBroker/ioBroker.repochecker/blob/master/OBJECTDUMP.md
+- If the bot says the dump is missing: fix the **attachment**, do not re-paste inline.
+
+## Latest PR workflow
+
+- Keep docs pointing at the **current** open Latest PR (not closed drafts).
+- Do not close/reopen the PR just because the dump was wrong.
+- When the bot asks for an AI pre-check and we are in an AI session: run skill `review-adapter-for-io-broker` and attach the report.
+- After code fixes: post `@iobroker-bot recheck` or `RE-CHECK!` once, then **continue other work** — no long `Sleep` / `gh run watch` loops waiting for the bot.
+
+## Trusted Publishing / npm
+
+- Prefer npm Trusted Publishing (OIDC) with workflow `test-and-release.yml` and `id-token: write`.
+- After configuring Trusted Publisher: re-run the failed **tag deploy** job (or re-push the tag). Do not invent a new version solely to retry OIDC.
+- Before marking Latest ready: `npm owner` must include **bluefox**.
+- `npm owner add bluefox`: Passkey-only CLI login is **not** enough for owner mutation. Use OTP or send invite and have bluefox accept. Never guess or store OTPs in the repo.
+
+## CI
+
+- macOS job failure with “not acquired” / capacity constraints / E3031 on `main` after publish is **not** a code bug → `gh run rerun --failed`, do not rewrite the matrix to dodge capacity.
+- W4001 (new adapter) on Latest checker is expected until Stable.
+
+## Release tooling
+
+- Do **not** add `@alcalzone/release-script-plugin-manual-review` — it blocks unattended `release-script` / GHA publish.
+- Soft suggestions (tsconfig + `@tsconfig/node22`, Dependabot weekly cron + automerge) are hygiene, not Latest blockers.
+
+## Forum testers
+
+- Category: Tester → **…nicht in offiziellem Repo**.
+- Title pattern: `Test Adapter fronius-fake-sm vX.Y.Z`.
+- If a thread already exists: **edit** version / npm / Latest-PR links — do not open a duplicate topic.
+- Mirror: keep `docs/FORUM_TESTER_POST.de.md` in sync with the live forum post.
+
+## Lessons learned (2026-12)
+
+- Inline template dump + paste = review stop; live Admin file attachment unblocks review.
+- Trusted Publishing misconfig looks like “npm missing” until OIDC deploy succeeds.
+- Passkey ≠ owner-change authority; invite/OTP required for bluefox.
+- macOS runner scarcity ≠ test failure.
