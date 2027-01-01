@@ -7,21 +7,20 @@
     "build": "tsc && vite build",
     "start": "vite --port 4173"
   },
-  "dependencies": {},
   "devDependencies": {
-    "@iobroker/gui-components": "^10.0.5",
-    "@iobroker/json-config": "^9.0.8",
+    "@iobroker/gui-components": "^10.8.1",
+    "@iobroker/json-config": "^10.1.28",
     "@module-federation/vite": "^1.26.2",
     "@mui/icons-material": "^9.2.0",
     "@mui/material": "^9.2.0",
     "@types/node": "^22.10.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^4.3.4",
+    "@vitejs/plugin-react": "^6.4.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vite-plugin-commonjs": "^0.10.4"
   }
 }

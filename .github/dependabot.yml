@@ -45,3 +45,8 @@ updates:
     assignees:
       - passuff
     versioning-strategy: increase
+    ignore:
+      # Keep in line with the minimum supported Node.js version
+      - dependency-name: '@types/node'
+        update-types:
+          - version-update:semver-major

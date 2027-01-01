@@ -133,6 +133,10 @@ Free adapter. If it helps you, a voluntary donation is welcome.
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Passuff) Dependencies updated (jsmodbus 5, adapter-core 3.5, admin build with vite 8)
+
 ### 0.5.59 (2027-01-01)
 
 - (Passuff) Complete admin translations for all supported languages
