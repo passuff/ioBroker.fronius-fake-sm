@@ -5,16 +5,16 @@
     "news": {
       "0.5.59": {
         "en": "Complete admin translations for all supported languages\nInverter serials in object ids are restricted to `a-zA-Z0-9_-`",
-        "de": "Vollständige Admin-Übersetzungen für alle Sprachen\nInverter-Serien in Objekt-IDs sind auf `a-Za-Z0-9_-` begrenzt",
-        "ru": "Полные переводы для администраторов на все поддерживаемые языки\nСерийные номера инверторов в идентификаторах объектов ограничены значением `a-Za-Z0-9_-`",
-        "pt": "Traduções administrativas completas em todos os idiomas\nAs séries do inversor em IDs de objeto são restritas a `a-Z0-9_-`",
-        "nl": "Volledige beheervertalingen voor alle ondersteunde talen\nDe series van omvormers in object-ID's zijn beperkt tot `A-zA-Z0-9_-`",
-        "fr": "Traductions administratives complètes dans toutes les langues\nLes numéros de série des onduleurs sont limités à « A-Za-Z0-9_-»",
-        "it": "Traduzioni admin complete per tutte le lingue supportate\nI numeri di serie degli inverter sono limitati a `a-Za-Z0-9_-`",
-        "es": "Traducciones administrativas completas a todos los idiomas admitidos\nLos inversores de serie en los ID de objetos se limitan a `A-zA-Z0-9_-",
-        "pl": "Kompletne tłumaczenia administratora dla wszystkich obsługiwanych języków\nSeriale falowników w identyfikatorach obiektów są ograniczone do `A-ZA-Z0-9_-`",
-        "uk": "Повні переклади адміністратора для всіх підтримуваних мов\nСерійні інвертори в ідентифікаторах об'єктів обмежені `a-za-z0-9_-`",
-        "zh-cn": "完成所有支持语言的管理员翻译\n对象 ID 中的逆变器序列号仅限于 `a-za-z0-9_-`"
+        "de": "Vollständige Admin-Übersetzungen für alle unterstützten Sprachen\nWechselrichter-Seriennummern in Objekt-IDs sind auf `a-zA-Z0-9_-` beschränkt",
+        "ru": "Полный перевод интерфейса администратора на все поддерживаемые языки\nСерийные номера инверторов в идентификаторах объектов ограничены символами `a-zA-Z0-9_-`",
+        "pt": "Traduções completas da administração para todos os idiomas suportados\nOs números de série dos inversores nos IDs de objetos estão limitados a `a-zA-Z0-9_-`",
+        "nl": "Volledige admin-vertalingen voor alle ondersteunde talen\nSerienummers van omvormers in object-ID's zijn beperkt tot `a-zA-Z0-9_-`",
+        "fr": "Traductions complètes de l'administration pour toutes les langues prises en charge\nLes numéros de série des onduleurs dans les ID d'objets sont limités à `a-zA-Z0-9_-`",
+        "it": "Traduzioni complete dell'amministrazione per tutte le lingue supportate\nI numeri di serie degli inverter negli ID degli oggetti sono limitati a `a-zA-Z0-9_-`",
+        "es": "Traducciones completas de la administración para todos los idiomas admitidos\nLos números de serie de los inversores en los ID de objetos se limitan a `a-zA-Z0-9_-`",
+        "pl": "Kompletne tłumaczenia panelu administracyjnego dla wszystkich obsługiwanych języków\nNumery seryjne falowników w identyfikatorach obiektów są ograniczone do `a-zA-Z0-9_-`",
+        "uk": "Повний переклад інтерфейсу адміністратора всіма підтримуваними мовами\nСерійні номери інверторів в ідентифікаторах об'єктів обмежені символами `a-zA-Z0-9_-`",
+        "zh-cn": "完成所有支持语言的管理界面翻译\n对象 ID 中的逆变器序列号仅限于 `a-zA-Z0-9_-`"
       },
       "0.5.58": {
         "en": "Object structure: `inverter` is now a folder; existing installs are migrated from channel (device must not sit below a channel)\nLatest review fixes: sanitized inverter serial in object ids, safer orphan pruning, state roles, English default texts, admin >= 8.0.0",
