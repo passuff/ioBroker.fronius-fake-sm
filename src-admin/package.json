@@ -11,7 +11,7 @@
   "devDependencies": {
     "@iobroker/gui-components": "^10.0.5",
     "@iobroker/json-config": "^9.0.8",
-    "@module-federation/vite": "^1.19.1",
+    "@module-federation/vite": "^1.26.2",
     "@mui/icons-material": "^9.2.0",
     "@mui/material": "^9.2.0",
     "@types/node": "^22.10.0",
