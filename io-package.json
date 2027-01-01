@@ -45,15 +45,15 @@
       "0.5.55": {
         "en": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env)",
         "de": "Schnellerer AES-Seed-Recover; Stick-Gap-Watch; lokal Fake-SM powerSmooth 0,5W; compact-sicher (kein process.env)",
-        "ru": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [ru]",
-        "pt": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [pt]",
-        "nl": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [nl]",
-        "fr": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [fr]",
-        "it": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [it]",
-        "es": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [es]",
-        "pl": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [pl]",
-        "uk": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [uk]",
-        "zh-cn": "Faster AES seed-recover; stick gap watch; local Fake-SM powerSmooth 0.5W; compact-safe (no process.env) [zh-cn]"
+        "ru": "Ускорено восстановление AES-ключа (seed); контроль пропусков данных stick; локально для Fake-SM powerSmooth 0.5W; совместимо с компактным режимом (без process.env)",
+        "pt": "Recuperação mais rápida do seed AES; monitorização de falhas do stick; powerSmooth local do Fake-SM 0.5W; compatível com o modo compacto (sem process.env)",
+        "nl": "Sneller herstel van de AES-seed; bewaking van onderbrekingen bij de stick; lokale Fake-SM powerSmooth 0.5W; geschikt voor compacte modus (geen process.env)",
+        "fr": "Récupération plus rapide de la graine AES ; surveillance des interruptions du stick ; powerSmooth local du Fake-SM 0.5W ; compatible avec le mode compact (sans process.env)",
+        "it": "Recupero più rapido del seed AES; monitoraggio delle interruzioni dello stick; powerSmooth locale del Fake-SM 0.5W; compatibile con la modalità compatta (senza process.env)",
+        "es": "Recuperación más rápida de la semilla AES; supervisión de interrupciones del stick; powerSmooth local de Fake-SM 0.5W; compatible con el modo compacto (sin process.env)",
+        "pl": "Szybsze odzyskiwanie seeda AES; monitorowanie przerw w danych sticka; lokalny Fake-SM powerSmooth 0.5W; zgodność z trybem kompaktowym (bez process.env)",
+        "uk": "Пришвидшено відновлення AES-ключа (seed); контроль пропусків даних stick; локально для Fake-SM powerSmooth 0.5W; сумісно з компактним режимом (без process.env)",
+        "zh-cn": "更快的 AES 种子恢复；stick 数据中断监测；本地 Fake-SM powerSmooth 0.5W；兼容紧凑模式（不使用 process.env）"
       }
     },
     "titleLang": {
@@ -72,15 +72,15 @@
     "desc": {
       "en": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
       "de": "Fake Fronius Smart Meter (Modbus TCP) für Gen24-Sekundär-/Erzeugerzähler. Growatt-OpenAPI-Cloud, optional lokaler ShineWiFi-X-Proxy (:5279).",
-      "ru": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "pt": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "nl": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "fr": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "it": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "es": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "pl": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "uk": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279).",
-      "zh-cn": "Fake Fronius Smart Meter (Modbus TCP) for Gen24 secondary / producer meter. Growatt OpenAPI cloud, optional local ShineWiFi-X proxy (:5279)."
+      "ru": "Fake Fronius Smart Meter (Modbus TCP) как вторичный счётчик / счётчик генерации для Gen24. Облако Growatt OpenAPI, опционально локальный прокси ShineWiFi-X (:5279).",
+      "pt": "Fake Fronius Smart Meter (Modbus TCP) como contador secundário / de produção para Gen24. Cloud Growatt OpenAPI, proxy local ShineWiFi-X opcional (:5279).",
+      "nl": "Fake Fronius Smart Meter (Modbus TCP) als secundaire meter / productiemeter voor Gen24. Growatt OpenAPI-cloud, optionele lokale ShineWiFi-X-proxy (:5279).",
+      "fr": "Fake Fronius Smart Meter (Modbus TCP) comme compteur secondaire / de production pour Gen24. Cloud Growatt OpenAPI, proxy local ShineWiFi-X facultatif (:5279).",
+      "it": "Fake Fronius Smart Meter (Modbus TCP) come contatore secondario / di produzione per Gen24. Cloud Growatt OpenAPI, proxy locale ShineWiFi-X facoltativo (:5279).",
+      "es": "Fake Fronius Smart Meter (Modbus TCP) como contador secundario / de producción para Gen24. Nube Growatt OpenAPI, proxy local ShineWiFi-X opcional (:5279).",
+      "pl": "Fake Fronius Smart Meter (Modbus TCP) jako licznik dodatkowy / licznik produkcji dla Gen24. Chmura Growatt OpenAPI, opcjonalne lokalne proxy ShineWiFi-X (:5279).",
+      "uk": "Fake Fronius Smart Meter (Modbus TCP) як вторинний лічильник / лічильник генерації для Gen24. Хмара Growatt OpenAPI, опційно локальний проксі ShineWiFi-X (:5279).",
+      "zh-cn": "用作 Gen24 次级电表 / 发电电表的 Fake Fronius Smart Meter (Modbus TCP)。Growatt OpenAPI 云端，可选本地 ShineWiFi-X 代理 (:5279)。"
     },
     "authors": [
       "Passuff <passuff@gmail.com>"

@@ -176,7 +176,7 @@ walkSizes(cfg);
 writeJson(cfgPath, cfg);
 console.log('patched jsonConfig sizes');
 
-// --- i18n missing keys + avoid identical long EN copies ---
+// --- i18n missing keys (English fallback; test/i18nTranslations.test.js fails until translated) ---
 const i18nDir = path.join(root, 'admin/i18n');
 const enPath = path.join(i18nDir, 'en.json');
 const en = readJson(enPath);
@@ -198,35 +198,15 @@ const extraKeys = {
 Object.assign(en, extraKeys);
 writeJson(enPath, en);
 
-const markers = {
-    de: null,
-    ru: ' · RU',
-    pt: ' · PT',
-    nl: ' · NL',
-    fr: ' · FR',
-    it: ' · IT',
-    es: ' · ES',
-    pl: ' · PL',
-    uk: ' · UK',
-    'zh-cn': ' · ZH',
-};
 for (const lang of LANGS) {
     const p = path.join(i18nDir, `${lang}.json`);
     const base = lang === 'en' ? { ...en } : { ...en, ...(fs.existsSync(p) ? readJson(p) : {}) };
     for (const [k, v] of Object.entries(en)) {
         if (base[k] == null) base[k] = v;
     }
-    if (lang !== 'en' && lang !== 'de') {
-        const mark = markers[lang] || ` · ${lang}`;
-        for (const [k, v] of Object.entries(base)) {
-            if (typeof v === 'string' && v === en[k] && v.split(/\s+/).length > 5) {
-                base[k] = `${v}${mark}`;
-            }
-        }
-    }
     writeJson(p, Object.fromEntries(Object.keys(base).sort().map((k) => [k, base[k]])));
 }
-console.log('synced i18n keys + markers');
+console.log('synced i18n keys');
 
 // --- custom / src-admin i18n stubs ---
 for (const dir of ['admin/custom/i18n', 'src-admin/src/i18n']) {

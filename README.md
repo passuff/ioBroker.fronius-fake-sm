@@ -133,6 +133,11 @@ Free adapter. If it helps you, a voluntary donation is welcome.
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Passuff) Complete admin translations for all supported languages
+- (Passuff) Inverter serials in object ids are restricted to `a-zA-Z0-9_-`
+
 ### 0.5.58 (2026-12-03)
 
 - (Passuff) Object structure: `inverter` is now a folder; existing installs are migrated from channel (device must not sit below a channel)

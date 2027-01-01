@@ -6,7 +6,7 @@ const {
     getCatalogEntry,
     kindLabelFor,
 } = require('../lib/inverterVarsCatalog');
-const { ensureInverterVarObjects, deviceFamiliesUnion } = require('../lib/inverterVarsStates');
+const { ensureInverterVarObjects, deviceFamiliesUnion, sanitizeDeviceSn } = require('../lib/inverterVarsStates');
 const { parseReadHoldingResponse, buildReadHoldingFrame } = require('../lib/growattInverterModbus');
 const { GrowattSettingsQueue } = require('../lib/growattCloudSettings');
 const { decodeFrame, encodeFrame } = require('../lib/growattProto');
@@ -30,6 +30,13 @@ assert.strictEqual(deviceFamiliesUnion([]), null);
 
 assert.ok(getCatalogEntry('clock'), 'clock setting present');
 assert.strictEqual(getCatalogEntry('clock').apiType.default, 'pf_sys_year');
+
+// --- serial → object id segment: only [a-zA-Z0-9_-] allowed ---
+assert.strictEqual(sanitizeDeviceSn('FRJ7CJD0S7'), 'FRJ7CJD0S7', 'regular serial unchanged');
+assert.strictEqual(sanitizeDeviceSn('ab-C_1'), 'ab-C_1');
+assert.strictEqual(sanitizeDeviceSn(' A.B+C@D(E)!F G '), 'A_B_C_D_E_F_G');
+assert.strictEqual(sanitizeDeviceSn('..'), 'unknown');
+assert.strictEqual(sanitizeDeviceSn(''), 'unknown');
 
 // --- orphan prune ---
 (async () => {

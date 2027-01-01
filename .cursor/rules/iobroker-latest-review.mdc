@@ -63,4 +63,7 @@ Hard rules from the 0.5.55–0.5.57 release and Latest PR #7354 cycle. Follow th
 - Trusted Publishing misconfig looks like “npm missing” until OIDC deploy succeeds.
 - Passkey ≠ owner-change authority; invite/OTP required for bluefox.
 - macOS runner scarcity ≠ test failure.
+- Translations: never ship English copies or English plus a language marker (`· IT`, `[it]`). New texts need all 11 languages in `admin/i18n`, `src-admin/src/i18n` and inline `jsonConfig.json` objects; `test/i18nTranslations.test.js` enforces this.
+- Run `npm run lint` and `npm test` before `npm run release`; a lint failure on the tag blocks the deploy.
+- Reviewer comments arrive days later: check the Latest PR regularly and answer with fixes, a new dump and `READY FOR RE-REVIEW` (PR gets closed when nobody reacts).
 - States-only REST dump → 67× E3009; full-type dump exposed real E2003 (`inverter` channel above device) in published 0.5.57 → fix needs a release, not just a new dump.
