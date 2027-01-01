@@ -9,7 +9,7 @@
 
                                               },
                                    "from":  "system.adapter.fronius-fake-sm.0",
-                                   "ts":  1796314826533,
+                                   "ts":  1798832979936,
                                    "acl":  {
                                                "object":  1636,
                                                "owner":  "system.user.admin",
@@ -48,7 +48,7 @@
                                                       "ack":  true,
                                                       "q":  0,
                                                       "lc":  1795261744708,
-                                                      "ts":  1796314827103,
+                                                      "ts":  1798832980706,
                                                       "from":  "system.adapter.fronius-fake-sm.0"
                                                   },
     "fronius-fake-sm.0.info.connection":  {
@@ -78,8 +78,8 @@
                                               "val":  true,
                                               "ack":  true,
                                               "q":  0,
-                                              "lc":  1796314958045,
-                                              "ts":  1796316159483,
+                                              "lc":  1798833097751,
+                                              "ts":  1798833097751,
                                               "from":  "system.adapter.fronius-fake-sm.0"
                                           },
     "fronius-fake-sm.0.info.eBaselineSum":  {
@@ -141,7 +141,7 @@
                                                       "ack":  true,
                                                       "q":  0,
                                                       "lc":  1795260818384,
-                                                      "ts":  1796316159503,
+                                                      "ts":  1798833097758,
                                                       "from":  "system.adapter.fronius-fake-sm.0"
                                                   },
     "fronius-fake-sm.0.info.expectedGrowattW":  {
@@ -172,8 +172,8 @@
                                                     "val":  0,
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1795968177225,
-                                                    "ts":  1795968177225,
+                                                    "lc":  1798598578547,
+                                                    "ts":  1798598578547,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.froniusIp":  {
@@ -204,7 +204,7 @@
                                              "ack":  true,
                                              "q":  0,
                                              "lc":  1795261744653,
-                                             "ts":  1796314827100,
+                                             "ts":  1798832980660,
                                              "from":  "system.adapter.fronius-fake-sm.0"
                                          },
     "fronius-fake-sm.0.info.froniusPvW":  {
@@ -235,8 +235,8 @@
                                               "val":  0,
                                               "ack":  true,
                                               "q":  0,
-                                              "lc":  1796313308315,
-                                              "ts":  1796313308315,
+                                              "lc":  1798819371265,
+                                              "ts":  1798819371265,
                                               "from":  "system.adapter.fronius-fake-sm.0"
                                           },
     "fronius-fake-sm.0.info.froniusUtil":  {
@@ -266,8 +266,8 @@
                                                "val":  0,
                                                "ack":  true,
                                                "q":  0,
-                                               "lc":  1796313308320,
-                                               "ts":  1796313308320,
+                                               "lc":  1798819371267,
+                                               "ts":  1798819371267,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.gen24MeterLastSeen":  {
@@ -293,11 +293,11 @@
                                                       "enums":  {
 
                                                                 },
-                                                      "val":  1796316541013,
+                                                      "val":  1798833102271,
                                                       "ack":  true,
                                                       "q":  0,
-                                                      "lc":  1796316541019,
-                                                      "ts":  1796316541019,
+                                                      "lc":  1798833102274,
+                                                      "ts":  1798833102274,
                                                       "from":  "system.adapter.fronius-fake-sm.0"
                                                   },
     "fronius-fake-sm.0.info.gen24MeterPower":  {
@@ -325,11 +325,11 @@
                                                    "enums":  {
 
                                                              },
-                                                   "val":  8.6,
+                                                   "val":  6,
                                                    "ack":  true,
                                                    "q":  0,
-                                                   "lc":  1796315007449,
-                                                   "ts":  1796316541012,
+                                                   "lc":  1798833102270,
+                                                   "ts":  1798833102270,
                                                    "from":  "system.adapter.fronius-fake-sm.0"
                                                },
     "fronius-fake-sm.0.info.gen24MeterVisible":  {
@@ -359,8 +359,8 @@
                                                      "val":  true,
                                                      "ack":  true,
                                                      "q":  0,
-                                                     "lc":  1796314917315,
-                                                     "ts":  1796316541005,
+                                                     "lc":  1798833057105,
+                                                     "ts":  1798833102256,
                                                      "from":  "system.adapter.fronius-fake-sm.0"
                                                  },
     "fronius-fake-sm.0.info.lastError":  {
@@ -390,8 +390,8 @@
                                              "val":  "",
                                              "ack":  true,
                                              "q":  0,
-                                             "lc":  1796140955179,
-                                             "ts":  1796316159491,
+                                             "lc":  1798819489722,
+                                             "ts":  1798833097755,
                                              "from":  "system.adapter.fronius-fake-sm.0"
                                          },
     "fronius-fake-sm.0.info.lastLocalFrame":  {
@@ -417,11 +417,11 @@
                                                   "enums":  {
 
                                                             },
-                                                  "val":  1796312791652,
+                                                  "val":  1798818471145,
                                                   "ack":  true,
                                                   "q":  0,
-                                                  "lc":  1796312792068,
-                                                  "ts":  1796312792068,
+                                                  "lc":  1798818471188,
+                                                  "ts":  1798818471240,
                                                   "from":  "system.adapter.fronius-fake-sm.0"
                                               },
     "fronius-fake-sm.0.info.lastNonZeroPower":  {
@@ -448,11 +448,11 @@
                                                     "enums":  {
 
                                                               },
-                                                    "val":  1796307032606,
+                                                    "val":  1798809399494,
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1796307032667,
-                                                    "ts":  1796307032667,
+                                                    "lc":  1798809399540,
+                                                    "ts":  1798809399540,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.lastPoll":  {
@@ -478,11 +478,11 @@
                                             "enums":  {
 
                                                       },
-                                            "val":  1796316159479,
+                                            "val":  1798833097749,
                                             "ack":  true,
                                             "q":  0,
-                                            "lc":  1796316159488,
-                                            "ts":  1796316159488,
+                                            "lc":  1798833097753,
+                                            "ts":  1798833097753,
                                             "from":  "system.adapter.fronius-fake-sm.0"
                                         },
     "fronius-fake-sm.0.info.lastPublishedEProduced":  {
@@ -509,11 +509,11 @@
                                                           "enums":  {
 
                                                                     },
-                                                          "val":  486581.622,
+                                                          "val":  486581.619,
                                                           "ack":  true,
                                                           "q":  0,
-                                                          "lc":  1796314897269,
-                                                          "ts":  1796314897269,
+                                                          "lc":  1797238897094,
+                                                          "ts":  1798833037026,
                                                           "from":  "system.adapter.fronius-fake-sm.0"
                                                       },
     "fronius-fake-sm.0.info.localCalibrated":  {
@@ -544,7 +544,7 @@
                                                    "ack":  true,
                                                    "q":  0,
                                                    "lc":  1795479359178,
-                                                   "ts":  1796314827143,
+                                                   "ts":  1798832980738,
                                                    "from":  "system.adapter.fronius-fake-sm.0"
                                                },
     "fronius-fake-sm.0.info.localConnection":  {
@@ -574,8 +574,8 @@
                                                    "val":  false,
                                                    "ack":  true,
                                                    "q":  0,
-                                                   "lc":  1796312899950,
-                                                   "ts":  1796316109255,
+                                                   "lc":  1798818513007,
+                                                   "ts":  1798833047265,
                                                    "from":  "system.adapter.fronius-fake-sm.0"
                                                },
     "fronius-fake-sm.0.info.localEnabled":  {
@@ -606,7 +606,7 @@
                                                 "ack":  true,
                                                 "q":  0,
                                                 "lc":  1795448099751,
-                                                "ts":  1796314827161,
+                                                "ts":  1798832980750,
                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                             },
     "fronius-fake-sm.0.info.localFrameStatus":  {
@@ -636,8 +636,8 @@
                                                     "val":  "ok",
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1796112243783,
-                                                    "ts":  1796112243783,
+                                                    "lc":  1798206890690,
+                                                    "ts":  1798702257892,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.localFrameUnknown":  {
@@ -667,8 +667,8 @@
                                                      "val":  false,
                                                      "ack":  true,
                                                      "q":  0,
-                                                     "lc":  1796112243788,
-                                                     "ts":  1796112243788,
+                                                     "lc":  1798206890693,
+                                                     "ts":  1798702257894,
                                                      "from":  "system.adapter.fronius-fake-sm.0"
                                                  },
     "fronius-fake-sm.0.info.localIpHint":  {
@@ -699,7 +699,7 @@
                                                "ack":  true,
                                                "q":  0,
                                                "lc":  1795278187821,
-                                               "ts":  1796314827136,
+                                               "ts":  1798832980732,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.localNetworkHint":  {
@@ -791,8 +791,8 @@
                                                        "val":  "Einrichtung: erledigt · Verbindung: nein · Lokal: an",
                                                        "ack":  true,
                                                        "q":  0,
-                                                       "lc":  1796312900841,
-                                                       "ts":  1796316109299,
+                                                       "lc":  1798818513065,
+                                                       "ts":  1798833047285,
                                                        "from":  "system.adapter.fronius-fake-sm.0"
                                                    },
     "fronius-fake-sm.0.info.modbusClientConnected":  {
@@ -822,8 +822,8 @@
                                                          "val":  true,
                                                          "ack":  true,
                                                          "q":  0,
-                                                         "lc":  1796314882798,
-                                                         "ts":  1796314882798,
+                                                         "lc":  1798833022771,
+                                                         "ts":  1798833022771,
                                                          "from":  "system.adapter.fronius-fake-sm.0"
                                                      },
     "fronius-fake-sm.0.info.modbusListening":  {
@@ -853,8 +853,8 @@
                                                    "val":  true,
                                                    "ack":  true,
                                                    "q":  0,
-                                                   "lc":  1796314827121,
-                                                   "ts":  1796314827121,
+                                                   "lc":  1798832980723,
+                                                   "ts":  1798832980723,
                                                    "from":  "system.adapter.fronius-fake-sm.0"
                                                },
     "fronius-fake-sm.0.info.modbusPort":  {
@@ -885,7 +885,7 @@
                                               "ack":  true,
                                               "q":  0,
                                               "lc":  1795594921092,
-                                              "ts":  1796314827125,
+                                              "ts":  1798832980726,
                                               "from":  "system.adapter.fronius-fake-sm.0"
                                           },
     "fronius-fake-sm.0.info.proxyClientCount":  {
@@ -915,8 +915,8 @@
                                                     "val":  0,
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1796312899911,
-                                                    "ts":  1796312899950,
+                                                    "lc":  1798818513006,
+                                                    "ts":  1798818513007,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.setupStatus":  {
@@ -946,8 +946,8 @@
                                                "val":  "",
                                                "ack":  true,
                                                "q":  0,
-                                               "lc":  1796112243841,
-                                               "ts":  1796112243841,
+                                               "lc":  1798206890698,
+                                               "ts":  1798206890698,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.stickFw":  {
@@ -977,8 +977,8 @@
                                            "val":  "3.1.1.7",
                                            "ack":  true,
                                            "q":  0,
-                                           "lc":  1795790779936,
-                                           "ts":  1796316109293,
+                                           "lc":  1798220207345,
+                                           "ts":  1798833047282,
                                            "from":  "system.adapter.fronius-fake-sm.0"
                                        },
     "fronius-fake-sm.0.info.stickOnline":  {
@@ -1008,8 +1008,8 @@
                                                "val":  false,
                                                "ack":  true,
                                                "q":  0,
-                                               "lc":  1796315508776,
-                                               "ts":  1796316109261,
+                                               "lc":  1798821222069,
+                                               "ts":  1798833047269,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.stickOnlineLabel":  {
@@ -1039,8 +1039,8 @@
                                                     "val":  "Inverter not connected",
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1796315508806,
-                                                    "ts":  1796316109267,
+                                                    "lc":  1798821222072,
+                                                    "ts":  1798833047272,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.stickRedirectSummary":  {
@@ -1070,8 +1070,8 @@
                                                         "val":  "GPG0CHF1CT: offline · XGD6CJH2Y0: offline · XGD6CK737N: offline",
                                                         "ack":  true,
                                                         "q":  0,
-                                                        "lc":  1796312900850,
-                                                        "ts":  1796316109317,
+                                                        "lc":  1798818513072,
+                                                        "ts":  1798833047293,
                                                         "from":  "system.adapter.fronius-fake-sm.0"
                                                     },
     "fronius-fake-sm.0.info.stickSn":  {
@@ -1129,11 +1129,11 @@
                                                "enums":  {
 
                                                          },
-                                               "val":  "offline · SN XGD6CK737N · nicht am Proxy · zeigt auf 192.168.1.19 · Cloud-Forward aktiv · Update 2026-12-03 16:46:10 · FW 3.1.1.7 ungetestet",
+                                               "val":  "offline · SN XGD6CK737N · nicht am Proxy · zeigt auf 192.168.1.19 · Cloud-Forward aktiv · Update 2027-01-01 16:45:30 · FW 3.1.1.7 ungetestet",
                                                "ack":  true,
                                                "q":  0,
-                                               "lc":  1796315508809,
-                                               "ts":  1796316109272,
+                                               "lc":  1798821222074,
+                                               "ts":  1798833047274,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.stickTarget":  {
@@ -1164,7 +1164,7 @@
                                                "ack":  true,
                                                "q":  0,
                                                "lc":  1795568700336,
-                                               "ts":  1796316109278,
+                                               "ts":  1798833047277,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.info.wfLocalConnected":  {
@@ -1194,8 +1194,8 @@
                                                     "val":  "not established",
                                                     "ack":  true,
                                                     "q":  0,
-                                                    "lc":  1796314827216,
-                                                    "ts":  1796316109311,
+                                                    "lc":  1798818513069,
+                                                    "ts":  1798833047290,
                                                     "from":  "system.adapter.fronius-fake-sm.0"
                                                 },
     "fronius-fake-sm.0.info.wfStickConfigured":  {
@@ -1226,7 +1226,7 @@
                                                      "ack":  true,
                                                      "q":  0,
                                                      "lc":  1795568723701,
-                                                     "ts":  1796316109305,
+                                                     "ts":  1798833047288,
                                                      "from":  "system.adapter.fronius-fake-sm.0"
                                                  },
     "fronius-fake-sm.0.inverter":  {
@@ -1343,8 +1343,8 @@
                                                                 "val":  0.1,
                                                                 "ack":  true,
                                                                 "q":  0,
-                                                                "lc":  1796313308470,
-                                                                "ts":  1796313308470,
+                                                                "lc":  1798819489214,
+                                                                "ts":  1798819489214,
                                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                                             },
     "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.eTotal":  {
@@ -1373,11 +1373,11 @@
                                                                 "enums":  {
 
                                                                           },
-                                                                "val":  2639.6,
+                                                                "val":  2644.1,
                                                                 "ack":  true,
                                                                 "q":  0,
-                                                                "lc":  1796313308473,
-                                                                "ts":  1796313308473,
+                                                                "lc":  1798819489216,
+                                                                "ts":  1798819489216,
                                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                                             },
     "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.fac":  {
@@ -1406,11 +1406,11 @@
                                                              "enums":  {
 
                                                                        },
-                                                             "val":  49.96,
+                                                             "val":  50.04,
                                                              "ack":  true,
                                                              "q":  0,
-                                                             "lc":  1796312792108,
-                                                             "ts":  1796312792108,
+                                                             "lc":  1798818471251,
+                                                             "ts":  1798818471251,
                                                              "from":  "system.adapter.fronius-fake-sm.0"
                                                          },
     "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.pac":  {
@@ -1439,11 +1439,11 @@
                                                              "enums":  {
 
                                                                        },
-                                                             "val":  8.6,
+                                                             "val":  8.1,
                                                              "ack":  true,
                                                              "q":  0,
-                                                             "lc":  1796313308463,
-                                                             "ts":  1796313308463,
+                                                             "lc":  1798819489208,
+                                                             "ts":  1798819489208,
                                                              "from":  "system.adapter.fronius-fake-sm.0"
                                                          },
     "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.status":  {
@@ -1475,8 +1475,8 @@
                                                                 "val":  1,
                                                                 "ack":  true,
                                                                 "q":  0,
-                                                                "lc":  1795510799538,
-                                                                "ts":  1795510799538,
+                                                                "lc":  1797955623998,
+                                                                "ts":  1797955623998,
                                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                                             },
     "fronius-fake-sm.0.inverter.FRJ7CJD0S7.values.vac1":  {
@@ -1505,11 +1505,11 @@
                                                               "enums":  {
 
                                                                         },
-                                                              "val":  231.3,
+                                                              "val":  233.9,
                                                               "ack":  true,
                                                               "q":  0,
-                                                              "lc":  1796312792102,
-                                                              "ts":  1796312792102,
+                                                              "lc":  1798818471249,
+                                                              "ts":  1798818471249,
                                                               "from":  "system.adapter.fronius-fake-sm.0"
                                                           },
     "fronius-fake-sm.0.local":  {
@@ -1523,7 +1523,7 @@
                                                },
                                     "from":  "system.adapter.fronius-fake-sm.0",
                                     "user":  "system.user.admin",
-                                    "ts":  1796314826881,
+                                    "ts":  1798832980487,
                                     "acl":  {
                                                 "object":  1636,
                                                 "owner":  "system.user.admin",
@@ -1557,11 +1557,11 @@
                                               "enums":  {
 
                                                         },
-                                              "val":  2688,
+                                              "val":  2692.5,
                                               "ack":  true,
                                               "q":  0,
-                                              "lc":  1796302518218,
-                                              "ts":  1796302518218,
+                                              "lc":  1798801697300,
+                                              "ts":  1798801697300,
                                               "from":  "system.adapter.fronius-fake-sm.0"
                                           },
     "fronius-fake-sm.0.local.fac":  {
@@ -1588,11 +1588,11 @@
                                         "enums":  {
 
                                                   },
-                                        "val":  49.96,
+                                        "val":  50.04,
                                         "ack":  true,
                                         "q":  0,
-                                        "lc":  1796312792130,
-                                        "ts":  1796312792130,
+                                        "lc":  1798818471262,
+                                        "ts":  1798818471262,
                                         "from":  "system.adapter.fronius-fake-sm.0"
                                     },
     "fronius-fake-sm.0.local.pacW":  {
@@ -1619,11 +1619,11 @@
                                          "enums":  {
 
                                                    },
-                                         "val":  8.3,
+                                         "val":  7.7,
                                          "ack":  true,
                                          "q":  0,
-                                         "lc":  1796312776159,
-                                         "ts":  1796312776159,
+                                         "lc":  1798818471256,
+                                         "ts":  1798818471256,
                                          "from":  "system.adapter.fronius-fake-sm.0"
                                      },
     "fronius-fake-sm.0.local.recordType":  {
@@ -1653,8 +1653,8 @@
                                                "val":  "0x4_586",
                                                "ack":  true,
                                                "q":  0,
-                                               "lc":  1796312791707,
-                                               "ts":  1796312791707,
+                                               "lc":  1798816845132,
+                                               "ts":  1798816845132,
                                                "from":  "system.adapter.fronius-fake-sm.0"
                                            },
     "fronius-fake-sm.0.local.vac1":  {
@@ -1681,11 +1681,11 @@
                                          "enums":  {
 
                                                    },
-                                         "val":  231.3,
+                                         "val":  233.9,
                                          "ack":  true,
                                          "q":  0,
-                                         "lc":  1796312792124,
-                                         "ts":  1796312792124,
+                                         "lc":  1798818471260,
+                                         "ts":  1798818471260,
                                          "from":  "system.adapter.fronius-fake-sm.0"
                                      },
     "fronius-fake-sm.0.meter":  {
@@ -1698,7 +1698,7 @@
 
                                                },
                                     "from":  "system.adapter.fronius-fake-sm.0",
-                                    "ts":  1796314826684,
+                                    "ts":  1798832980254,
                                     "acl":  {
                                                 "object":  1636,
                                                 "owner":  "system.user.admin",
@@ -1733,11 +1733,11 @@
                                              "enums":  {
 
                                                        },
-                                             "val":  -0.036,
+                                             "val":  -0.034,
                                              "ack":  true,
                                              "q":  0,
-                                             "lc":  1796314967606,
-                                             "ts":  1796314967606,
+                                             "lc":  1798833108356,
+                                             "ts":  1798833108356,
                                              "from":  "system.adapter.fronius-fake-sm.0"
                                          },
     "fronius-fake-sm.0.meter.eProduced":  {
@@ -1764,11 +1764,11 @@
                                               "enums":  {
 
                                                         },
-                                              "val":  486581.622,
+                                              "val":  486581.619,
                                               "ack":  true,
                                               "q":  0,
-                                              "lc":  1796314897488,
-                                              "ts":  1796314967605,
+                                              "lc":  1797238897377,
+                                              "ts":  1798833108310,
                                               "from":  "system.adapter.fronius-fake-sm.0"
                                           },
     "fronius-fake-sm.0.meter.eTotalCloud":  {
@@ -1795,11 +1795,11 @@
                                                 "enums":  {
 
                                                           },
-                                                "val":  2639.6,
+                                                "val":  2644.1,
                                                 "ack":  true,
                                                 "q":  0,
-                                                "lc":  1796313309009,
-                                                "ts":  1796313309009,
+                                                "lc":  1798819489728,
+                                                "ts":  1798819489728,
                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                             },
     "fronius-fake-sm.0.meter.power":  {
@@ -1826,11 +1826,11 @@
                                           "enums":  {
 
                                                     },
-                                          "val":  -8.6,
+                                          "val":  -8.1,
                                           "ack":  true,
                                           "q":  0,
-                                          "lc":  1796313309002,
-                                          "ts":  1796313309002,
+                                          "lc":  1798819489726,
+                                          "ts":  1798819489726,
                                           "from":  "system.adapter.fronius-fake-sm.0"
                                       },
     "fronius-fake-sm.0.meter.powerSmooth":  {
@@ -1857,11 +1857,11 @@
                                                 "enums":  {
 
                                                           },
-                                                "val":  -8.3,
+                                                "val":  -7.9,
                                                 "ack":  true,
                                                 "q":  0,
-                                                "lc":  1796314967564,
-                                                "ts":  1796314967564,
+                                                "lc":  1798833108309,
+                                                "ts":  1798833108309,
                                                 "from":  "system.adapter.fronius-fake-sm.0"
                                             }
 }
