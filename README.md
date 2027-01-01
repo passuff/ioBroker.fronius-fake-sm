@@ -133,7 +133,7 @@ Free adapter. If it helps you, a voluntary donation is welcome.
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.59 (2027-01-01)
 
 - (Passuff) Complete admin translations for all supported languages
 - (Passuff) Inverter serials in object ids are restricted to `a-zA-Z0-9_-`
@@ -154,10 +154,6 @@ Free adapter. If it helps you, a voluntary donation is welcome.
 ### 0.5.55
 
 - (Passuff) Faster AES seed-recover (last-seed tier); gap-watch clarification; local Fake-SM powerSmooth 0.5 W; compact-safe config (no process.env)
-
-### 0.5.45
-
-- (Passuff) Document supported Growatt sticks (Wifi-X / Lan-X) and Gen24-only Fronius target
 
 Older changes: [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
 
