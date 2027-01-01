@@ -10,7 +10,7 @@
   "dependencies": {},
   "devDependencies": {
     "@iobroker/gui-components": "^10.0.5",
-    "@iobroker/json-config": "^9.0.8",
+    "@iobroker/json-config": "^10.1.28",
     "@module-federation/vite": "^1.26.2",
     "@mui/icons-material": "^9.2.0",
     "@mui/material": "^9.2.0",
