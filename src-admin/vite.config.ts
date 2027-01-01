@@ -15,6 +15,8 @@ export default defineConfig({
                 './Components': './src/Components.tsx',
             },
             remotes: {},
+            // Slow cold builds (CI) otherwise fail with an incomplete shared map on vite 8.
+            moduleParseIdleTimeout: 120,
             shared: moduleFederationShared(JSON.parse(readFileSync('./package.json').toString())),
         }),
         react(),
