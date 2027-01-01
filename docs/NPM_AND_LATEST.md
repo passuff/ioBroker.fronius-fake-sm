@@ -44,7 +44,7 @@ When the bot asks for AI pre-check: run skill `review-adapter-for-io-broker` and
 ## Soft suggestions (non-blocking)
 
 - Root `tsconfig.json` + `@tsconfig/node22` (S0085/S0087)
-- Dependabot: keep `open-pull-requests-limit` ≥ 15; prefer weekly cron; optional automerge workflow
+- Dependabot: keep `open-pull-requests-limit` ≥ 15; prefer weekly cron; automerge via `.github/workflows/automerge-dependabot.yml` with rules in `.github/auto-merge.yml` (S8913/S8914; no major updates)
 - Do **not** add `manual-review` release-script plugin (blocks unattended publish)
 
 ## CI note

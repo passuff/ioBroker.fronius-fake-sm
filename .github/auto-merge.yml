@@ -1,0 +1,11 @@
+# Defines which Dependabot updates are merged automatically (after CI is green).
+# Major updates are never merged automatically.
+# Syntax: https://github.com/iobroker-bot-orga/action-automerge-dependabot
+- match:
+    # Only merge patches for production dependencies
+    dependency_type: production
+    update_type: "semver:patch"
+- match:
+    # Development dependencies can have a minor update, too
+    dependency_type: development
+    update_type: "semver:minor"
