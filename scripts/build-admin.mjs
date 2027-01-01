@@ -15,7 +15,7 @@ function run(cmd, args, cwd) {
 }
 
 if (!existsSync(join(srcAdmin, 'node_modules'))) {
-    run('npm', ['install'], srcAdmin);
+    run('npm', ['ci'], srcAdmin);
 }
 run('npm', ['run', 'build'], srcAdmin);
 

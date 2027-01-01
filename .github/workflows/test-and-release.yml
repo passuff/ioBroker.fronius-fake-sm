@@ -42,8 +42,24 @@ jobs:
           os: ${{ matrix.os }}
           build: false
 
+  # npm publish rebuilds admin/custom (prepublishOnly), so src-admin must build before a merge or release.
+  build-admin:
+    if: contains(github.event.head_commit.message, '[skip ci]') == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24.x'
+          cache: npm
+          cache-dependency-path: src-admin/package-lock.json
+      - run: npm run build:admin
+      - run: node test/localStickPanelConfig.test.js
+
   deploy:
-    needs: [check-and-lint, adapter-tests]
+    needs: [check-and-lint, adapter-tests, build-admin]
     permissions:
       contents: write
       id-token: write
